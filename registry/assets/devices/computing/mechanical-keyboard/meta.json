@@ -1,0 +1,69 @@
+{
+  "id": "mechanical-keyboard",
+  "slug": "mechanical-keyboard",
+  "name": "65% Custom CNC Mechanical Keyboard",
+  "summary": "65% CNC-machined brushed aluminum mechanical keyboard tilted at 6.5\u00b0 with solid brass weight bar, sculpted two-tone PBT keycaps, knurled rotary knob, and animated typing wave.",
+  "category": "devices",
+  "subcategory": "computing",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 80320,
+  "license": "MIT",
+  "tags": [
+    "keyboard",
+    "mechanical-keyboard",
+    "custom-keyboard",
+    "developer",
+    "typing",
+    "desk",
+    "hardware"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.76,
+      0.78,
+      0.98
+    ],
+    "target": [
+      0,
+      0.08,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "caseColor": {
+      "type": "color",
+      "label": "CNC Case Finish",
+      "default": "#252b36"
+    },
+    "keycapColor": {
+      "type": "color",
+      "label": "Alpha Keycaps",
+      "default": "#dce1e8"
+    },
+    "accentKeyColor": {
+      "type": "color",
+      "label": "Accent Keys",
+      "default": "#f97316"
+    },
+    "underglowColor": {
+      "type": "color",
+      "label": "Underglow LED",
+      "default": "#38bdf8"
+    }
+  }
+}

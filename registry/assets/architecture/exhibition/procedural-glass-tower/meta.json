@@ -1,0 +1,73 @@
+{
+  "id": "procedural-glass-tower",
+  "slug": "procedural-glass-tower",
+  "name": "Procedural Setback Glass Skyscraper",
+  "summary": "Parametric architectural glass tower with three setback tiers, bronze curtain-wall mullions, honed travertine plaza, warm illuminated cores, and penthouse crown spire.",
+  "category": "architecture",
+  "subcategory": "exhibition",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L3",
+  "style": "minimalist",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "stage-scale",
+  "estimatedTriangles": 41152,
+  "license": "MIT",
+  "tags": [
+    "skyscraper",
+    "architecture",
+    "tower",
+    "building",
+    "procedural-architecture",
+    "glass",
+    "plaza",
+    "urban"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from Albert Juh\u00e9 Lluveras / threejs-procedural-building-generator)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      2.25,
+      1.48,
+      2.55
+    ],
+    "target": [
+      0,
+      0.86,
+      0
+    ],
+    "fov": 36
+  },
+  "paramsSchema": {
+    "floors": {
+      "type": "number",
+      "label": "Floor Count",
+      "default": 12,
+      "min": 6,
+      "max": 18,
+      "step": 1
+    },
+    "glassTint": {
+      "type": "color",
+      "label": "Curtain Glazing",
+      "default": "#a5d8ff"
+    },
+    "mullionColor": {
+      "type": "color",
+      "label": "Bronze Mullions",
+      "default": "#c5a268"
+    },
+    "interiorGlowColor": {
+      "type": "color",
+      "label": "Interior Glow",
+      "default": "#ffe4b5"
+    }
+  }
+}

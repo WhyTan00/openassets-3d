@@ -1,0 +1,76 @@
+{
+  "id": "quadcopter-cinema-drone",
+  "slug": "quadcopter-cinema-drone",
+  "name": "Cinema Quadcopter Drone",
+  "summary": "Carbon-matte aerial cinema quadcopter with four swept folding arms, brushless copper-stator motors, high-speed propellers, nav LEDs, and a counter-stabilized 3-axis camera gimbal.",
+  "category": "vehicles",
+  "subcategory": "aerial",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "industrial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 35124,
+  "license": "MIT",
+  "tags": [
+    "drone",
+    "quadcopter",
+    "aerial",
+    "gimbal",
+    "uav",
+    "robotics",
+    "cinema",
+    "vehicles"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.08,
+      0.72,
+      1.24
+    ],
+    "target": [
+      0,
+      0.22,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "bodyColor": {
+      "type": "color",
+      "label": "Carbon Frame",
+      "default": "#242a34"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "Anodized Trim",
+      "default": "#f97316"
+    },
+    "rotorSpinTurns": {
+      "type": "number",
+      "label": "Rotor Spin Turns",
+      "default": 12,
+      "min": 0,
+      "max": 24,
+      "step": 2
+    },
+    "hoverAmplitude": {
+      "type": "number",
+      "label": "Hover Float",
+      "default": 0.032,
+      "min": 0,
+      "max": 0.08,
+      "step": 0.005
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "globe-network-arcs",
+  "slug": "globe-network-arcs",
+  "name": "3D Global Network Arcs Globe",
+  "summary": "Dark-obsidian telemetry globe mounted on a brushed brass meridian cradle with continental dot clusters, glowing great-circle network arcs, and traveling data packets.",
+  "category": "data-viz",
+  "subcategory": "diagrams",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 63100,
+  "license": "MIT",
+  "tags": [
+    "globe",
+    "network",
+    "arcs",
+    "cdn",
+    "latency",
+    "earth",
+    "data-viz",
+    "map"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from Vasco Asturiano / three-globe)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.05,
+      0.72,
+      1.32
+    ],
+    "target": [
+      0,
+      0.48,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "oceanColor": {
+      "type": "color",
+      "label": "Globe Ocean",
+      "default": "#0c1628"
+    },
+    "arcColor": {
+      "type": "color",
+      "label": "Primary Arc Glow",
+      "default": "#38bdf8"
+    },
+    "secondaryArcColor": {
+      "type": "color",
+      "label": "Priority Route",
+      "default": "#f59e0b"
+    },
+    "rotationTurns": {
+      "type": "number",
+      "label": "Globe Rotations",
+      "default": 1.0,
+      "min": 0,
+      "max": 2.0,
+      "step": 0.25
+    }
+  }
+}

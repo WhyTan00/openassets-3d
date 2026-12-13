@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "mechanical-keyboard",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "InstancedMesh Sculpted Keycaps"],
+  "promptSummary": "65% custom CNC brushed aluminum mechanical keyboard angled at 6.5 degrees with two-tone PBT keycaps, orange Esc/Enter accents, brass rotary knob, rear brass bar, and animated typing ripple.",
+  "promptFile": "prompt.md",
+  "designNotes": "Instanced beveled keycaps animate with a deterministic kinetic typing wave across rows synchronized with the rotary encoder spin.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Constructed 65% angled CNC chassis, perimeter underglow strip, instanced alpha/modifier keycaps, accent Esc/Enter/Spacebar, and brass rotary knob."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural computing hardware asset authored for scenecn under the MIT License."
+}

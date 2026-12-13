@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whytan00.github.io/scenecn/sitemap.xml

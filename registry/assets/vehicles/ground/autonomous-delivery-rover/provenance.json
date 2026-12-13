@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "autonomous-delivery-rover",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Rocker-Bogie Assembly"],
+  "promptSummary": "Six-wheel autonomous urban delivery rover with clearcoat white cargo shell, dark rocker-bogie suspension, glowing front LED visor, and spinning rooftop optical LiDAR dome.",
+  "promptFile": "prompt.md",
+  "designNotes": "Wheel hub spokes and rooftop LiDAR turret animate deterministically from time and progress for clean logistics and AI robotics explainer footage.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Engineered 6-wheel rocker-bogie frame, skateboard deck, beveled clearcoat cargo body, sensor visor, LED trims, and optical LiDAR turret."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural vehicle asset authored for scenecn under the MIT License."
+}

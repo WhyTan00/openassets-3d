@@ -1,0 +1,73 @@
+{
+  "id": "floating-credit-card",
+  "slug": "floating-credit-card",
+  "name": "Brushed Metal Fintech Card",
+  "summary": "ISO-proportioned brushed dark-titanium fintech metal card with chamfered gold edge, sculpted EMV contact chip, procedural typography, magnetic stripe, and keynote flip reveal.",
+  "category": "props",
+  "subcategory": "desk",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 3252,
+  "license": "MIT",
+  "tags": [
+    "credit-card",
+    "fintech",
+    "payments",
+    "titanium",
+    "metal-card",
+    "banking",
+    "keynote",
+    "prop"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.76,
+      0.48,
+      1.32
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "cardColor": {
+      "type": "color",
+      "label": "Metal Finish",
+      "default": "#171c26"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "Edge & Foil Accent",
+      "default": "#d8b06c"
+    },
+    "holderName": {
+      "type": "string",
+      "label": "Cardholder Text",
+      "default": "SCENECN STUDIO"
+    },
+    "flipTurns": {
+      "type": "number",
+      "label": "Flip Rotations",
+      "default": 1.0,
+      "min": 0,
+      "max": 2.0,
+      "step": 0.25
+    }
+  }
+}

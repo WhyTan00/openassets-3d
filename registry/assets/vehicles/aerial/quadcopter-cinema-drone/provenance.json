@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "quadcopter-cinema-drone",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Counter-Stabilized Gimbal Kinematics"],
+  "promptSummary": "Industrial aerial cinema quadcopter drone with sculpted carbon-matte fuselage, folding swept arms, visible copper motor stators, aviation port/starboard LEDs, and counter-stabilized underside gimbal.",
+  "promptFile": "prompt.md",
+  "designNotes": "Gimbal pitch and roll counter-rotate deterministically against airframe hover tilt inside update(time, progress) to simulate active 3-axis mechanical stabilization.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Modeled beveled fuselage, battery spine with LED dots, forward vision sensors, four folding arms with copper brushless stators, twin-blade props, and underside cinema gimbal."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural vehicle asset authored for scenecn under the MIT License."
+}

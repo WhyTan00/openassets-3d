@@ -1,0 +1,76 @@
+{
+  "id": "autonomous-delivery-rover",
+  "slug": "autonomous-delivery-rover",
+  "name": "Autonomous 6-Wheel Delivery Rover",
+  "summary": "Six-wheel rocker-bogie autonomous urban delivery rover with clearcoat cargo pod, glowing front/rear LED visors, synchronized wheel spin, and a 360\u00b0 rooftop LiDAR turret.",
+  "category": "vehicles",
+  "subcategory": "ground",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L2",
+  "style": "industrial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "daylight-clean",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 19780,
+  "license": "MIT",
+  "tags": [
+    "rover",
+    "autonomous",
+    "robotics",
+    "delivery",
+    "lidar",
+    "ev",
+    "vehicles",
+    "mobility"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.05,
+      0.66,
+      1.25
+    ],
+    "target": [
+      0,
+      0.28,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "shellColor": {
+      "type": "color",
+      "label": "Cargo Shell",
+      "default": "#e6eaef"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "LED Visor Color",
+      "default": "#38bdf8"
+    },
+    "lidarSpeed": {
+      "type": "number",
+      "label": "LiDAR RPM Scale",
+      "default": 2.0,
+      "min": 0.5,
+      "max": 6.0,
+      "step": 0.5
+    },
+    "wheelTurns": {
+      "type": "number",
+      "label": "Wheel Rotations",
+      "default": 2.0,
+      "min": 0,
+      "max": 6.0,
+      "step": 0.5
+    }
+  }
+}

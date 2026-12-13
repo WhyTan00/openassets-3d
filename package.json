@@ -1,6 +1,6 @@
 {
   "name": "scenecn",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
   "type": "module",
   "license": "MIT",
@@ -13,40 +13,49 @@
   "keywords": [
     "threejs",
     "webgpu",
+    "webgl",
     "3d",
+    "3d-models",
     "code-to-video",
     "hyperframes",
     "remotion",
     "shadcn",
     "pathtracing",
     "mcp",
+    "mcp-server",
+    "agent-skills",
+    "llms-txt",
     "procedural-3d",
     "asset-registry"
   ],
   "bin": {
-    "scenecn": "./dist/cli/index.js"
+    "scenecn": "./lib/cli/index.js"
   },
   "exports": {
     ".": {
-      "types": "./dist/core/index.d.ts",
-      "import": "./dist/core/index.js"
+      "types": "./lib/core/index.d.ts",
+      "import": "./lib/core/index.js"
     },
     "./core": {
-      "types": "./dist/core/index.d.ts",
-      "import": "./dist/core/index.js"
+      "types": "./lib/core/index.d.ts",
+      "import": "./lib/core/index.js"
     },
     "./registry": {
-      "types": "./dist/registry/search.d.ts",
-      "import": "./dist/registry/search.js"
+      "types": "./lib/registry/search.d.ts",
+      "import": "./lib/registry/search.js"
     }
   },
   "files": [
-    "dist",
+    "lib",
     "registry",
     "public/r",
     "public/registry.json",
     "public/llms.txt",
+    "public/llms-full.txt",
+    "public/robots.txt",
+    "public/sitemap.xml",
     "SKILL.md",
+    "THIRD_PARTY_NOTICES.md",
     "README.md",
     "README.zh-CN.md",
     "LICENSE"
@@ -56,7 +65,7 @@
   },
   "scripts": {
     "dev": "vite --port 4173",
-    "build:lib": "tsc -p tsconfig.build.json",
+    "build:lib": "tsc -p tsconfig.build.json && chmod +x lib/cli/index.js lib/mcp/server.js",
     "build:registry": "tsx src/cli/index.ts build",
     "build:web": "vite build",
     "build": "pnpm run build:registry && pnpm run build:lib && pnpm run build:web",

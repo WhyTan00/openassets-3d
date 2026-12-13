@@ -1,29 +1,29 @@
 {
   "schema": "scenecn-registry-v1",
-  "version": "0.1.0",
-  "generatedAt": "2026-12-13T00:00:00Z",
+  "version": "0.2.0",
+  "generatedAt": "2026-12-14T00:00:00Z",
   "repository": "https://github.com/WhyTan00/scenecn",
   "homepage": "https://whytan00.github.io/scenecn/",
   "counts": {
-    "total": 10,
+    "total": 20,
     "byTier": {
-      "S": 7,
-      "A": 3,
+      "S": 14,
+      "A": 6,
       "B": 0
     },
     "byComplexity": {
-      "L1": 1,
-      "L2": 6,
-      "L3": 3
+      "L1": 3,
+      "L2": 13,
+      "L3": 4
     },
     "byCategory": {
-      "devices": 4,
-      "data-viz": 2,
-      "architecture": 1,
-      "props": 1,
+      "devices": 6,
+      "data-viz": 4,
+      "architecture": 2,
+      "props": 3,
       "rigs-and-lighting": 2,
-      "vehicles": 0,
-      "materials": 0
+      "vehicles": 2,
+      "materials": 1
     }
   },
   "assets": [
@@ -261,6 +261,236 @@
         "quad": "previews/bar-chart-podium/quad.png",
         "card": "previews/bar-chart-podium/card.png",
         "galleryQuery": "?asset=bar-chart-podium"
+      }
+    },
+    {
+      "id": "globe-network-arcs",
+      "slug": "globe-network-arcs",
+      "name": "3D Global Network Arcs Globe",
+      "summary": "Dark-obsidian telemetry globe mounted on a brushed brass meridian cradle with continental dot clusters, glowing great-circle network arcs, and traveling data packets.",
+      "category": "data-viz",
+      "subcategory": "diagrams",
+      "path": "registry/assets/data-viz/diagrams/globe-network-arcs",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 63100,
+      "license": "MIT",
+      "tags": [
+        "globe",
+        "network",
+        "arcs",
+        "cdn",
+        "latency",
+        "earth",
+        "data-viz",
+        "map"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from Vasco Asturiano / three-globe)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.05,
+          0.72,
+          1.32
+        ],
+        "target": [
+          0,
+          0.48,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "oceanColor": {
+          "type": "color",
+          "label": "Globe Ocean",
+          "default": "#0c1628"
+        },
+        "arcColor": {
+          "type": "color",
+          "label": "Primary Arc Glow",
+          "default": "#38bdf8"
+        },
+        "secondaryArcColor": {
+          "type": "color",
+          "label": "Priority Route",
+          "default": "#f59e0b"
+        },
+        "rotationTurns": {
+          "type": "number",
+          "label": "Globe Rotations",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.25
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/data-viz/diagrams/globe-network-arcs/index.ts",
+        "metaFile": "registry/assets/data-viz/diagrams/globe-network-arcs/meta.json",
+        "lineCount": 265,
+        "sha256": "756c4d6f3873d218",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "createSeededRandom",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/data-viz/diagrams/globe-network-arcs/provenance.json",
+        "promptFile": "registry/assets/data-viz/diagrams/globe-network-arcs/prompt.md",
+        "refs": [],
+        "promptSummary": "Dark clearcoat telemetry globe suspended in a brass meridian cradle with deterministic hub dot clusters, elevated great-circle QuadraticBezier network arcs, and animated signal packets.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Spherical Great-Circle Arc Projection"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from Vasco Asturiano / three-globe)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from vasturiano/three-globe (MIT License, Copyright (c) 2019 Vasco Asturiano) and upgraded for scenecn under the MIT License; full upstream notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/globe-network-arcs/hero.png",
+        "quad": "previews/globe-network-arcs/quad.png",
+        "card": "previews/globe-network-arcs/card.png",
+        "galleryQuery": "?asset=globe-network-arcs"
+      }
+    },
+    {
+      "id": "node-graph-architecture",
+      "slug": "node-graph-architecture",
+      "name": "3D Agent & Microservice Topology",
+      "summary": "Animated 3D system architecture stage with a central glass orchestrator core, five satellite worker nodes, curved glowing spline conduits, and deterministic traveling signal packets.",
+      "category": "data-viz",
+      "subcategory": "diagrams",
+      "path": "registry/assets/data-viz/diagrams/node-graph-architecture",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 28476,
+      "license": "MIT",
+      "tags": [
+        "architecture",
+        "node-graph",
+        "agents",
+        "microservices",
+        "topology",
+        "system-design",
+        "data-viz"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.05,
+          0.82,
+          1.22
+        ],
+        "target": [
+          0,
+          0.22,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "orchestratorColor": {
+          "type": "color",
+          "label": "Core Signal Color",
+          "default": "#38bdf8"
+        },
+        "workerColor": {
+          "type": "color",
+          "label": "Worker Signal Color",
+          "default": "#a855f7"
+        },
+        "deckColor": {
+          "type": "color",
+          "label": "Blueprint Deck",
+          "default": "#121824"
+        },
+        "packetSpeed": {
+          "type": "number",
+          "label": "Packet Flow Speed",
+          "default": 1,
+          "min": 0.2,
+          "max": 3,
+          "step": 0.2
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/data-viz/diagrams/node-graph-architecture/index.ts",
+        "metaFile": "registry/assets/data-viz/diagrams/node-graph-architecture/meta.json",
+        "lineCount": 209,
+        "sha256": "3bb93e9157c9cdac",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/data-viz/diagrams/node-graph-architecture/provenance.json",
+        "promptFile": "registry/assets/data-viz/diagrams/node-graph-architecture/prompt.md",
+        "refs": [],
+        "promptSummary": "Dark blueprint telemetry deck hosting an elevated glass-and-titanium orchestrator core linked via glowing arced conduits to five specialized worker nodes with traveling white signal packets.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "CatmullRom Signal Conduit Topology"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural architecture diagram authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/node-graph-architecture/hero.png",
+        "quad": "previews/node-graph-architecture/quad.png",
+        "card": "previews/node-graph-architecture/card.png",
+        "galleryQuery": "?asset=node-graph-architecture"
       }
     },
     {
@@ -511,6 +741,118 @@
       }
     },
     {
+      "id": "mechanical-keyboard",
+      "slug": "mechanical-keyboard",
+      "name": "65% Custom CNC Mechanical Keyboard",
+      "summary": "65% CNC-machined brushed aluminum mechanical keyboard tilted at 6.5° with solid brass weight bar, sculpted two-tone PBT keycaps, knurled rotary knob, and animated typing wave.",
+      "category": "devices",
+      "subcategory": "computing",
+      "path": "registry/assets/devices/computing/mechanical-keyboard",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 80320,
+      "license": "MIT",
+      "tags": [
+        "keyboard",
+        "mechanical-keyboard",
+        "custom-keyboard",
+        "developer",
+        "typing",
+        "desk",
+        "hardware"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.76,
+          0.78,
+          0.98
+        ],
+        "target": [
+          0,
+          0.08,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "caseColor": {
+          "type": "color",
+          "label": "CNC Case Finish",
+          "default": "#252b36"
+        },
+        "keycapColor": {
+          "type": "color",
+          "label": "Alpha Keycaps",
+          "default": "#dce1e8"
+        },
+        "accentKeyColor": {
+          "type": "color",
+          "label": "Accent Keys",
+          "default": "#f97316"
+        },
+        "underglowColor": {
+          "type": "color",
+          "label": "Underglow LED",
+          "default": "#38bdf8"
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/devices/computing/mechanical-keyboard/index.ts",
+        "metaFile": "registry/assets/devices/computing/mechanical-keyboard/meta.json",
+        "lineCount": 223,
+        "sha256": "1d1514011f723643",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/devices/computing/mechanical-keyboard/provenance.json",
+        "promptFile": "registry/assets/devices/computing/mechanical-keyboard/prompt.md",
+        "refs": [],
+        "promptSummary": "65% custom CNC brushed aluminum mechanical keyboard angled at 6.5 degrees with two-tone PBT keycaps, orange Esc/Enter accents, brass rotary knob, rear brass bar, and animated typing ripple.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "InstancedMesh Sculpted Keycaps"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural computing hardware asset authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/mechanical-keyboard/hero.png",
+        "quad": "previews/mechanical-keyboard/quad.png",
+        "card": "previews/mechanical-keyboard/card.png",
+        "galleryQuery": "?asset=mechanical-keyboard"
+      }
+    },
+    {
       "id": "server-rack",
       "slug": "server-rack",
       "name": "AI Compute Server Rack",
@@ -632,6 +974,121 @@
         "quad": "previews/server-rack/quad.png",
         "card": "previews/server-rack/card.png",
         "galleryQuery": "?asset=server-rack"
+      }
+    },
+    {
+      "id": "studio-headphones",
+      "slug": "studio-headphones",
+      "name": "Reference Aluminum Studio Headphones",
+      "summary": "Anodized over-ear reference headphones on a minimalist aluminum display stand, featuring dual stainless headband rails, ergonomic oval cushions, and machined rotary crown.",
+      "category": "devices",
+      "subcategory": "mobile",
+      "path": "registry/assets/devices/mobile/studio-headphones",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 20264,
+      "license": "MIT",
+      "tags": [
+        "headphones",
+        "audio",
+        "spatial-audio",
+        "aluminum",
+        "music",
+        "podcast",
+        "wearable",
+        "hardware"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.05,
+          0.72,
+          1.38
+        ],
+        "target": [
+          0,
+          0.48,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "cupColor": {
+          "type": "color",
+          "label": "Aluminum Cup Finish",
+          "default": "#c7cdd6"
+        },
+        "cushionColor": {
+          "type": "color",
+          "label": "Cushion Fabric",
+          "default": "#232833"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "Status LED",
+          "default": "#38bdf8"
+        },
+        "turntableTurns": {
+          "type": "number",
+          "label": "Showcase Rotations",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.25
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/devices/mobile/studio-headphones/index.ts",
+        "metaFile": "registry/assets/devices/mobile/studio-headphones/meta.json",
+        "lineCount": 211,
+        "sha256": "8efc2b2bae1a5009",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/devices/mobile/studio-headphones/provenance.json",
+        "promptFile": "registry/assets/devices/mobile/studio-headphones/prompt.md",
+        "refs": [],
+        "promptSummary": "Anodized over-ear reference studio headphones on a dark display stand with twin polished stainless headband rails, fabric-sheen crown cushion, elliptical aluminum cups, and rotary crown dial.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Ergonomic Tube & Lathe Earcups"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural audio hardware asset authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/studio-headphones/hero.png",
+        "quad": "previews/studio-headphones/quad.png",
+        "card": "previews/studio-headphones/card.png",
+        "galleryQuery": "?asset=studio-headphones"
       }
     },
     {
@@ -761,6 +1218,233 @@
       }
     },
     {
+      "id": "pbr-shader-ball-suite",
+      "slug": "pbr-shader-ball-suite",
+      "name": "PBR Shader Ball & Material Swatch Suite",
+      "summary": "Studio calibration shader ball with nested brushed titanium cutaway shells, copper core, optical glass halo, and four procedural PBR swatches (copper, glass, walnut, travertine).",
+      "category": "materials",
+      "subcategory": "metals",
+      "path": "registry/assets/materials/metals/pbr-shader-ball-suite",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 40912,
+      "license": "MIT",
+      "tags": [
+        "shader-ball",
+        "pbr",
+        "materials",
+        "titanium",
+        "copper",
+        "glass",
+        "walnut",
+        "calibration"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.98,
+          0.72,
+          1.24
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "primaryFinish": {
+          "type": "color",
+          "label": "Hero Shell Metal",
+          "default": "#c7cdd6"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "Calibration Ring",
+          "default": "#38bdf8"
+        },
+        "orbitSpeed": {
+          "type": "number",
+          "label": "Turntable Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2.5,
+          "step": 0.25
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/metals/pbr-shader-ball-suite/index.ts",
+        "metaFile": "registry/assets/materials/metals/pbr-shader-ball-suite/meta.json",
+        "lineCount": 191,
+        "sha256": "30901522d707a371",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/metals/pbr-shader-ball-suite/provenance.json",
+        "promptFile": "registry/assets/materials/metals/pbr-shader-ball-suite/prompt.md",
+        "refs": [],
+        "promptSummary": "Industry-style PBR shader ball calibration rig with cutaway brushed titanium shells exposing a copper core, optical glass meridian halo, and four procedural material reference swatches.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Procedural PBR Material Calibration"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural calibration suite authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/pbr-shader-ball-suite/hero.png",
+        "quad": "previews/pbr-shader-ball-suite/quad.png",
+        "card": "previews/pbr-shader-ball-suite/card.png",
+        "galleryQuery": "?asset=pbr-shader-ball-suite"
+      }
+    },
+    {
+      "id": "floating-credit-card",
+      "slug": "floating-credit-card",
+      "name": "Brushed Metal Fintech Card",
+      "summary": "ISO-proportioned brushed dark-titanium fintech metal card with chamfered gold edge, sculpted EMV contact chip, procedural typography, magnetic stripe, and keynote flip reveal.",
+      "category": "props",
+      "subcategory": "desk",
+      "path": "registry/assets/props/desk/floating-credit-card",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 3252,
+      "license": "MIT",
+      "tags": [
+        "credit-card",
+        "fintech",
+        "payments",
+        "titanium",
+        "metal-card",
+        "banking",
+        "keynote",
+        "prop"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.76,
+          0.48,
+          1.32
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "cardColor": {
+          "type": "color",
+          "label": "Metal Finish",
+          "default": "#171c26"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "Edge & Foil Accent",
+          "default": "#d8b06c"
+        },
+        "holderName": {
+          "type": "string",
+          "label": "Cardholder Text",
+          "default": "SCENECN STUDIO"
+        },
+        "flipTurns": {
+          "type": "number",
+          "label": "Flip Rotations",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.25
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/desk/floating-credit-card/index.ts",
+        "metaFile": "registry/assets/props/desk/floating-credit-card/meta.json",
+        "lineCount": 256,
+        "sha256": "157fdefac4008a40",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createProceduralCanvasTexture",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/desk/floating-credit-card/provenance.json",
+        "promptFile": "registry/assets/props/desk/floating-credit-card/prompt.md",
+        "refs": [],
+        "promptSummary": "Luxury brushed dark-titanium fintech metal card with machined gold beveled perimeter, sculpted recessed EMV chip with contact grooves, procedural guilloche face, and keynote flip animation.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "ISO 7810 ID-1 Procedural Card"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural fintech prop authored for scenecn under the MIT License with synthetic placeholder text and no proprietary logos."
+      },
+      "previews": {
+        "hero": "previews/floating-credit-card/hero.png",
+        "quad": "previews/floating-credit-card/quad.png",
+        "card": "previews/floating-credit-card/card.png",
+        "galleryQuery": "?asset=floating-credit-card"
+      }
+    },
+    {
       "id": "studio-cyclorama-stage",
       "slug": "studio-cyclorama-stage",
       "name": "Infinity Cyclorama & Softbox Studio",
@@ -873,6 +1557,240 @@
         "quad": "previews/studio-cyclorama-stage/quad.png",
         "card": "previews/studio-cyclorama-stage/card.png",
         "galleryQuery": "?asset=studio-cyclorama-stage"
+      }
+    },
+    {
+      "id": "quadcopter-cinema-drone",
+      "slug": "quadcopter-cinema-drone",
+      "name": "Cinema Quadcopter Drone",
+      "summary": "Carbon-matte aerial cinema quadcopter with four swept folding arms, brushless copper-stator motors, high-speed propellers, nav LEDs, and a counter-stabilized 3-axis camera gimbal.",
+      "category": "vehicles",
+      "subcategory": "aerial",
+      "path": "registry/assets/vehicles/aerial/quadcopter-cinema-drone",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "industrial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 35124,
+      "license": "MIT",
+      "tags": [
+        "drone",
+        "quadcopter",
+        "aerial",
+        "gimbal",
+        "uav",
+        "robotics",
+        "cinema",
+        "vehicles"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.08,
+          0.72,
+          1.24
+        ],
+        "target": [
+          0,
+          0.22,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "bodyColor": {
+          "type": "color",
+          "label": "Carbon Frame",
+          "default": "#242a34"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "Anodized Trim",
+          "default": "#f97316"
+        },
+        "rotorSpinTurns": {
+          "type": "number",
+          "label": "Rotor Spin Turns",
+          "default": 12,
+          "min": 0,
+          "max": 24,
+          "step": 2
+        },
+        "hoverAmplitude": {
+          "type": "number",
+          "label": "Hover Float",
+          "default": 0.032,
+          "min": 0,
+          "max": 0.08,
+          "step": 0.005
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/vehicles/aerial/quadcopter-cinema-drone/index.ts",
+        "metaFile": "registry/assets/vehicles/aerial/quadcopter-cinema-drone/meta.json",
+        "lineCount": 293,
+        "sha256": "f03e271c7ccb2e55",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/vehicles/aerial/quadcopter-cinema-drone/provenance.json",
+        "promptFile": "registry/assets/vehicles/aerial/quadcopter-cinema-drone/prompt.md",
+        "refs": [],
+        "promptSummary": "Industrial aerial cinema quadcopter drone with sculpted carbon-matte fuselage, folding swept arms, visible copper motor stators, aviation port/starboard LEDs, and counter-stabilized underside gimbal.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Counter-Stabilized Gimbal Kinematics"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural vehicle asset authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/quadcopter-cinema-drone/hero.png",
+        "quad": "previews/quadcopter-cinema-drone/quad.png",
+        "card": "previews/quadcopter-cinema-drone/card.png",
+        "galleryQuery": "?asset=quadcopter-cinema-drone"
+      }
+    },
+    {
+      "id": "procedural-glass-tower",
+      "slug": "procedural-glass-tower",
+      "name": "Procedural Setback Glass Skyscraper",
+      "summary": "Parametric architectural glass tower with three setback tiers, bronze curtain-wall mullions, honed travertine plaza, warm illuminated cores, and penthouse crown spire.",
+      "category": "architecture",
+      "subcategory": "exhibition",
+      "path": "registry/assets/architecture/exhibition/procedural-glass-tower",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L3",
+      "style": "minimalist",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "stage-scale",
+      "estimatedTriangles": 41152,
+      "license": "MIT",
+      "tags": [
+        "skyscraper",
+        "architecture",
+        "tower",
+        "building",
+        "procedural-architecture",
+        "glass",
+        "plaza",
+        "urban"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from Albert Juhé Lluveras / threejs-procedural-building-generator)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          2.25,
+          1.48,
+          2.55
+        ],
+        "target": [
+          0,
+          0.86,
+          0
+        ],
+        "fov": 36
+      },
+      "paramsSchema": {
+        "floors": {
+          "type": "number",
+          "label": "Floor Count",
+          "default": 12,
+          "min": 6,
+          "max": 18,
+          "step": 1
+        },
+        "glassTint": {
+          "type": "color",
+          "label": "Curtain Glazing",
+          "default": "#a5d8ff"
+        },
+        "mullionColor": {
+          "type": "color",
+          "label": "Bronze Mullions",
+          "default": "#c5a268"
+        },
+        "interiorGlowColor": {
+          "type": "color",
+          "label": "Interior Glow",
+          "default": "#ffe4b5"
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/architecture/exhibition/procedural-glass-tower/index.ts",
+        "metaFile": "registry/assets/architecture/exhibition/procedural-glass-tower/meta.json",
+        "lineCount": 198,
+        "sha256": "4ee345a4193f7c80",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/architecture/exhibition/procedural-glass-tower/provenance.json",
+        "promptFile": "registry/assets/architecture/exhibition/procedural-glass-tower/prompt.md",
+        "refs": [],
+        "promptSummary": "Parametric architectural glass tower with three setback volumes, bronze vertical mullions, cantilevered stone spandrels, warm illuminated interior floors, and honed travertine plaza.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Parametric Architectural Floor Grammar"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from Albert Juhé Lluveras / threejs-procedural-building-generator)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from Aljullu/threejs-procedural-building-generator (MIT License, Copyright (c) 2013-2019 Albert Juhé Lluveras) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/procedural-glass-tower/hero.png",
+        "quad": "previews/procedural-glass-tower/quad.png",
+        "card": "previews/procedural-glass-tower/card.png",
+        "galleryQuery": "?asset=procedural-glass-tower"
       }
     },
     {
@@ -1108,6 +2026,124 @@
       }
     },
     {
+      "id": "procedural-exoplanet",
+      "slug": "procedural-exoplanet",
+      "name": "Procedural fBM Exoplanet Orrery",
+      "summary": "Deterministic fBM terrain-displaced exoplanet with elevation biomes, atmospheric glow halo, translucent planetary rings, orbiting moonlet, and CNC observatory stand.",
+      "category": "props",
+      "subcategory": "optics",
+      "path": "registry/assets/props/optics/procedural-exoplanet",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L2",
+      "style": "cinematic",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 7556,
+      "license": "MIT",
+      "tags": [
+        "planet",
+        "exoplanet",
+        "space",
+        "procedural-terrain",
+        "fbm",
+        "orrery",
+        "sci-fi",
+        "optics"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from Daniel Greenheck / threejs-procedural-planets)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.08,
+          0.72,
+          1.38
+        ],
+        "target": [
+          0,
+          0.44,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "seed": {
+          "type": "number",
+          "label": "Terrain Seed",
+          "default": 42,
+          "min": 1,
+          "max": 999,
+          "step": 1
+        },
+        "terrainAmplitude": {
+          "type": "number",
+          "label": "Mountain Relief",
+          "default": 0.048,
+          "min": 0.01,
+          "max": 0.09,
+          "step": 0.005
+        },
+        "ringColor": {
+          "type": "color",
+          "label": "Planetary Ring",
+          "default": "#d4b06a"
+        },
+        "atmosphereColor": {
+          "type": "color",
+          "label": "Atmosphere Glow",
+          "default": "#38bdf8"
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/optics/procedural-exoplanet/index.ts",
+        "metaFile": "registry/assets/props/optics/procedural-exoplanet/meta.json",
+        "lineCount": 198,
+        "sha256": "d94252023989e0b9",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/optics/procedural-exoplanet/provenance.json",
+        "promptFile": "registry/assets/props/optics/procedural-exoplanet/prompt.md",
+        "refs": [],
+        "promptSummary": "Procedural fBM-displaced exoplanet with ocean-to-snow elevation biomes, glowing atmospheric halo, translucent planetary rings, orbiting moonlet, and dark observatory pedestal.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "fBM Spherical Elevation Displacement"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from Daniel Greenheck / threejs-procedural-planets)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from dgreenheck/threejs-procedural-planets (MIT License, Copyright (c) 2023 Daniel Greenheck) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/procedural-exoplanet/hero.png",
+        "quad": "previews/procedural-exoplanet/quad.png",
+        "card": "previews/procedural-exoplanet/card.png",
+        "galleryQuery": "?asset=procedural-exoplanet"
+      }
+    },
+    {
       "id": "cinematic-dolly-rig",
       "slug": "cinematic-dolly-rig",
       "name": "Cinematic Track Dolly & Camera Rig",
@@ -1226,6 +2262,125 @@
         "quad": "previews/cinematic-dolly-rig/quad.png",
         "card": "previews/cinematic-dolly-rig/card.png",
         "galleryQuery": "?asset=cinematic-dolly-rig"
+      }
+    },
+    {
+      "id": "autonomous-delivery-rover",
+      "slug": "autonomous-delivery-rover",
+      "name": "Autonomous 6-Wheel Delivery Rover",
+      "summary": "Six-wheel rocker-bogie autonomous urban delivery rover with clearcoat cargo pod, glowing front/rear LED visors, synchronized wheel spin, and a 360° rooftop LiDAR turret.",
+      "category": "vehicles",
+      "subcategory": "ground",
+      "path": "registry/assets/vehicles/ground/autonomous-delivery-rover",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L2",
+      "style": "industrial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "daylight-clean",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 19780,
+      "license": "MIT",
+      "tags": [
+        "rover",
+        "autonomous",
+        "robotics",
+        "delivery",
+        "lidar",
+        "ev",
+        "vehicles",
+        "mobility"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.05,
+          0.66,
+          1.25
+        ],
+        "target": [
+          0,
+          0.28,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "shellColor": {
+          "type": "color",
+          "label": "Cargo Shell",
+          "default": "#e6eaef"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "LED Visor Color",
+          "default": "#38bdf8"
+        },
+        "lidarSpeed": {
+          "type": "number",
+          "label": "LiDAR RPM Scale",
+          "default": 2,
+          "min": 0.5,
+          "max": 6,
+          "step": 0.5
+        },
+        "wheelTurns": {
+          "type": "number",
+          "label": "Wheel Rotations",
+          "default": 2,
+          "min": 0,
+          "max": 6,
+          "step": 0.5
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/vehicles/ground/autonomous-delivery-rover/index.ts",
+        "metaFile": "registry/assets/vehicles/ground/autonomous-delivery-rover/meta.json",
+        "lineCount": 225,
+        "sha256": "8053efca68d15013",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/vehicles/ground/autonomous-delivery-rover/provenance.json",
+        "promptFile": "registry/assets/vehicles/ground/autonomous-delivery-rover/prompt.md",
+        "refs": [],
+        "promptSummary": "Six-wheel autonomous urban delivery rover with clearcoat white cargo shell, dark rocker-bogie suspension, glowing front LED visor, and spinning rooftop optical LiDAR dome.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Rocker-Bogie Assembly"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural vehicle asset authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/autonomous-delivery-rover/hero.png",
+        "quad": "previews/autonomous-delivery-rover/quad.png",
+        "card": "previews/autonomous-delivery-rover/card.png",
+        "galleryQuery": "?asset=autonomous-delivery-rover"
       }
     }
   ]

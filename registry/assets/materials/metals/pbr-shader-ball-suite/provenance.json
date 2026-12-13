@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "pbr-shader-ball-suite",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Procedural PBR Material Calibration"],
+  "promptSummary": "Industry-style PBR shader ball calibration rig with cutaway brushed titanium shells exposing a copper core, optical glass meridian halo, and four procedural material reference swatches.",
+  "promptFile": "prompt.md",
+  "designNotes": "Built to benchmark studio lighting presets and compare Realtime PBR vs. WebGPU Path Tracing across metals, dielectrics, procedural wood, and honed stone in one frame.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Constructed nested cutaway shader ball, beveled lacquer rims, optical glass meridian torus, and 4 satellite material swatch stations."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural calibration suite authored for scenecn under the MIT License."
+}

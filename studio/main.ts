@@ -151,7 +151,7 @@ async function mountActiveAsset(resetCamera = true): Promise<void> {
   el.hudAssetName.textContent = activeEntry.name;
   el.hudBadges.innerHTML = `<span class="badge badge-tier-${activeEntry.tier}">Tier ${activeEntry.tier} · ${activeEntry.tierLabel}</span> <span class="badge badge-level">${activeEntry.complexity}</span>`;
   el.hudStats.textContent = `${tris.toLocaleString()} tris · ${sz}m`;
-  el.installCmd.textContent = `npx scenecn add ${activeEntry.slug}`;
+  el.installCmd.textContent = `npx -y github:WhyTan00/scenecn add ${activeEntry.slug}`;
 
   await renderer.notifySceneChanged();
 }
@@ -237,6 +237,24 @@ function renderProvenanceUI(entry: RegistryEntry): void {
   `;
 }
 
+function syncUrlState(): void {
+  const url = new URL(window.location.href);
+  const setOrDel = (key: string, val: string | undefined) => {
+    if (val && val.trim()) url.searchParams.set(key, val.trim());
+    else url.searchParams.delete(key);
+  };
+
+  setOrDel('asset', activeEntry?.slug);
+  setOrDel('q', el.searchInput.value);
+  setOrDel('category', el.filterCategory.value);
+  setOrDel('tier', el.filterTier.value);
+  setOrDel('complexity', el.filterComplexity.value);
+  setOrDel('style', el.filterStyle.value);
+  setOrDel('view', el.galleryView.classList.contains('hidden') ? undefined : 'gallery');
+
+  window.history.replaceState({}, '', url.toString());
+}
+
 async function selectAsset(slug: string, switchToStudio = false): Promise<void> {
   const found = manifest.assets.find((a) => a.slug === slug) ?? manifest.assets[0];
   if (!found) return;
@@ -249,10 +267,6 @@ async function selectAsset(slug: string, switchToStudio = false): Promise<void> 
   el.selectStudio.value = found.defaultStudio;
   renderer.setStudio(found.defaultStudio);
 
-  const url = new URL(window.location.href);
-  url.searchParams.set('asset', found.slug);
-  window.history.replaceState({}, '', url.toString());
-
   renderParamsUI(found);
   renderProvenanceUI(found);
   renderLists();
@@ -261,6 +275,7 @@ async function selectAsset(slug: string, switchToStudio = false): Promise<void> 
     setViewMode('studio');
   }
 
+  syncUrlState();
   await mountActiveAsset(true);
 }
 
@@ -272,6 +287,7 @@ function applyFilters(): void {
     complexity: (el.filterComplexity.value as AssetComplexity) || undefined,
     style: (el.filterStyle.value as AssetStyle) || undefined,
   });
+  syncUrlState();
   renderLists();
 }
 
@@ -335,6 +351,7 @@ function setViewMode(mode: 'studio' | 'gallery'): void {
   el.galleryView.classList.toggle('hidden', !isGallery);
   el.btnViewStudio.classList.toggle('active', !isGallery);
   el.btnViewGallery.classList.toggle('active', isGallery);
+  syncUrlState();
   if (!isGallery) {
     resizeRenderer();
   }
@@ -621,10 +638,28 @@ async function boot(): Promise<void> {
 
   window.addEventListener('resize', resizeRenderer);
 
-  filteredAssets = [...manifest.assets];
-  const initialSlug = new URLSearchParams(window.location.search).get('asset') ?? manifest.assets[0]?.slug;
+  // Hydrate initial filters & view state from URL query params for direct shareable links
+  const sp = new URLSearchParams(window.location.search);
+  if (sp.get('q')) el.searchInput.value = sp.get('q') ?? '';
+  if (sp.get('category')) el.filterCategory.value = sp.get('category') ?? '';
+  if (sp.get('tier')) el.filterTier.value = (sp.get('tier') ?? '').toUpperCase();
+  if (sp.get('complexity')) el.filterComplexity.value = (sp.get('complexity') ?? '').toUpperCase();
+  if (sp.get('style')) el.filterStyle.value = sp.get('style') ?? '';
+
+  filteredAssets = searchRegistryAssets(manifest.assets, {
+    query: el.searchInput.value || undefined,
+    category: el.filterCategory.value || undefined,
+    tier: (el.filterTier.value as AssetTier) || undefined,
+    complexity: (el.filterComplexity.value as AssetComplexity) || undefined,
+    style: (el.filterStyle.value as AssetStyle) || undefined,
+  });
+
+  const initialSlug = sp.get('asset') ?? filteredAssets[0]?.slug ?? manifest.assets[0]?.slug;
   if (initialSlug) {
     await selectAsset(initialSlug, false);
+  }
+  if (sp.get('view') === 'gallery') {
+    setViewMode('gallery');
   }
   resizeRenderer();
 

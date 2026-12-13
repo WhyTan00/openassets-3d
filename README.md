@@ -1,11 +1,12 @@
 # scenecn
 
-> **shadcn/ui for Code-to-Video 3D Assets** — Git-native, photoreal Three.js / WebGPU procedural components with dual-mode rendering (Realtime PBR + GPU Path Tracing), deterministic timeline control, CLI, and MCP Server.
+> **shadcn/ui for Code-to-Video 3D Assets** — Git-native, photoreal Three.js / WebGPU procedural components with dual-mode rendering (Realtime PBR + GPU Path Tracing), deterministic timeline control, zero-install CLI, and MCP Server.
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/scenecn/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/scenecn/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](LICENSE)
 [![Three.js r187+](https://img.shields.io/badge/Three.js-r187%2B-0f172a.svg)](https://threejs.org/)
+[![Assets: 20 across 7 Categories](https://img.shields.io/badge/Assets-20%20%2F%207%20Categories-818cf8.svg)](https://whytan00.github.io/scenecn/?view=gallery)
 [![Render Safety: Deterministic](https://img.shields.io/badge/Render--Safety-Deterministic-34d399.svg)](docs/ASSET-CONTRACT.md)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server%20Included-f5b942.svg)](SKILL.md)
 
@@ -17,58 +18,86 @@ The **Code-to-Video** wave (HyperFrames, Remotion, Three.js / WebGPU, and AI Cod
 
 | | Binary `.glb` Stock Models | **`scenecn` Pure-Code 3D Registry** |
 |---|---|---|
-| **Bundle Size** | 15–80 MB opaque binary blobs | **2–7 KB gzipped** readable TypeScript |
+| **Bundle Size** | 15–80 MB opaque binary blobs | **1.1–3.5 KB gzipped** readable TypeScript |
 | **Git Diff & PR Review** | Unreviewable binary blobs | **Pure TypeScript + `meta.json` + automated CI 4-view renders** |
 | **Code-to-Video Frame Safety** | Random timers / ad-hoc loops | **Strict `update(time, progress)` determinism verified pixel-for-pixel** |
 | **Framework Lock-In** | Often tied to R3F / specific runtime | **Native `THREE.Group` — works in HyperFrames, Remotion, R3F & vanilla HTML** |
 | **Rendering Fidelity** | Flat uncalibrated primitives | **Chamfered CNC geometry, PBR maps, procedural HDRI & `three-gpu-pathtracer` WebGPU** |
-| **AI Coding Agent Discovery** | Manual downloading & path wiring | **Built-in MCP Server + tier-ranked `llms.txt` + `npx scenecn add`** |
+| **AI Coding Agent Discovery** | Manual downloading & path wiring | **Zero-install MCP Server + tier-ranked `llms.txt` + `npx -y github:WhyTan00/scenecn`** |
 
 ---
 
-## Showcase Catalog (10 Seed Assets · Zero Binary Blobs)
+## Showcase Catalog (20 Assets · All 7 Categories Populated · Zero Binary Blobs)
 
-All previews below were rendered deterministically by `scenecn`'s headless Chromium CI studio (`det=EXACT`, zero external textures or `.glb` files):
+All previews below were rendered deterministically by `scenecn`'s headless Chromium CI studio (`det=EXACT`, zero external `.glb` or texture files). Browse interactively in the [Live 3D Gallery](https://whytan00.github.io/scenecn/?view=gallery):
 
+### Devices & Hardware (`devices/` · 6 Assets)
 | Flagship Titanium Smartphone (`S · L2`) | Unibody Pro Ultrabook (`S · L2`) |
 | :---: | :---: |
 | ![Flagship Titanium Smartphone](public/previews/flagship-phone/hero.png) | ![Unibody Pro Ultrabook](public/previews/ultrabook-laptop/hero.png) |
-| `npx scenecn add flagship-phone` · 30,358 tris · MIT | `npx scenecn add ultrabook-laptop` · 76,168 tris · MIT |
+| `flagship-phone` · 30,358 tris · MIT | `ultrabook-laptop` · 76,168 tris · MIT |
 
 | AI Tensor Accelerator Module (`S · L2`) | AI Compute Server Rack (`S · L2`) |
 | :---: | :---: |
 | ![AI Tensor Accelerator Module](public/previews/ai-accelerator-chip/hero.png) | ![AI Compute Server Rack](public/previews/server-rack/hero.png) |
-| `npx scenecn add ai-accelerator-chip` · 48,692 tris · MIT | `npx scenecn add server-rack` · 54,368 tris · MIT |
+| `ai-accelerator-chip` · 48,692 tris · MIT | `server-rack` · 54,368 tris · MIT |
 
-| 3D Glass-Core Bar Chart Podium (`S · L2`) | Minimalist Travertine Gallery Stage (`S · L3`) |
+| Reference Studio Headphones (`S · L2`) | 65% Custom CNC Mechanical Keyboard (`S · L2`) |
 | :---: | :---: |
-| ![3D Glass-Core Bar Chart Podium](public/previews/bar-chart-podium/hero.png) | ![Minimalist Travertine Gallery Stage](public/previews/minimalist-gallery-plinth/hero.png) |
-| `npx scenecn add bar-chart-podium` · 38,040 tris · MIT | `npx scenecn add minimalist-gallery-plinth` · 19,904 tris · MIT |
+| ![Reference Studio Headphones](public/previews/studio-headphones/hero.png) | ![65% Custom CNC Mechanical Keyboard](public/previews/mechanical-keyboard/hero.png) |
+| `studio-headphones` · 20,264 tris · MIT | `mechanical-keyboard` · 80,320 tris · MIT |
 
-| Infinity Cyclorama Studio (`S · L3`) | 3D Telemetry Metric Ribbon (`A · L2`) |
+### 3D Data Visualization (`data-viz/` · 4 Assets)
+| 3D Glass-Core Bar Chart Podium (`S · L2`) | 3D Global Network Arcs Globe (`S · L2` · MIT adapted) |
 | :---: | :---: |
-| ![Infinity Cyclorama Studio](public/previews/studio-cyclorama-stage/hero.png) | ![3D Telemetry Metric Ribbon](public/previews/metric-ribbon-stage/hero.png) |
-| `npx scenecn add studio-cyclorama-stage` · 12,522 tris · MIT | `npx scenecn add metric-ribbon-stage` · 18,160 tris · MIT |
+| ![3D Glass-Core Bar Chart Podium](public/previews/bar-chart-podium/hero.png) | ![3D Global Network Arcs Globe](public/previews/globe-network-arcs/hero.png) |
+| `bar-chart-podium` · 38,040 tris · MIT | `globe-network-arcs` · 63,100 tris · MIT |
 
-| Dichroic Glass Prism Monolith (`A · L1`) | Cinematic Track Dolly & Camera Rig (`A · L3`) |
+| 3D Agent & Microservice Topology (`S · L2`) | 3D Telemetry Metric Ribbon (`A · L2`) |
 | :---: | :---: |
-| ![Dichroic Glass Prism Monolith](public/previews/glass-prism-monolith/hero.png) | ![Cinematic Track Dolly & Camera Rig](public/previews/cinematic-dolly-rig/hero.png) |
-| `npx scenecn add glass-prism-monolith` · 6,656 tris · MIT | `npx scenecn add cinematic-dolly-rig` · 30,104 tris · MIT |
+| ![3D Agent & Microservice Topology](public/previews/node-graph-architecture/hero.png) | ![3D Telemetry Metric Ribbon](public/previews/metric-ribbon-stage/hero.png) |
+| `node-graph-architecture` · 28,476 tris · MIT | `metric-ribbon-stage` · 18,160 tris · MIT |
+
+### Vehicles, Materials, Props, Architecture & Studios (`10 Assets`)
+| Cinema Quadcopter Drone (`S · L2` · `vehicles/aerial`) | Autonomous 6-Wheel Rover (`A · L2` · `vehicles/ground`) |
+| :---: | :---: |
+| ![Cinema Quadcopter Drone](public/previews/quadcopter-cinema-drone/hero.png) | ![Autonomous 6-Wheel Rover](public/previews/autonomous-delivery-rover/hero.png) |
+| `quadcopter-cinema-drone` · 35,124 tris · MIT | `autonomous-delivery-rover` · 19,780 tris · MIT |
+
+| PBR Shader Ball & Swatch Suite (`S · L1` · `materials/metals`) | Brushed Metal Fintech Card (`S · L1` · `props/desk`) |
+| :---: | :---: |
+| ![PBR Shader Ball Suite](public/previews/pbr-shader-ball-suite/hero.png) | ![Brushed Metal Fintech Card](public/previews/floating-credit-card/hero.png) |
+| `pbr-shader-ball-suite` · 40,912 tris · MIT | `floating-credit-card` · 3,252 tris · MIT |
+
+| Minimalist Travertine Gallery (`S · L3` · `architecture`) | Procedural Glass Skyscraper (`A · L3` · `architecture` · MIT adapted) |
+| :---: | :---: |
+| ![Minimalist Travertine Gallery](public/previews/minimalist-gallery-plinth/hero.png) | ![Procedural Glass Skyscraper](public/previews/procedural-glass-tower/hero.png) |
+| `minimalist-gallery-plinth` · 19,904 tris · MIT | `procedural-glass-tower` · 41,152 tris · MIT |
+
+| Infinity Cyclorama Studio (`S · L3` · `rigs-and-lighting`) | Cinematic Track Dolly Rig (`A · L3` · `rigs-and-lighting`) |
+| :---: | :---: |
+| ![Infinity Cyclorama Studio](public/previews/studio-cyclorama-stage/hero.png) | ![Cinematic Track Dolly Rig](public/previews/cinematic-dolly-rig/hero.png) |
+| `studio-cyclorama-stage` · 12,522 tris · MIT | `cinematic-dolly-rig` · 30,104 tris · MIT |
+
+| Dichroic Glass Prism Monolith (`A · L1` · `props/optics`) | Procedural fBM Exoplanet Orrery (`A · L2` · `props/optics` · MIT adapted) |
+| :---: | :---: |
+| ![Dichroic Glass Prism Monolith](public/previews/glass-prism-monolith/hero.png) | ![Procedural fBM Exoplanet Orrery](public/previews/procedural-exoplanet/hero.png) |
+| `glass-prism-monolith` · 6,656 tris · MIT | `procedural-exoplanet` · 7,556 tris · MIT |
 
 ---
 
-## Quick Start (60 Seconds)
+## Quick Start (Zero-Install · Works in Any Empty Directory)
 
-### 1. Install a 3D Asset Into Your Video Project (Zero Lock-In)
+### 1. Browse & Install a 3D Asset Into Your Project (Zero Lock-In)
 
-Like `shadcn/ui`, `scenecn add` copies clean, self-contained TypeScript + lightweight `_core/` helpers directly into your project. Your only runtime dependency is `three`.
+Like `shadcn/ui`, `add` copies clean, self-contained TypeScript + lightweight `_core/` helpers directly into your project. Your only runtime dependency is `three`.
 
 ```bash
-# Browse assets ranked by quality tier (S -> A -> B)
-npx scenecn list
+# Browse all 20 assets ranked by quality tier (S -> A -> B) without cloning
+npx -y github:WhyTan00/scenecn list
 
 # Copy standalone TypeScript source into your project
-npx scenecn add flagship-phone --out src/3d/scenecn
+npx -y github:WhyTan00/scenecn add flagship-phone --out src/3d/scenecn
 ```
 
 ### 2. Drive Deterministic Video Frames Anywhere
@@ -101,25 +130,25 @@ See [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) for complete copy-paste templat
 
 ### Taxonomy & Quality Tiering
 
-Every asset lives in a semantic 2-level directory (`registry/assets/<category>/<subcategory>/<slug>/`) and exposes explicit **Quality Tier** + **Complexity Level** metadata across `registry.json`, `llms.txt`, the Web Gallery, and MCP search:
+Every asset lives in a semantic 2-level directory (`registry/assets/<category>/<subcategory>/<slug>/`) and exposes explicit **Quality Tier** + **Complexity Level** metadata across `registry.json`, `llms.txt`, the URL-synced Web Gallery, and MCP search:
 
-- **Categories**: `devices/`, `data-viz/`, `architecture/`, `props/`, `rigs-and-lighting/`, `vehicles/`, `materials/`
+- **7 Active Categories**: `devices` (6), `data-viz` (4), `props` (3), `architecture` (2), `rigs-and-lighting` (2), `vehicles` (2), `materials` (1).
 - **Quality Tiers** *(default recall ranks `S > A > B`)*:
   - **`S` (`showcase`)**: Studio-grade hero craftsmanship, full chamfered PBR, path-tracer verified, multi-angle renders, and documented creative reproducibility.
   - **`A` (`verified`)**: Production-ready asset passing full contract, normalization, and visual checks.
   - **`B` (`community`)**: Low-friction community contribution passing core Asset Contract, render-safety, and commercial license gates.
 - **Complexity Levels**: `L1` (Prop / Material Study) · `L2` (Hero Product / Data Asset, `1m` normalized) · `L3` (Architectural Stage / Studio / Camera Rig).
 
-### MCP Server & Agent Skill
+### Zero-Install MCP Server & Agent Skill
 
-Connect any MCP-compatible Coding Agent (Claude Code, Codex, Cursor, Antigravity) to `scenecn`:
+Connect any MCP-compatible Coding Agent (Claude Code, Codex, Cursor, Antigravity) to `scenecn` with zero local clone:
 
 ```json
 {
   "mcpServers": {
     "scenecn": {
       "command": "npx",
-      "args": ["scenecn", "mcp"]
+      "args": ["-y", "github:WhyTan00/scenecn", "mcp"]
     }
   }
 }
@@ -131,7 +160,7 @@ Exposed MCP tools:
 - `fetch_asset` — retrieve complete standalone TypeScript source files ready to drop straight into your project.
 - `list_taxonomy` — inspect the full 2-level category tree and live tier counts.
 
-Prefer static discovery? Point your agent to [`registry/llms.txt`](registry/llms.txt), [`registry/llms-full.txt`](registry/llms-full.txt), or [`SKILL.md`](SKILL.md).
+Static discovery endpoints: [`https://whytan00.github.io/scenecn/llms.txt`](https://whytan00.github.io/scenecn/llms.txt) · [`llms-full.txt`](https://whytan00.github.io/scenecn/llms-full.txt) · [`registry.json`](https://whytan00.github.io/scenecn/registry.json) · [`sitemap.xml`](https://whytan00.github.io/scenecn/sitemap.xml) · [`SKILL.md`](SKILL.md).
 
 ---
 
@@ -145,51 +174,23 @@ Prefer static discovery? Point your agent to [`registry/llms.txt`](registry/llms
 
 ## Creative Provenance, Reproducibility & Social Showcase Cards
 
-Every asset directory encourages transparent creative context for **reproducibility, community learning, inspiration lineage, and author attribution**:
+Every asset directory records transparent creative context for **reproducibility, community learning, inspiration lineage, and author attribution**:
 
 ```text
 registry/assets/<category>/<subcategory>/<slug>/
 ├── index.ts          # Native Three.js procedural factory (Asset Contract)
 ├── meta.json         # Taxonomy, Tier (S/A/B), Complexity (L1/L2/L3), paramsSchema, License
-├── provenance.json   # Creative intent summary, tools, design iterations, author attribution & license declaration
+├── provenance.json   # Creative intent summary, tools, iterations, author attribution & license declaration
 ├── prompt.md         # Optional full creative brief & proportion breakdown
 └── refs/             # Optional lightweight reference sketches (<= 250KB each, license cleared)
 ```
 
-`scenecn build` links **`provenance + prompt.md + refs <-> TypeScript source <-> CI-rendered hero, 4-view quad, and 1200×630 attributed social share card`**.
-
 ![Attributed Social Showcase Card Example](public/previews/flagship-phone/card.png)
 
-Open the [Interactive 3D Workbench](https://whytan00.github.io/scenecn/) and click **Share Showcase Card** on any asset to download its attributed PNG card or share straight to X.
+Open the [Interactive 3D Workbench](https://whytan00.github.io/scenecn/) and click **Share Showcase Card** on any asset to download its attributed 1200×630 PNG card or share straight to X.
 
 ---
 
-## CLI Reference
+## Open-Source Lineage & License
 
-```bash
-pnpm install
-pnpm run dev                 # Launch local 3D Workbench & Gallery (timeline + realtime/path-traced + bounds)
-pnpm run scenecn init my-prop --category props --subcategory optics
-pnpm run validate            # Static render-safety + schema + bounds + runtime determinism checks
-pnpm run build               # Compile registry.json, llms.txt, public/r/*.json, CLI & static gallery
-pnpm run render:previews     # Headless Playwright Chromium hero + 4-view quad + social card render
-pnpm run scenecn submit my-prop  # Validate, build registry, and prepare a standardized GitHub PR
-```
-
----
-
-## Community & Contributing
-
-Want to add your signature 3D asset to the registry?
-1. Check open bounties in **[WISHLIST.md](WISHLIST.md)** (or propose your own).
-2. Scaffold in 10 seconds with `npx scenecn init <slug>`.
-3. Preview locally with `npx scenecn dev <slug>` and submit via `npx scenecn submit <slug>`.
-4. Every PR automatically runs contract validation and renders 4-view inspection sheets in GitHub Actions!
-
-Read **[CONTRIBUTING.md](CONTRIBUTING.md)** for full details and **[docs/PROVENANCE-AND-TIERING.md](docs/PROVENANCE-AND-TIERING.md)** for the `S / A / B` tiering rubric.
-
----
-
-## License
-
-MIT License © 2026 [WhyTan00](https://github.com/WhyTan00). All seed assets are MIT-licensed and commercially safe.
+MIT License © 2026 [WhyTan00](https://github.com/WhyTan00). All 20 assets are MIT-licensed and commercially safe. Three community-inspired procedural assets preserve full upstream author attribution, source URLs, and MIT notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (`vasturiano/three-globe`, `dgreenheck/threejs-procedural-planets`, `Aljullu/threejs-procedural-building-generator`).

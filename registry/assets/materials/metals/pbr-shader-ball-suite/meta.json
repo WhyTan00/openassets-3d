@@ -1,0 +1,68 @@
+{
+  "id": "pbr-shader-ball-suite",
+  "slug": "pbr-shader-ball-suite",
+  "name": "PBR Shader Ball & Material Swatch Suite",
+  "summary": "Studio calibration shader ball with nested brushed titanium cutaway shells, copper core, optical glass halo, and four procedural PBR swatches (copper, glass, walnut, travertine).",
+  "category": "materials",
+  "subcategory": "metals",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 40912,
+  "license": "MIT",
+  "tags": [
+    "shader-ball",
+    "pbr",
+    "materials",
+    "titanium",
+    "copper",
+    "glass",
+    "walnut",
+    "calibration"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.98,
+      0.72,
+      1.24
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "primaryFinish": {
+      "type": "color",
+      "label": "Hero Shell Metal",
+      "default": "#c7cdd6"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "Calibration Ring",
+      "default": "#38bdf8"
+    },
+    "orbitSpeed": {
+      "type": "number",
+      "label": "Turntable Speed",
+      "default": 1.0,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.25
+    }
+  }
+}

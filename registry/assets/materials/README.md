@@ -1,5 +1,6 @@
 # Procedural PBR Materials (`registry/assets/materials/`)
 
-Community category ready for standalone procedural shader balls, machined metal finishes, acoustic panels, and architectural surface presets.
+Currently shipping:
+- `metals/pbr-shader-ball-suite` (Tier S · L1) — brushed titanium cutaway shell, copper core, optical glass halo, and 4 procedural PBR swatches (copper, optical glass, walnut wood, honed travertine).
 
-Run `npx scenecn init <your-slug> --category materials --subcategory surfaces` or claim an open bounty in [WISHLIST.md](../../../WISHLIST.md).
+Contribute more standalone material studies via `pnpm run scenecn init <slug> --category materials --subcategory surfaces` or claim an item in [WISHLIST.md](../../../WISHLIST.md).

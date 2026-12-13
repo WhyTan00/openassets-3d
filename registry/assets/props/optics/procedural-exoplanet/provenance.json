@@ -1,0 +1,28 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "procedural-exoplanet",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00 (adapted from Daniel Greenheck / threejs-procedural-planets)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "fBM Spherical Elevation Displacement"],
+  "promptSummary": "Procedural fBM-displaced exoplanet with ocean-to-snow elevation biomes, glowing atmospheric halo, translucent planetary rings, orbiting moonlet, and dark observatory pedestal.",
+  "promptFile": "prompt.md",
+  "designNotes": "Multi-octave noise spherical displacement and biome color ramp adapted from Daniel Greenheck's MIT-licensed dgreenheck/threejs-procedural-planets repository and rebuilt with scenecn's deterministic fbm2D engine.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Adapted spherical noise biome displacement from dgreenheck/threejs-procedural-planets (MIT), added observatory plinth, planetary rings, and orbiting moonlet."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/dgreenheck/threejs-procedural-planets",
+      "caption": "Daniel Greenheck — threejs-procedural-planets noise displacement & biome shading (Copyright (c) 2023 Daniel Greenheck)",
+      "license": "MIT"
+    }
+  ],
+  "licenseDeclaration": "Adapted from dgreenheck/threejs-procedural-planets (MIT License, Copyright (c) 2023 Daniel Greenheck) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+}

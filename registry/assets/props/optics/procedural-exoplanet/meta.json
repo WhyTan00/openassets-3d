@@ -1,0 +1,76 @@
+{
+  "id": "procedural-exoplanet",
+  "slug": "procedural-exoplanet",
+  "name": "Procedural fBM Exoplanet Orrery",
+  "summary": "Deterministic fBM terrain-displaced exoplanet with elevation biomes, atmospheric glow halo, translucent planetary rings, orbiting moonlet, and CNC observatory stand.",
+  "category": "props",
+  "subcategory": "optics",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L2",
+  "style": "cinematic",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 7556,
+  "license": "MIT",
+  "tags": [
+    "planet",
+    "exoplanet",
+    "space",
+    "procedural-terrain",
+    "fbm",
+    "orrery",
+    "sci-fi",
+    "optics"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from Daniel Greenheck / threejs-procedural-planets)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.08,
+      0.72,
+      1.38
+    ],
+    "target": [
+      0,
+      0.44,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "seed": {
+      "type": "number",
+      "label": "Terrain Seed",
+      "default": 42,
+      "min": 1,
+      "max": 999,
+      "step": 1
+    },
+    "terrainAmplitude": {
+      "type": "number",
+      "label": "Mountain Relief",
+      "default": 0.048,
+      "min": 0.01,
+      "max": 0.09,
+      "step": 0.005
+    },
+    "ringColor": {
+      "type": "color",
+      "label": "Planetary Ring",
+      "default": "#d4b06a"
+    },
+    "atmosphereColor": {
+      "type": "color",
+      "label": "Atmosphere Glow",
+      "default": "#38bdf8"
+    }
+  }
+}

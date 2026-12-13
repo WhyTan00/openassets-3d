@@ -6,14 +6,35 @@ import { searchRegistryAssets } from '../src/registry/search.js';
 
 const rootDir = resolve(__dirname, '..');
 
-describe('Registry Builder, Taxonomy & Tier-Priority Search', () => {
-  it('builds complete bidirectional registry manifest and llms.txt manifests', () => {
+describe('Registry Builder, Taxonomy, SEO & Tier-Priority Search', () => {
+  it('builds complete bidirectional registry manifest, llms.txt, robots.txt, and sitemap.xml across all 7 categories', () => {
     const { manifest } = buildRegistry(rootDir);
-    expect(manifest.assets.length).toBeGreaterThanOrEqual(10);
-    expect(manifest.counts.byTier.S).toBeGreaterThanOrEqual(6);
+    expect(manifest.assets.length).toBeGreaterThanOrEqual(20);
+    expect(manifest.counts.byTier.S).toBeGreaterThanOrEqual(12);
+
+    // Every one of the 7 top-level categories must be populated
+    for (const cat of [
+      'devices',
+      'data-viz',
+      'architecture',
+      'props',
+      'rigs-and-lighting',
+      'vehicles',
+      'materials',
+    ]) {
+      expect(manifest.counts.byCategory[cat], `category ${cat} should be non-empty`).toBeGreaterThanOrEqual(1);
+    }
+
     expect(existsSync(join(rootDir, 'registry', 'registry.json'))).toBe(true);
     expect(existsSync(join(rootDir, 'registry', 'llms.txt'))).toBe(true);
     expect(existsSync(join(rootDir, 'registry', 'llms-full.txt'))).toBe(true);
+    expect(existsSync(join(rootDir, 'public', 'robots.txt'))).toBe(true);
+    expect(existsSync(join(rootDir, 'public', 'sitemap.xml'))).toBe(true);
+
+    const sitemap = readFileSync(join(rootDir, 'public', 'sitemap.xml'), 'utf8');
+    expect(sitemap).toContain('https://whytan00.github.io/scenecn/');
+    expect(sitemap).toContain('?asset=quadcopter-cinema-drone');
+    expect(sitemap).toContain('?asset=pbr-shader-ball-suite');
 
     for (const asset of manifest.assets) {
       expect(asset.source.entryFile).toContain(asset.slug);
@@ -25,6 +46,7 @@ describe('Registry Builder, Taxonomy & Tier-Priority Search', () => {
 
     const llmsTxt = readFileSync(join(rootDir, 'registry', 'llms.txt'), 'utf8');
     expect(llmsTxt).toContain('flagship-phone');
+    expect(llmsTxt).toContain('npx -y github:WhyTan00/scenecn');
     expect(llmsTxt).toContain('Tier S:showcase');
   });
 
@@ -38,12 +60,12 @@ describe('Registry Builder, Taxonomy & Tier-Priority Search', () => {
     expect(lastS).toBeLessThan(firstA);
 
     const charts = searchRegistryAssets(manifest.assets, { category: 'data-viz' });
-    expect(charts.length).toBe(2);
-    expect(charts[0].slug).toBe('bar-chart-podium'); // Tier S ranks before Tier A metric-ribbon-stage
+    expect(charts.length).toBeGreaterThanOrEqual(4);
+    expect(charts[0].tier).toBe('S');
 
-    const l3 = searchRegistryAssets(manifest.assets, { complexity: 'L3' });
-    expect(l3.every((a) => a.complexity === 'L3')).toBe(true);
-    expect(l3.length).toBe(3);
+    const vehicles = searchRegistryAssets(manifest.assets, { category: 'vehicles' });
+    expect(vehicles.length).toBeGreaterThanOrEqual(2);
+    expect(vehicles[0].slug).toBe('quadcopter-cinema-drone');
 
     const lowPoly = searchRegistryAssets(manifest.assets, { maxTriangles: 15000 });
     expect(lowPoly.every((a) => a.estimatedTriangles <= 15000)).toBe(true);

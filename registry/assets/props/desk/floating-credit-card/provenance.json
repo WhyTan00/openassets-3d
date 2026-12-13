@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "floating-credit-card",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "ISO 7810 ID-1 Procedural Card"],
+  "promptSummary": "Luxury brushed dark-titanium fintech metal card with machined gold beveled perimeter, sculpted recessed EMV chip with contact grooves, procedural guilloche face, and keynote flip animation.",
+  "promptFile": "prompt.md",
+  "designNotes": "Uses synthetic placeholder numbers and procedural guilloche artwork with zero third-party card network trademarks.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Constructed ISO-ratio beveled titanium slab, Canvas2D metallic guilloche face, sculpted gold EMV chip with grooves, rear magnetic stripe, and keynote hover flip."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural fintech prop authored for scenecn under the MIT License with synthetic placeholder text and no proprietary logos."
+}

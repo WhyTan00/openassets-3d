@@ -1,0 +1,72 @@
+{
+  "id": "node-graph-architecture",
+  "slug": "node-graph-architecture",
+  "name": "3D Agent & Microservice Topology",
+  "summary": "Animated 3D system architecture stage with a central glass orchestrator core, five satellite worker nodes, curved glowing spline conduits, and deterministic traveling signal packets.",
+  "category": "data-viz",
+  "subcategory": "diagrams",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 28476,
+  "license": "MIT",
+  "tags": [
+    "architecture",
+    "node-graph",
+    "agents",
+    "microservices",
+    "topology",
+    "system-design",
+    "data-viz"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.05,
+      0.82,
+      1.22
+    ],
+    "target": [
+      0,
+      0.22,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "orchestratorColor": {
+      "type": "color",
+      "label": "Core Signal Color",
+      "default": "#38bdf8"
+    },
+    "workerColor": {
+      "type": "color",
+      "label": "Worker Signal Color",
+      "default": "#a855f7"
+    },
+    "deckColor": {
+      "type": "color",
+      "label": "Blueprint Deck",
+      "default": "#121824"
+    },
+    "packetSpeed": {
+      "type": "number",
+      "label": "Packet Flow Speed",
+      "default": 1.0,
+      "min": 0.2,
+      "max": 3.0,
+      "step": 0.2
+    }
+  }
+}

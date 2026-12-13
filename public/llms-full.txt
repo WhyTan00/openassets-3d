@@ -5,8 +5,8 @@
 
 - Repository: https://github.com/WhyTan00/scenecn
 - Interactive Gallery: https://whytan00.github.io/scenecn/
-- Install into your project (shadcn-style): `npx scenecn add <slug> --out src/3d`
-- MCP Server: `npx scenecn mcp` (exposes `search_assets`, `get_asset`, `fetch_asset`, `list_taxonomy`)
+- Install into your project (zero-install, shadcn-style): `npx -y github:WhyTan00/scenecn add <slug> --out src/3d/scenecn`
+- MCP Server: `npx -y github:WhyTan00/scenecn mcp` (exposes `search_assets`, `get_asset`, `fetch_asset`, `list_taxonomy`)
 - Quality Tiers: S (showcase hero) > A (verified production) > B (community). Default recall prioritizes S and A.
 - Complexity Levels: L1 (prop) · L2 (hero asset, 1m normalized) · L3 (architectural stage or camera rig).
 
@@ -16,7 +16,7 @@
 - Summary: Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.
 - Specs: style=minimalist | render=realtime+pathtraced | triangles≈19904 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: architecture, gallery, plinth, pedestal, travertine, walnut, stage, interior
-- Install: `npx scenecn add minimalist-gallery-plinth`
+- Install: `npx -y github:WhyTan00/scenecn add minimalist-gallery-plinth`
 - Source: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts` | Provenance: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/provenance.json` | Preview: `public/previews/minimalist-gallery-plinth/hero.png`
 - Creative Intent (Reproducibility): Warm minimalist architectural exhibition stage with honed travertine dais, fluted walnut feature wall, brushed brass inlays, cantilevered warm skylight canopy, and central display plinth.
 - Parameters: brassAccent: color (default="#c9a46c"); skylightColor: color (default="#fff1d6"); skylightIntensity: number (default=2.1); fluteCount: number (default=18)
@@ -25,16 +25,34 @@
 - Summary: Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.
 - Specs: style=editorial | render=realtime+pathtraced | triangles≈38040 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: bar-chart, data-viz, kpi, metrics, keynote, podium, glass, infographic
-- Install: `npx scenecn add bar-chart-podium`
+- Install: `npx -y github:WhyTan00/scenecn add bar-chart-podium`
 - Source: `registry/assets/data-viz/charts/bar-chart-podium/index.ts` | Provenance: `registry/assets/data-viz/charts/bar-chart-podium/provenance.json` | Preview: `public/previews/bar-chart-podium/hero.png`
 - Creative Intent (Reproducibility): Keynote-grade 3D bar chart sculpture on a stepped matte-metal and brushed-brass podium with frosted glass sleeves encasing glowing metric cores and staggered exponential growth animation.
 - Parameters: valuesCsv: string (default="32,48,41,68,84,100"); primaryColor: color (default="#38bdf8"); highlightColor: color (default="#f59e0b"); podiumColor: color (default="#161b24"); glassSleeves: boolean (default=true)
+
+### globe-network-arcs — 3D Global Network Arcs Globe [Tier S:showcase | L2 | data-viz/diagrams]
+- Summary: Dark-obsidian telemetry globe mounted on a brushed brass meridian cradle with continental dot clusters, glowing great-circle network arcs, and traveling data packets.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈63100 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: globe, network, arcs, cdn, latency, earth, data-viz, map
+- Install: `npx -y github:WhyTan00/scenecn add globe-network-arcs`
+- Source: `registry/assets/data-viz/diagrams/globe-network-arcs/index.ts` | Provenance: `registry/assets/data-viz/diagrams/globe-network-arcs/provenance.json` | Preview: `public/previews/globe-network-arcs/hero.png`
+- Creative Intent (Reproducibility): Dark clearcoat telemetry globe suspended in a brass meridian cradle with deterministic hub dot clusters, elevated great-circle QuadraticBezier network arcs, and animated signal packets.
+- Parameters: oceanColor: color (default="#0c1628"); arcColor: color (default="#38bdf8"); secondaryArcColor: color (default="#f59e0b"); rotationTurns: number (default=1)
+
+### node-graph-architecture — 3D Agent & Microservice Topology [Tier S:showcase | L2 | data-viz/diagrams]
+- Summary: Animated 3D system architecture stage with a central glass orchestrator core, five satellite worker nodes, curved glowing spline conduits, and deterministic traveling signal packets.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈28476 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: architecture, node-graph, agents, microservices, topology, system-design, data-viz
+- Install: `npx -y github:WhyTan00/scenecn add node-graph-architecture`
+- Source: `registry/assets/data-viz/diagrams/node-graph-architecture/index.ts` | Provenance: `registry/assets/data-viz/diagrams/node-graph-architecture/provenance.json` | Preview: `public/previews/node-graph-architecture/hero.png`
+- Creative Intent (Reproducibility): Dark blueprint telemetry deck hosting an elevated glass-and-titanium orchestrator core linked via glowing arced conduits to five specialized worker nodes with traveling white signal packets.
+- Parameters: orchestratorColor: color (default="#38bdf8"); workerColor: color (default="#a855f7"); deckColor: color (default="#121824"); packetSpeed: number (default=1)
 
 ### ai-accelerator-chip — AI Tensor Accelerator Module [Tier S:showcase | L2 | devices/semiconductors]
 - Summary: Datacenter AI silicon interposer with dual iridescent lithography compute dies, 8 HBM3e stacks, instanced SMD capacitors, and an explodable copper-fin vapor chamber heatsink.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈48692 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: ai-chip, gpu, silicon, npu, hbm, semiconductor, exploded-view, hardware
-- Install: `npx scenecn add ai-accelerator-chip`
+- Install: `npx -y github:WhyTan00/scenecn add ai-accelerator-chip`
 - Source: `registry/assets/devices/semiconductors/ai-accelerator-chip/index.ts` | Provenance: `registry/assets/devices/semiconductors/ai-accelerator-chip/provenance.json` | Preview: `public/previews/ai-accelerator-chip/hero.png`
 - Creative Intent (Reproducibility): Datacenter AI tensor chip module featuring dual iridescent compute dies, eight HBM3e stacks, instanced perimeter SMD capacitors, nickel retention frame, and an animated exploding copper vapor-chamber heatsink.
 - Parameters: substrateColor: color (default="#0e2824"); glowColor: color (default="#38bdf8"); explodeLift: number (default=0.24); showHeatsink: boolean (default=true)
@@ -43,43 +61,97 @@
 - Summary: CNC-machined brushed titanium flagship smartphone with sapphire triple-lens camera island, procedural OLED telemetry display, and keynote hover animation.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈30358 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: smartphone, iphone, titanium, mobile, keynote, product-reveal, oled, hardware
-- Install: `npx scenecn add flagship-phone`
+- Install: `npx -y github:WhyTan00/scenecn add flagship-phone`
 - Source: `registry/assets/devices/mobile/flagship-phone/index.ts` | Provenance: `registry/assets/devices/mobile/flagship-phone/provenance.json` | Preview: `public/previews/flagship-phone/hero.png`
 - Creative Intent (Reproducibility): Photoreal grade-5 brushed titanium flagship smartphone with beveled flat rails, recessed sapphire triple-camera array, tactile buttons, and deterministic OLED keynote display.
 - Parameters: bodyColor: color (default="#8d9299"); accentColor: color (default="#38bdf8"); screenBrightness: number (default=1.08); hoverAmplitude: number (default=0.025); turntableTurns: number (default=1)
+
+### mechanical-keyboard — 65% Custom CNC Mechanical Keyboard [Tier S:showcase | L2 | devices/computing]
+- Summary: 65% CNC-machined brushed aluminum mechanical keyboard tilted at 6.5° with solid brass weight bar, sculpted two-tone PBT keycaps, knurled rotary knob, and animated typing wave.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈80320 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: keyboard, mechanical-keyboard, custom-keyboard, developer, typing, desk, hardware
+- Install: `npx -y github:WhyTan00/scenecn add mechanical-keyboard`
+- Source: `registry/assets/devices/computing/mechanical-keyboard/index.ts` | Provenance: `registry/assets/devices/computing/mechanical-keyboard/provenance.json` | Preview: `public/previews/mechanical-keyboard/hero.png`
+- Creative Intent (Reproducibility): 65% custom CNC brushed aluminum mechanical keyboard angled at 6.5 degrees with two-tone PBT keycaps, orange Esc/Enter accents, brass rotary knob, rear brass bar, and animated typing ripple.
+- Parameters: caseColor: color (default="#252b36"); keycapColor: color (default="#dce1e8"); accentKeyColor: color (default="#f97316"); underglowColor: color (default="#38bdf8")
 
 ### server-rack — AI Compute Server Rack [Tier S:showcase | L2 | devices/infrastructure]
 - Summary: 42U-proportioned datacenter GPU cabinet with modular compute blades, CNC pull handles, curved fiber-optic patch cables, copper liquid-cooling manifold, and pulsing telemetry LEDs.
 - Specs: style=industrial | render=realtime+pathtraced | triangles≈54368 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: server, datacenter, rack, gpu-cluster, cloud, infrastructure, fiber-optic, ai-compute
-- Install: `npx scenecn add server-rack`
+- Install: `npx -y github:WhyTan00/scenecn add server-rack`
 - Source: `registry/assets/devices/infrastructure/server-rack/index.ts` | Provenance: `registry/assets/devices/infrastructure/server-rack/provenance.json` | Preview: `public/previews/server-rack/hero.png`
 - Creative Intent (Reproducibility): Industrial AI compute server rack cabinet with top network switch, modular louvered GPU blades, CNC pull handles, curved fiber patch cables, copper liquid-cooling manifold, and deterministic LED waves.
 - Parameters: chassisColor: color (default="#1b2029"); telemetryColor: color (default="#38bdf8"); alertColor: color (default="#22c55e"); bladeCount: number (default=7); pulseSpeed: number (default=1)
+
+### studio-headphones — Reference Aluminum Studio Headphones [Tier S:showcase | L2 | devices/mobile]
+- Summary: Anodized over-ear reference headphones on a minimalist aluminum display stand, featuring dual stainless headband rails, ergonomic oval cushions, and machined rotary crown.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈20264 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: headphones, audio, spatial-audio, aluminum, music, podcast, wearable, hardware
+- Install: `npx -y github:WhyTan00/scenecn add studio-headphones`
+- Source: `registry/assets/devices/mobile/studio-headphones/index.ts` | Provenance: `registry/assets/devices/mobile/studio-headphones/provenance.json` | Preview: `public/previews/studio-headphones/hero.png`
+- Creative Intent (Reproducibility): Anodized over-ear reference studio headphones on a dark display stand with twin polished stainless headband rails, fabric-sheen crown cushion, elliptical aluminum cups, and rotary crown dial.
+- Parameters: cupColor: color (default="#c7cdd6"); cushionColor: color (default="#232833"); accentColor: color (default="#38bdf8"); turntableTurns: number (default=1)
 
 ### ultrabook-laptop — Unibody Pro Ultrabook [Tier S:showcase | L2 | devices/computing]
 - Summary: CNC-anodized aluminum ultrabook with articulated hinge, instanced backlit chiclet keyboard, glass trackpad, Thunderbolt ports, and deterministic Code-to-Video IDE screen.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈76168 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: laptop, ultrabook, macbook, aluminum, ide, software-demo, keynote, hardware
-- Install: `npx scenecn add ultrabook-laptop`
+- Install: `npx -y github:WhyTan00/scenecn add ultrabook-laptop`
 - Source: `registry/assets/devices/computing/ultrabook-laptop/index.ts` | Provenance: `registry/assets/devices/computing/ultrabook-laptop/provenance.json` | Preview: `public/previews/ultrabook-laptop/hero.png`
 - Creative Intent (Reproducibility): Unibody brushed aluminum ultrabook with articulated hinge, backlit instanced keyboard, glass Force Touch trackpad, side USB-C ports, and procedural IDE viewport.
 - Parameters: chassisColor: color (default="#c7ccd4"); accentColor: color (default="#38bdf8"); openAngleDeg: number (default=108); animateLid: boolean (default=true); screenBrightness: number (default=1.05)
+
+### pbr-shader-ball-suite — PBR Shader Ball & Material Swatch Suite [Tier S:showcase | L1 | materials/metals]
+- Summary: Studio calibration shader ball with nested brushed titanium cutaway shells, copper core, optical glass halo, and four procedural PBR swatches (copper, glass, walnut, travertine).
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈40912 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: shader-ball, pbr, materials, titanium, copper, glass, walnut, calibration
+- Install: `npx -y github:WhyTan00/scenecn add pbr-shader-ball-suite`
+- Source: `registry/assets/materials/metals/pbr-shader-ball-suite/index.ts` | Provenance: `registry/assets/materials/metals/pbr-shader-ball-suite/provenance.json` | Preview: `public/previews/pbr-shader-ball-suite/hero.png`
+- Creative Intent (Reproducibility): Industry-style PBR shader ball calibration rig with cutaway brushed titanium shells exposing a copper core, optical glass meridian halo, and four procedural material reference swatches.
+- Parameters: primaryFinish: color (default="#c7cdd6"); accentColor: color (default="#38bdf8"); orbitSpeed: number (default=1)
+
+### floating-credit-card — Brushed Metal Fintech Card [Tier S:showcase | L1 | props/desk]
+- Summary: ISO-proportioned brushed dark-titanium fintech metal card with chamfered gold edge, sculpted EMV contact chip, procedural typography, magnetic stripe, and keynote flip reveal.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈3252 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: credit-card, fintech, payments, titanium, metal-card, banking, keynote, prop
+- Install: `npx -y github:WhyTan00/scenecn add floating-credit-card`
+- Source: `registry/assets/props/desk/floating-credit-card/index.ts` | Provenance: `registry/assets/props/desk/floating-credit-card/provenance.json` | Preview: `public/previews/floating-credit-card/hero.png`
+- Creative Intent (Reproducibility): Luxury brushed dark-titanium fintech metal card with machined gold beveled perimeter, sculpted recessed EMV chip with contact grooves, procedural guilloche face, and keynote flip animation.
+- Parameters: cardColor: color (default="#171c26"); accentColor: color (default="#d8b06c"); holderName: string (default="SCENECN STUDIO"); flipTurns: number (default=1)
 
 ### studio-cyclorama-stage — Infinity Cyclorama & Softbox Studio [Tier S:showcase | L3 | rigs-and-lighting/studios]
 - Summary: Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈12522 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: studio, cyclorama, lighting, softbox, turntable, keynote, stage, rig
-- Install: `npx scenecn add studio-cyclorama-stage`
+- Install: `npx -y github:WhyTan00/scenecn add studio-cyclorama-stage`
 - Source: `registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/index.ts` | Provenance: `registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/provenance.json` | Preview: `public/previews/studio-cyclorama-stage/hero.png`
 - Creative Intent (Reproducibility): Commercial product photography studio featuring an extruded curved infinity cyclorama, overhead truss gantry, articulated glowing softboxes, and a calibrated motorized titanium turntable.
 - Parameters: coveColor: color (default="#1a202c"); keyTint: color (default="#f8fafc"); rimTint: color (default="#38bdf8"); turntableTurns: number (default=1)
+
+### quadcopter-cinema-drone — Cinema Quadcopter Drone [Tier S:showcase | L2 | vehicles/aerial]
+- Summary: Carbon-matte aerial cinema quadcopter with four swept folding arms, brushless copper-stator motors, high-speed propellers, nav LEDs, and a counter-stabilized 3-axis camera gimbal.
+- Specs: style=industrial | render=realtime+pathtraced | triangles≈35124 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: drone, quadcopter, aerial, gimbal, uav, robotics, cinema, vehicles
+- Install: `npx -y github:WhyTan00/scenecn add quadcopter-cinema-drone`
+- Source: `registry/assets/vehicles/aerial/quadcopter-cinema-drone/index.ts` | Provenance: `registry/assets/vehicles/aerial/quadcopter-cinema-drone/provenance.json` | Preview: `public/previews/quadcopter-cinema-drone/hero.png`
+- Creative Intent (Reproducibility): Industrial aerial cinema quadcopter drone with sculpted carbon-matte fuselage, folding swept arms, visible copper motor stators, aviation port/starboard LEDs, and counter-stabilized underside gimbal.
+- Parameters: bodyColor: color (default="#242a34"); accentColor: color (default="#f97316"); rotorSpinTurns: number (default=12); hoverAmplitude: number (default=0.032)
+
+### procedural-glass-tower — Procedural Setback Glass Skyscraper [Tier A:verified | L3 | architecture/exhibition]
+- Summary: Parametric architectural glass tower with three setback tiers, bronze curtain-wall mullions, honed travertine plaza, warm illuminated cores, and penthouse crown spire.
+- Specs: style=minimalist | render=realtime+pathtraced | triangles≈41152 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: skyscraper, architecture, tower, building, procedural-architecture, glass, plaza, urban
+- Install: `npx -y github:WhyTan00/scenecn add procedural-glass-tower`
+- Source: `registry/assets/architecture/exhibition/procedural-glass-tower/index.ts` | Provenance: `registry/assets/architecture/exhibition/procedural-glass-tower/provenance.json` | Preview: `public/previews/procedural-glass-tower/hero.png`
+- Creative Intent (Reproducibility): Parametric architectural glass tower with three setback volumes, bronze vertical mullions, cantilevered stone spandrels, warm illuminated interior floors, and honed travertine plaza.
+- Parameters: floors: number (default=12); glassTint: color (default="#a5d8ff"); mullionColor: color (default="#c5a268"); interiorGlowColor: color (default="#ffe4b5")
 
 ### metric-ribbon-stage — 3D Telemetry Metric Ribbon Stage [Tier A:verified | L2 | data-viz/charts]
 - Summary: Luminous 3D growth spline curve with translucent area curtain, comparison trendline, machined milestone nodes, and a deterministic traveling telemetry probe.
 - Specs: style=editorial | render=realtime+pathtraced | triangles≈18160 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: line-chart, growth-curve, ribbon, telemetry, data-viz, saas, analytics
-- Install: `npx scenecn add metric-ribbon-stage`
+- Install: `npx -y github:WhyTan00/scenecn add metric-ribbon-stage`
 - Source: `registry/assets/data-viz/charts/metric-ribbon-stage/index.ts` | Provenance: `registry/assets/data-viz/charts/metric-ribbon-stage/provenance.json` | Preview: `public/previews/metric-ribbon-stage/hero.png`
 - Creative Intent (Reproducibility): Dark metallic coordinate deck carrying a glowing CatmullRom 3D growth spline, translucent glass area ribbon, secondary comparison curve, machined milestone nodes, and animated cursor probe.
 - Parameters: curveColor: color (default="#38bdf8"); secondaryColor: color (default="#a855f7"); deckColor: color (default="#121824"); ribbonOpacity: number (default=0.42)
@@ -88,17 +160,35 @@
 - Summary: Precision-beveled high-IOR optical glass triangular prism with iridescent inner core, orbiting chrome ring, and luminous CNC base — ideal for path-tracing calibration.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈6656 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: glass, prism, optics, refraction, pathtracing, sculpture, crystal, prop
-- Install: `npx scenecn add glass-prism-monolith`
+- Install: `npx -y github:WhyTan00/scenecn add glass-prism-monolith`
 - Source: `registry/assets/props/optics/glass-prism-monolith/index.ts` | Provenance: `registry/assets/props/optics/glass-prism-monolith/provenance.json` | Preview: `public/previews/glass-prism-monolith/hero.png`
 - Creative Intent (Reproducibility): Optical crystal triangular monolith with beveled glass edges, suspended glowing octahedron core, orbiting polished chrome ring, and dark titanium luminous base.
 - Parameters: glassTint: color (default="#eaf6ff"); coreAccent: color (default="#38bdf8"); ior: number (default=1.62); iridescence: number (default=0.75)
+
+### procedural-exoplanet — Procedural fBM Exoplanet Orrery [Tier A:verified | L2 | props/optics]
+- Summary: Deterministic fBM terrain-displaced exoplanet with elevation biomes, atmospheric glow halo, translucent planetary rings, orbiting moonlet, and CNC observatory stand.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈7556 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: planet, exoplanet, space, procedural-terrain, fbm, orrery, sci-fi, optics
+- Install: `npx -y github:WhyTan00/scenecn add procedural-exoplanet`
+- Source: `registry/assets/props/optics/procedural-exoplanet/index.ts` | Provenance: `registry/assets/props/optics/procedural-exoplanet/provenance.json` | Preview: `public/previews/procedural-exoplanet/hero.png`
+- Creative Intent (Reproducibility): Procedural fBM-displaced exoplanet with ocean-to-snow elevation biomes, glowing atmospheric halo, translucent planetary rings, orbiting moonlet, and dark observatory pedestal.
+- Parameters: seed: number (default=42); terrainAmplitude: number (default=0.048); ringColor: color (default="#d4b06a"); atmosphereColor: color (default="#38bdf8")
 
 ### cinematic-dolly-rig — Cinematic Track Dolly & Camera Rig [Tier A:verified | L3 | rigs-and-lighting/cameras]
 - Summary: Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.
 - Specs: style=industrial | render=realtime+pathtraced | triangles≈30104 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: camera, dolly, rig, cinema, track, motion-control, filmmaking, lens
-- Install: `npx scenecn add cinematic-dolly-rig`
+- Install: `npx -y github:WhyTan00/scenecn add cinematic-dolly-rig`
 - Source: `registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/index.ts` | Provenance: `registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/provenance.json` | Preview: `public/previews/cinematic-dolly-rig/hero.png`
 - Creative Intent (Reproducibility): Cinema track dolly rig with stainless steel rails, machined cross-ties, four rolling wheels, fluid head, box cinema camera with matte box and coated prime lens, plus deterministic camera pose helper.
 - Parameters: trackLength: number (default=2); cameraBodyColor: color (default="#1b2028"); tallyColor: color (default="#ef4444"); targetZOffset: number (default=-1.1)
+
+### autonomous-delivery-rover — Autonomous 6-Wheel Delivery Rover [Tier A:verified | L2 | vehicles/ground]
+- Summary: Six-wheel rocker-bogie autonomous urban delivery rover with clearcoat cargo pod, glowing front/rear LED visors, synchronized wheel spin, and a 360° rooftop LiDAR turret.
+- Specs: style=industrial | render=realtime+pathtraced | triangles≈19780 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: rover, autonomous, robotics, delivery, lidar, ev, vehicles, mobility
+- Install: `npx -y github:WhyTan00/scenecn add autonomous-delivery-rover`
+- Source: `registry/assets/vehicles/ground/autonomous-delivery-rover/index.ts` | Provenance: `registry/assets/vehicles/ground/autonomous-delivery-rover/provenance.json` | Preview: `public/previews/autonomous-delivery-rover/hero.png`
+- Creative Intent (Reproducibility): Six-wheel autonomous urban delivery rover with clearcoat white cargo shell, dark rocker-bogie suspension, glowing front LED visor, and spinning rooftop optical LiDAR dome.
+- Parameters: shellColor: color (default="#e6eaef"); accentColor: color (default="#38bdf8"); lidarSpeed: number (default=2); wheelTurns: number (default=2)
 

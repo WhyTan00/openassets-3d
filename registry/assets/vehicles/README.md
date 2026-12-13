@@ -1,5 +1,7 @@
 # Vehicles & Mobility (`registry/assets/vehicles/`)
 
-Community category ready for aerial drones, electric vehicles, autonomous shuttles, and aerospace hardware.
+Currently shipping:
+- `aerial/quadcopter-cinema-drone` (Tier S · L2)
+- `ground/autonomous-delivery-rover` (Tier A · L2)
 
-Run `npx scenecn init <your-slug> --category vehicles --subcategory aerial` or claim an open bounty in [WISHLIST.md](../../../WISHLIST.md).
+Contribute more vehicles (satellites, EVs, aerospace concepts) via `pnpm run scenecn init <slug> --category vehicles --subcategory aerial` or claim an item in [WISHLIST.md](../../../WISHLIST.md).

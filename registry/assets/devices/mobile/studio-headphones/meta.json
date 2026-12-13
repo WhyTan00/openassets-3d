@@ -1,0 +1,73 @@
+{
+  "id": "studio-headphones",
+  "slug": "studio-headphones",
+  "name": "Reference Aluminum Studio Headphones",
+  "summary": "Anodized over-ear reference headphones on a minimalist aluminum display stand, featuring dual stainless headband rails, ergonomic oval cushions, and machined rotary crown.",
+  "category": "devices",
+  "subcategory": "mobile",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 20264,
+  "license": "MIT",
+  "tags": [
+    "headphones",
+    "audio",
+    "spatial-audio",
+    "aluminum",
+    "music",
+    "podcast",
+    "wearable",
+    "hardware"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.05,
+      0.72,
+      1.38
+    ],
+    "target": [
+      0,
+      0.48,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "cupColor": {
+      "type": "color",
+      "label": "Aluminum Cup Finish",
+      "default": "#c7cdd6"
+    },
+    "cushionColor": {
+      "type": "color",
+      "label": "Cushion Fabric",
+      "default": "#232833"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "Status LED",
+      "default": "#38bdf8"
+    },
+    "turntableTurns": {
+      "type": "number",
+      "label": "Showcase Rotations",
+      "default": 1.0,
+      "min": 0,
+      "max": 2.0,
+      "step": 0.25
+    }
+  }
+}

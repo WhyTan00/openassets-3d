@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "studio-headphones",
+  "createdAt": "2026-12-14",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Ergonomic Tube & Lathe Earcups"],
+  "promptSummary": "Anodized over-ear reference studio headphones on a dark display stand with twin polished stainless headband rails, fabric-sheen crown cushion, elliptical aluminum cups, and rotary crown dial.",
+  "promptFile": "prompt.md",
+  "designNotes": "Uses non-uniform elliptical cup scaling and fabric sheen physical parameters to create authentic studio audio hardware silhouettes.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Constructed dual-rail curved headband, cushioned bridge, telescoping stainless stems, elliptical chamfered aluminum cups, memory-foam ear pads, rotary crown, and display stand."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural audio hardware asset authored for scenecn under the MIT License."
+}
