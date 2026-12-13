@@ -4,6 +4,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/scenecn/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
 
+[![npm: @whytan/scenecn](https://img.shields.io/npm/v/@whytan/scenecn?color=cb3837&label=npm)](https://www.npmjs.com/package/@whytan/scenecn)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](LICENSE)
 [![Three.js r187+](https://img.shields.io/badge/Three.js-r187%2B-0f172a.svg)](https://threejs.org/)
 [![Assets: 20 across 7 Categories](https://img.shields.io/badge/Assets-20%20%2F%207%20Categories-818cf8.svg)](https://whytan00.github.io/scenecn/?view=gallery)
@@ -23,7 +24,7 @@ The **Code-to-Video** wave (HyperFrames, Remotion, Three.js / WebGPU, and AI Cod
 | **Code-to-Video Frame Safety** | Random timers / ad-hoc loops | **Strict `update(time, progress)` determinism verified pixel-for-pixel** |
 | **Framework Lock-In** | Often tied to R3F / specific runtime | **Native `THREE.Group` — works in HyperFrames, Remotion, R3F & vanilla HTML** |
 | **Rendering Fidelity** | Flat uncalibrated primitives | **Chamfered CNC geometry, PBR maps, procedural HDRI & `three-gpu-pathtracer` WebGPU** |
-| **AI Coding Agent Discovery** | Manual downloading & path wiring | **Zero-install MCP Server + tier-ranked `llms.txt` + `npx -y github:WhyTan00/scenecn`** |
+| **AI Coding Agent Discovery** | Manual downloading & path wiring | **Zero-install MCP Server + tier-ranked `llms.txt` + `npx -y @whytan/scenecn`** |
 
 ---
 
@@ -94,10 +95,10 @@ Like `shadcn/ui`, `add` copies clean, self-contained TypeScript + lightweight `_
 
 ```bash
 # Browse all 20 assets ranked by quality tier (S -> A -> B) without cloning
-npx -y github:WhyTan00/scenecn list
+npx -y @whytan/scenecn list
 
 # Copy standalone TypeScript source into your project
-npx -y github:WhyTan00/scenecn add flagship-phone --out src/3d/scenecn
+npx -y @whytan/scenecn add flagship-phone --out src/3d/scenecn
 ```
 
 ### 2. Drive Deterministic Video Frames Anywhere
@@ -148,7 +149,7 @@ Connect any MCP-compatible Coding Agent (Claude Code, Codex, Cursor, Antigravity
   "mcpServers": {
     "scenecn": {
       "command": "npx",
-      "args": ["-y", "github:WhyTan00/scenecn", "mcp"]
+      "args": ["-y", "@whytan/scenecn", "mcp"]
     }
   }
 }

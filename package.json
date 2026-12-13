@@ -1,6 +1,9 @@
 {
-  "name": "scenecn",
+  "name": "@whytan/scenecn",
   "version": "0.2.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
   "type": "module",
   "license": "MIT",
@@ -29,7 +32,7 @@
     "asset-registry"
   ],
   "bin": {
-    "scenecn": "./lib/cli/index.js"
+    "scenecn": "lib/cli/index.js"
   },
   "exports": {
     ".": {
@@ -65,7 +68,7 @@
   },
   "scripts": {
     "dev": "vite --port 4173",
-    "build:lib": "tsc -p tsconfig.build.json && chmod +x lib/cli/index.js lib/mcp/server.js",
+    "build:lib": "tsc -p tsconfig.build.json && chmod 755 lib/cli/index.js lib/mcp/server.js",
     "build:registry": "tsx src/cli/index.ts build",
     "build:web": "vite build",
     "build": "pnpm run build:registry && pnpm run build:lib && pnpm run build:web",

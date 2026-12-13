@@ -151,7 +151,7 @@ async function mountActiveAsset(resetCamera = true): Promise<void> {
   el.hudAssetName.textContent = activeEntry.name;
   el.hudBadges.innerHTML = `<span class="badge badge-tier-${activeEntry.tier}">Tier ${activeEntry.tier} · ${activeEntry.tierLabel}</span> <span class="badge badge-level">${activeEntry.complexity}</span>`;
   el.hudStats.textContent = `${tris.toLocaleString()} tris · ${sz}m`;
-  el.installCmd.textContent = `npx -y github:WhyTan00/scenecn add ${activeEntry.slug}`;
+  el.installCmd.textContent = `npx -y @whytan/scenecn add ${activeEntry.slug}`;
 
   await renderer.notifySceneChanged();
 }

@@ -2,7 +2,7 @@
 
 > **面向 Code-to-Video 时代的 shadcn 式 3D 代码组件库** — Git 原生、写实 PBR 的 Three.js / WebGPU 3D 资产注册表，内置双模式渲染底座（实时 PBR + GPU 路径追踪）、确定性帧动画契约、免安装 CLI 与 MCP Server。
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [在线 3D 预览画廊](https://whytan00.github.io/scenecn/) · [资产契约规范](docs/ASSET-CONTRACT.md) · [贡献指南](CONTRIBUTING.md) · [社区需求清单 (Wishlist)](WISHLIST.md) · [第三方开源致谢](THIRD_PARTY_NOTICES.md) · [冷启动推广手册](docs/LAUNCH-PLAYBOOK.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [npm 包 `@whytan/scenecn`](https://www.npmjs.com/package/@whytan/scenecn) · [在线 3D 预览画廊](https://whytan00.github.io/scenecn/) · [资产契约规范](docs/ASSET-CONTRACT.md) · [贡献指南](CONTRIBUTING.md) · [社区需求清单 (Wishlist)](WISHLIST.md) · [第三方开源致谢](THIRD_PARTY_NOTICES.md) · [冷启动推广手册](docs/LAUNCH-PLAYBOOK.md)
 
 ---
 
@@ -17,7 +17,7 @@
 | **视频渲染确定性** | 常含随机或实时计时器，跳帧漂移 | **强制 `update(time, progress)` 确定性契约，逐像素一致** |
 | **框架兼容性** | 经常绑定特定 React 生态 | **原生 `THREE.Group`，无缝兼容 HyperFrames、Remotion、R3F 与纯 HTML** |
 | **写实质感** | 简陋方块与默认塑料材质 | **CNC 倒角几何、程序化 PBR 贴图、软箱 HDRI 与 `three-gpu-pathtracer` WebGPU** |
-| **AI Agent 消费** | 手工找素材、手写加载器 | **零安装 MCP Server + 分级 `llms.txt` + `npx -y github:WhyTan00/scenecn`** |
+| **AI Agent 消费** | 手工找素材、手写加载器 | **零安装 MCP Server + 分级 `llms.txt` + `npx -y @whytan/scenecn`** |
 
 ---
 
@@ -86,10 +86,10 @@
 
 ```bash
 # 按质量分级（S -> A -> B）浏览全部 20 个资产
-npx -y github:WhyTan00/scenecn list
+npx -y @whytan/scenecn list
 
 # 将独立 TypeScript 源码与轻量 _core 辅助模块拷贝到项目目录（零运行时锁定）
-npx -y github:WhyTan00/scenecn add flagship-phone --out src/3d/scenecn
+npx -y @whytan/scenecn add flagship-phone --out src/3d/scenecn
 ```
 
 ### 2. 在 Claude Code / Codex / Cursor / Antigravity 中接入零安装 MCP Server
@@ -99,7 +99,7 @@ npx -y github:WhyTan00/scenecn add flagship-phone --out src/3d/scenecn
   "mcpServers": {
     "scenecn": {
       "command": "npx",
-      "args": ["-y", "github:WhyTan00/scenecn", "mcp"]
+      "args": ["-y", "@whytan/scenecn", "mcp"]
     }
   }
 }

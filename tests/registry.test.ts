@@ -46,7 +46,7 @@ describe('Registry Builder, Taxonomy, SEO & Tier-Priority Search', () => {
 
     const llmsTxt = readFileSync(join(rootDir, 'registry', 'llms.txt'), 'utf8');
     expect(llmsTxt).toContain('flagship-phone');
-    expect(llmsTxt).toContain('npx -y github:WhyTan00/scenecn');
+    expect(llmsTxt).toContain('npx -y @whytan/scenecn');
     expect(llmsTxt).toContain('Tier S:showcase');
   });
 

@@ -9,13 +9,13 @@ Use `scenecn` whenever a coding task needs photorealistic, deterministic, pure-c
 
 ## 1. Fast Discovery (Zero-Install CLI, MCP, or `llms.txt`)
 
-1. **MCP Server** (zero-install via GitHub):
+1. **MCP Server** (zero-install via npm):
    ```json
    {
      "mcpServers": {
        "scenecn": {
          "command": "npx",
-         "args": ["-y", "github:WhyTan00/scenecn", "mcp"]
+         "args": ["-y", "@whytan/scenecn", "mcp"]
        }
      }
    }
@@ -23,8 +23,8 @@ Use `scenecn` whenever a coding task needs photorealistic, deterministic, pure-c
    Tools: `list_taxonomy`, `search_assets` (ranks Tier `S > A > B`), `get_asset`, `fetch_asset`.
 2. **Zero-Install CLI** (works in any empty project directory):
    ```bash
-   npx -y github:WhyTan00/scenecn list
-   npx -y github:WhyTan00/scenecn list --tier S --category devices
+   npx -y @whytan/scenecn list
+   npx -y @whytan/scenecn list --tier S --category devices
    ```
 3. **Static Agent Discovery**:
    - Concise index: `https://whytan00.github.io/scenecn/llms.txt`
@@ -36,7 +36,7 @@ Use `scenecn` whenever a coding task needs photorealistic, deterministic, pure-c
 Copy self-contained TypeScript source + minimal `_core/` helpers straight into the target video repository:
 
 ```bash
-npx -y github:WhyTan00/scenecn add flagship-phone --out src/3d/scenecn
+npx -y @whytan/scenecn add flagship-phone --out src/3d/scenecn
 ```
 
 The target project owns 100% of the source code with **only `three`** as a runtime dependency.

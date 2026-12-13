@@ -5,8 +5,9 @@
 
 - Repository: https://github.com/WhyTan00/scenecn
 - Interactive Gallery: https://whytan00.github.io/scenecn/
-- Install into your project (zero-install, shadcn-style): `npx -y github:WhyTan00/scenecn add <slug> --out src/3d/scenecn`
-- MCP Server: `npx -y github:WhyTan00/scenecn mcp` (exposes `search_assets`, `get_asset`, `fetch_asset`, `list_taxonomy`)
+- npm Package: https://www.npmjs.com/package/@whytan/scenecn
+- Install into your project (zero-install, shadcn-style): `npx -y @whytan/scenecn add <slug> --out src/3d/scenecn`
+- MCP Server: `npx -y @whytan/scenecn mcp` (exposes `search_assets`, `get_asset`, `fetch_asset`, `list_taxonomy`)
 - Quality Tiers: S (showcase hero) > A (verified production) > B (community). Default recall prioritizes S and A.
 - Complexity Levels: L1 (prop) · L2 (hero asset, 1m normalized) · L3 (architectural stage or camera rig).
 
@@ -16,139 +17,139 @@
 - Summary: Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.
 - Specs: style=minimalist | render=realtime+pathtraced | triangles≈19904 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: architecture, gallery, plinth, pedestal, travertine, walnut, stage, interior
-- Install: `npx -y github:WhyTan00/scenecn add minimalist-gallery-plinth`
+- Install: `npx -y @whytan/scenecn add minimalist-gallery-plinth`
 - Source: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts` | Provenance: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/provenance.json` | Preview: `public/previews/minimalist-gallery-plinth/hero.png`
 
 ### bar-chart-podium — 3D Glass-Core Bar Chart Podium [Tier S:showcase | L2 | data-viz/charts]
 - Summary: Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.
 - Specs: style=editorial | render=realtime+pathtraced | triangles≈38040 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: bar-chart, data-viz, kpi, metrics, keynote, podium, glass, infographic
-- Install: `npx -y github:WhyTan00/scenecn add bar-chart-podium`
+- Install: `npx -y @whytan/scenecn add bar-chart-podium`
 - Source: `registry/assets/data-viz/charts/bar-chart-podium/index.ts` | Provenance: `registry/assets/data-viz/charts/bar-chart-podium/provenance.json` | Preview: `public/previews/bar-chart-podium/hero.png`
 
 ### globe-network-arcs — 3D Global Network Arcs Globe [Tier S:showcase | L2 | data-viz/diagrams]
 - Summary: Dark-obsidian telemetry globe mounted on a brushed brass meridian cradle with continental dot clusters, glowing great-circle network arcs, and traveling data packets.
 - Specs: style=editorial | render=realtime+pathtraced | triangles≈63100 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: globe, network, arcs, cdn, latency, earth, data-viz, map
-- Install: `npx -y github:WhyTan00/scenecn add globe-network-arcs`
+- Install: `npx -y @whytan/scenecn add globe-network-arcs`
 - Source: `registry/assets/data-viz/diagrams/globe-network-arcs/index.ts` | Provenance: `registry/assets/data-viz/diagrams/globe-network-arcs/provenance.json` | Preview: `public/previews/globe-network-arcs/hero.png`
 
 ### node-graph-architecture — 3D Agent & Microservice Topology [Tier S:showcase | L2 | data-viz/diagrams]
 - Summary: Animated 3D system architecture stage with a central glass orchestrator core, five satellite worker nodes, curved glowing spline conduits, and deterministic traveling signal packets.
 - Specs: style=editorial | render=realtime+pathtraced | triangles≈28476 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: architecture, node-graph, agents, microservices, topology, system-design, data-viz
-- Install: `npx -y github:WhyTan00/scenecn add node-graph-architecture`
+- Install: `npx -y @whytan/scenecn add node-graph-architecture`
 - Source: `registry/assets/data-viz/diagrams/node-graph-architecture/index.ts` | Provenance: `registry/assets/data-viz/diagrams/node-graph-architecture/provenance.json` | Preview: `public/previews/node-graph-architecture/hero.png`
 
 ### ai-accelerator-chip — AI Tensor Accelerator Module [Tier S:showcase | L2 | devices/semiconductors]
 - Summary: Datacenter AI silicon interposer with dual iridescent lithography compute dies, 8 HBM3e stacks, instanced SMD capacitors, and an explodable copper-fin vapor chamber heatsink.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈48692 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: ai-chip, gpu, silicon, npu, hbm, semiconductor, exploded-view, hardware
-- Install: `npx -y github:WhyTan00/scenecn add ai-accelerator-chip`
+- Install: `npx -y @whytan/scenecn add ai-accelerator-chip`
 - Source: `registry/assets/devices/semiconductors/ai-accelerator-chip/index.ts` | Provenance: `registry/assets/devices/semiconductors/ai-accelerator-chip/provenance.json` | Preview: `public/previews/ai-accelerator-chip/hero.png`
 
 ### flagship-phone — Flagship Titanium Smartphone [Tier S:showcase | L2 | devices/mobile]
 - Summary: CNC-machined brushed titanium flagship smartphone with sapphire triple-lens camera island, procedural OLED telemetry display, and keynote hover animation.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈30358 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: smartphone, iphone, titanium, mobile, keynote, product-reveal, oled, hardware
-- Install: `npx -y github:WhyTan00/scenecn add flagship-phone`
+- Install: `npx -y @whytan/scenecn add flagship-phone`
 - Source: `registry/assets/devices/mobile/flagship-phone/index.ts` | Provenance: `registry/assets/devices/mobile/flagship-phone/provenance.json` | Preview: `public/previews/flagship-phone/hero.png`
 
 ### mechanical-keyboard — 65% Custom CNC Mechanical Keyboard [Tier S:showcase | L2 | devices/computing]
 - Summary: 65% CNC-machined brushed aluminum mechanical keyboard tilted at 6.5° with solid brass weight bar, sculpted two-tone PBT keycaps, knurled rotary knob, and animated typing wave.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈80320 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: keyboard, mechanical-keyboard, custom-keyboard, developer, typing, desk, hardware
-- Install: `npx -y github:WhyTan00/scenecn add mechanical-keyboard`
+- Install: `npx -y @whytan/scenecn add mechanical-keyboard`
 - Source: `registry/assets/devices/computing/mechanical-keyboard/index.ts` | Provenance: `registry/assets/devices/computing/mechanical-keyboard/provenance.json` | Preview: `public/previews/mechanical-keyboard/hero.png`
 
 ### server-rack — AI Compute Server Rack [Tier S:showcase | L2 | devices/infrastructure]
 - Summary: 42U-proportioned datacenter GPU cabinet with modular compute blades, CNC pull handles, curved fiber-optic patch cables, copper liquid-cooling manifold, and pulsing telemetry LEDs.
 - Specs: style=industrial | render=realtime+pathtraced | triangles≈54368 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: server, datacenter, rack, gpu-cluster, cloud, infrastructure, fiber-optic, ai-compute
-- Install: `npx -y github:WhyTan00/scenecn add server-rack`
+- Install: `npx -y @whytan/scenecn add server-rack`
 - Source: `registry/assets/devices/infrastructure/server-rack/index.ts` | Provenance: `registry/assets/devices/infrastructure/server-rack/provenance.json` | Preview: `public/previews/server-rack/hero.png`
 
 ### studio-headphones — Reference Aluminum Studio Headphones [Tier S:showcase | L2 | devices/mobile]
 - Summary: Anodized over-ear reference headphones on a minimalist aluminum display stand, featuring dual stainless headband rails, ergonomic oval cushions, and machined rotary crown.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈20264 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: headphones, audio, spatial-audio, aluminum, music, podcast, wearable, hardware
-- Install: `npx -y github:WhyTan00/scenecn add studio-headphones`
+- Install: `npx -y @whytan/scenecn add studio-headphones`
 - Source: `registry/assets/devices/mobile/studio-headphones/index.ts` | Provenance: `registry/assets/devices/mobile/studio-headphones/provenance.json` | Preview: `public/previews/studio-headphones/hero.png`
 
 ### ultrabook-laptop — Unibody Pro Ultrabook [Tier S:showcase | L2 | devices/computing]
 - Summary: CNC-anodized aluminum ultrabook with articulated hinge, instanced backlit chiclet keyboard, glass trackpad, Thunderbolt ports, and deterministic Code-to-Video IDE screen.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈76168 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: laptop, ultrabook, macbook, aluminum, ide, software-demo, keynote, hardware
-- Install: `npx -y github:WhyTan00/scenecn add ultrabook-laptop`
+- Install: `npx -y @whytan/scenecn add ultrabook-laptop`
 - Source: `registry/assets/devices/computing/ultrabook-laptop/index.ts` | Provenance: `registry/assets/devices/computing/ultrabook-laptop/provenance.json` | Preview: `public/previews/ultrabook-laptop/hero.png`
 
 ### pbr-shader-ball-suite — PBR Shader Ball & Material Swatch Suite [Tier S:showcase | L1 | materials/metals]
 - Summary: Studio calibration shader ball with nested brushed titanium cutaway shells, copper core, optical glass halo, and four procedural PBR swatches (copper, glass, walnut, travertine).
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈40912 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: shader-ball, pbr, materials, titanium, copper, glass, walnut, calibration
-- Install: `npx -y github:WhyTan00/scenecn add pbr-shader-ball-suite`
+- Install: `npx -y @whytan/scenecn add pbr-shader-ball-suite`
 - Source: `registry/assets/materials/metals/pbr-shader-ball-suite/index.ts` | Provenance: `registry/assets/materials/metals/pbr-shader-ball-suite/provenance.json` | Preview: `public/previews/pbr-shader-ball-suite/hero.png`
 
 ### floating-credit-card — Brushed Metal Fintech Card [Tier S:showcase | L1 | props/desk]
 - Summary: ISO-proportioned brushed dark-titanium fintech metal card with chamfered gold edge, sculpted EMV contact chip, procedural typography, magnetic stripe, and keynote flip reveal.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈3252 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: credit-card, fintech, payments, titanium, metal-card, banking, keynote, prop
-- Install: `npx -y github:WhyTan00/scenecn add floating-credit-card`
+- Install: `npx -y @whytan/scenecn add floating-credit-card`
 - Source: `registry/assets/props/desk/floating-credit-card/index.ts` | Provenance: `registry/assets/props/desk/floating-credit-card/provenance.json` | Preview: `public/previews/floating-credit-card/hero.png`
 
 ### studio-cyclorama-stage — Infinity Cyclorama & Softbox Studio [Tier S:showcase | L3 | rigs-and-lighting/studios]
 - Summary: Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈12522 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: studio, cyclorama, lighting, softbox, turntable, keynote, stage, rig
-- Install: `npx -y github:WhyTan00/scenecn add studio-cyclorama-stage`
+- Install: `npx -y @whytan/scenecn add studio-cyclorama-stage`
 - Source: `registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/index.ts` | Provenance: `registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/provenance.json` | Preview: `public/previews/studio-cyclorama-stage/hero.png`
 
 ### quadcopter-cinema-drone — Cinema Quadcopter Drone [Tier S:showcase | L2 | vehicles/aerial]
 - Summary: Carbon-matte aerial cinema quadcopter with four swept folding arms, brushless copper-stator motors, high-speed propellers, nav LEDs, and a counter-stabilized 3-axis camera gimbal.
 - Specs: style=industrial | render=realtime+pathtraced | triangles≈35124 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: drone, quadcopter, aerial, gimbal, uav, robotics, cinema, vehicles
-- Install: `npx -y github:WhyTan00/scenecn add quadcopter-cinema-drone`
+- Install: `npx -y @whytan/scenecn add quadcopter-cinema-drone`
 - Source: `registry/assets/vehicles/aerial/quadcopter-cinema-drone/index.ts` | Provenance: `registry/assets/vehicles/aerial/quadcopter-cinema-drone/provenance.json` | Preview: `public/previews/quadcopter-cinema-drone/hero.png`
 
 ### procedural-glass-tower — Procedural Setback Glass Skyscraper [Tier A:verified | L3 | architecture/exhibition]
 - Summary: Parametric architectural glass tower with three setback tiers, bronze curtain-wall mullions, honed travertine plaza, warm illuminated cores, and penthouse crown spire.
 - Specs: style=minimalist | render=realtime+pathtraced | triangles≈41152 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: skyscraper, architecture, tower, building, procedural-architecture, glass, plaza, urban
-- Install: `npx -y github:WhyTan00/scenecn add procedural-glass-tower`
+- Install: `npx -y @whytan/scenecn add procedural-glass-tower`
 - Source: `registry/assets/architecture/exhibition/procedural-glass-tower/index.ts` | Provenance: `registry/assets/architecture/exhibition/procedural-glass-tower/provenance.json` | Preview: `public/previews/procedural-glass-tower/hero.png`
 
 ### metric-ribbon-stage — 3D Telemetry Metric Ribbon Stage [Tier A:verified | L2 | data-viz/charts]
 - Summary: Luminous 3D growth spline curve with translucent area curtain, comparison trendline, machined milestone nodes, and a deterministic traveling telemetry probe.
 - Specs: style=editorial | render=realtime+pathtraced | triangles≈18160 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: line-chart, growth-curve, ribbon, telemetry, data-viz, saas, analytics
-- Install: `npx -y github:WhyTan00/scenecn add metric-ribbon-stage`
+- Install: `npx -y @whytan/scenecn add metric-ribbon-stage`
 - Source: `registry/assets/data-viz/charts/metric-ribbon-stage/index.ts` | Provenance: `registry/assets/data-viz/charts/metric-ribbon-stage/provenance.json` | Preview: `public/previews/metric-ribbon-stage/hero.png`
 
 ### glass-prism-monolith — Dichroic Glass Prism Monolith [Tier A:verified | L1 | props/optics]
 - Summary: Precision-beveled high-IOR optical glass triangular prism with iridescent inner core, orbiting chrome ring, and luminous CNC base — ideal for path-tracing calibration.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈6656 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: glass, prism, optics, refraction, pathtracing, sculpture, crystal, prop
-- Install: `npx -y github:WhyTan00/scenecn add glass-prism-monolith`
+- Install: `npx -y @whytan/scenecn add glass-prism-monolith`
 - Source: `registry/assets/props/optics/glass-prism-monolith/index.ts` | Provenance: `registry/assets/props/optics/glass-prism-monolith/provenance.json` | Preview: `public/previews/glass-prism-monolith/hero.png`
 
 ### procedural-exoplanet — Procedural fBM Exoplanet Orrery [Tier A:verified | L2 | props/optics]
 - Summary: Deterministic fBM terrain-displaced exoplanet with elevation biomes, atmospheric glow halo, translucent planetary rings, orbiting moonlet, and CNC observatory stand.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈7556 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: planet, exoplanet, space, procedural-terrain, fbm, orrery, sci-fi, optics
-- Install: `npx -y github:WhyTan00/scenecn add procedural-exoplanet`
+- Install: `npx -y @whytan/scenecn add procedural-exoplanet`
 - Source: `registry/assets/props/optics/procedural-exoplanet/index.ts` | Provenance: `registry/assets/props/optics/procedural-exoplanet/provenance.json` | Preview: `public/previews/procedural-exoplanet/hero.png`
 
 ### cinematic-dolly-rig — Cinematic Track Dolly & Camera Rig [Tier A:verified | L3 | rigs-and-lighting/cameras]
 - Summary: Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.
 - Specs: style=industrial | render=realtime+pathtraced | triangles≈30104 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: camera, dolly, rig, cinema, track, motion-control, filmmaking, lens
-- Install: `npx -y github:WhyTan00/scenecn add cinematic-dolly-rig`
+- Install: `npx -y @whytan/scenecn add cinematic-dolly-rig`
 - Source: `registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/index.ts` | Provenance: `registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/provenance.json` | Preview: `public/previews/cinematic-dolly-rig/hero.png`
 
 ### autonomous-delivery-rover — Autonomous 6-Wheel Delivery Rover [Tier A:verified | L2 | vehicles/ground]
 - Summary: Six-wheel rocker-bogie autonomous urban delivery rover with clearcoat cargo pod, glowing front/rear LED visors, synchronized wheel spin, and a 360° rooftop LiDAR turret.
 - Specs: style=industrial | render=realtime+pathtraced | triangles≈19780 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: rover, autonomous, robotics, delivery, lidar, ev, vehicles, mobility
-- Install: `npx -y github:WhyTan00/scenecn add autonomous-delivery-rover`
+- Install: `npx -y @whytan/scenecn add autonomous-delivery-rover`
 - Source: `registry/assets/vehicles/ground/autonomous-delivery-rover/index.ts` | Provenance: `registry/assets/vehicles/ground/autonomous-delivery-rover/provenance.json` | Preview: `public/previews/autonomous-delivery-rover/hero.png`
 

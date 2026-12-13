@@ -155,7 +155,7 @@ export function createScenecnMcpServer(rootDir?: string): Server {
           license: a.license,
           author: a.author,
           tags: a.tags,
-          installCommand: `npx -y github:WhyTan00/scenecn add ${a.slug}`,
+          installCommand: `npx -y @whytan/scenecn add ${a.slug}`,
           previews: a.previews,
           provenanceSummary: a.provenance.promptSummary,
         })),
@@ -183,7 +183,7 @@ export function createScenecnMcpServer(rootDir?: string): Server {
           : undefined;
 
       const snippets = {
-        cliInstall: `npx -y github:WhyTan00/scenecn add ${entry.slug} --out src/3d/scenecn`,
+        cliInstall: `npx -y @whytan/scenecn add ${entry.slug} --out src/3d/scenecn`,
         vanillaThree: `import factory from './3d/scenecn/${entry.slug}.js';\nconst asset = factory.create();\nscene.add(asset.group);\nasset.update(timeSeconds, progress01);`,
         remotion: `const frame = useCurrentFrame();\nconst { fps, durationInFrames } = useVideoConfig();\nasset.update(frame / fps, frame / durationInFrames);`,
         hyperframes: `window.__seek = (t, duration) => { asset.update(t, t / duration); renderer.render(scene, camera); };`,
