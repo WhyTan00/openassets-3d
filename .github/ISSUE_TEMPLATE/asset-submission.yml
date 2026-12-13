@@ -1,0 +1,27 @@
+name: Claim a Wishlist Asset
+description: Claim an open Wishlist bounty so contributors avoid duplicate work
+title: "[Claim]: "
+labels: ["claimed", "community-asset"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Asset Slug from WISHLIST.md
+      placeholder: "e.g., folding-smartphone"
+    validations:
+      required: true
+  - type: dropdown
+    id: target_tier
+    attributes:
+      label: Initial Target Tier
+      options:
+        - Tier B · Community (Fast-track contract & render-safety check)
+        - Tier A · Verified (Full PBR + 4-view visual check)
+        - Tier S · Showcase Hero (Studio-grade + path-tracer verified + prompt.md)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Design Approach & Notes
+      placeholder: "Share your geometry plan, material palette, or inspiration notes."

@@ -1,0 +1,26 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "server-rack",
+  "createdAt": "2026-12-13",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "CatmullRom Fiber Routing"],
+  "promptSummary": "Industrial AI compute server rack cabinet with top network switch, modular louvered GPU blades, CNC pull handles, curved fiber patch cables, copper liquid-cooling manifold, and deterministic LED waves.",
+  "promptFile": "prompt.md",
+  "designNotes": "Deterministic seeded LED phase offsets create lifelike datacenter activity while guaranteeing exact frame-to-frame reproducibility during Code-to-Video rendering.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Constructed 4-post cabinet, leveling feet, 1U top network switch, configurable blade stack, and rear fan bank."
+    },
+    {
+      "round": 2,
+      "note": "Added curved CatmullRom fiber-optic patch tubes and copper quick-disconnect liquid-cooling manifold."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+}

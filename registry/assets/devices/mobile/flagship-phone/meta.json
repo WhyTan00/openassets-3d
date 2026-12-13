@@ -1,0 +1,86 @@
+{
+  "id": "flagship-phone",
+  "slug": "flagship-phone",
+  "name": "Flagship Titanium Smartphone",
+  "summary": "CNC-machined brushed titanium flagship smartphone with sapphire triple-lens camera island, procedural OLED telemetry display, and keynote hover animation.",
+  "category": "devices",
+  "subcategory": "mobile",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 30358,
+  "license": "MIT",
+  "tags": [
+    "smartphone",
+    "iphone",
+    "titanium",
+    "mobile",
+    "keynote",
+    "product-reveal",
+    "oled",
+    "hardware"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.14,
+      0.66,
+      1.65
+    ],
+    "target": [
+      0,
+      0.5,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "bodyColor": {
+      "type": "color",
+      "label": "Titanium Finish",
+      "default": "#8d9299",
+      "description": "Grade-5 brushed titanium chassis color"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "OLED Accent",
+      "default": "#38bdf8",
+      "description": "Primary glowing UI accent color on the OLED screen"
+    },
+    "screenBrightness": {
+      "type": "number",
+      "label": "Display Brightness",
+      "default": 1.08,
+      "min": 0.2,
+      "max": 2.2,
+      "step": 0.05
+    },
+    "hoverAmplitude": {
+      "type": "number",
+      "label": "Hover Float",
+      "default": 0.025,
+      "min": 0,
+      "max": 0.08,
+      "step": 0.005
+    },
+    "turntableTurns": {
+      "type": "number",
+      "label": "Showcase Rotations",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.25
+    }
+  }
+}

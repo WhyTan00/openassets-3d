@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "glass-prism-monolith",
+  "createdAt": "2026-12-13",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Physical Transmission & Iridescence"],
+  "promptSummary": "Optical crystal triangular monolith with beveled glass edges, suspended glowing octahedron core, orbiting polished chrome ring, and dark titanium luminous base.",
+  "promptFile": "prompt.md",
+  "designNotes": "Engineered specifically to highlight refraction, clearcoat, and iridescence differences between realtime WebGL and WebGPU Path Tracing modes.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Created beveled triangular prism extrusion, machined base with dispersion torus, suspended octahedron core, and counter-rotating calibration ring."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+}

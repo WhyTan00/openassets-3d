@@ -1,0 +1,73 @@
+{
+  "id": "ai-accelerator-chip",
+  "slug": "ai-accelerator-chip",
+  "name": "AI Tensor Accelerator Module",
+  "summary": "Datacenter AI silicon interposer with dual iridescent lithography compute dies, 8 HBM3e stacks, instanced SMD capacitors, and an explodable copper-fin vapor chamber heatsink.",
+  "category": "devices",
+  "subcategory": "semiconductors",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 48692,
+  "license": "MIT",
+  "tags": [
+    "ai-chip",
+    "gpu",
+    "silicon",
+    "npu",
+    "hbm",
+    "semiconductor",
+    "exploded-view",
+    "hardware"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.02,
+      0.8,
+      1.1
+    ],
+    "target": [
+      0,
+      0.18,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "substrateColor": {
+      "type": "color",
+      "label": "PCB Substrate",
+      "default": "#0e2824"
+    },
+    "glowColor": {
+      "type": "color",
+      "label": "Tensor Die Glow",
+      "default": "#38bdf8"
+    },
+    "explodeLift": {
+      "type": "number",
+      "label": "Heatsink Explode Lift",
+      "default": 0.24,
+      "min": 0,
+      "max": 0.5,
+      "step": 0.02
+    },
+    "showHeatsink": {
+      "type": "boolean",
+      "label": "Show Vapor Chamber",
+      "default": true
+    }
+  }
+}

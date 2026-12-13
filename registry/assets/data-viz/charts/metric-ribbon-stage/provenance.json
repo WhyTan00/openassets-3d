@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "metric-ribbon-stage",
+  "createdAt": "2026-12-13",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "CatmullRom Spline Curtain"],
+  "promptSummary": "Dark metallic coordinate deck carrying a glowing CatmullRom 3D growth spline, translucent glass area ribbon, secondary comparison curve, machined milestone nodes, and animated cursor probe.",
+  "promptFile": "prompt.md",
+  "designNotes": "Generates the vertical area curtain procedurally from sampled curve points so line tube and glass curtain meet cleanly with zero gaps.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Built beveled coordinate deck, calibrated rail backdrop, dual trend tubes, area curtain geometry, and animated probe."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+}

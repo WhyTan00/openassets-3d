@@ -1,0 +1,1208 @@
+{
+  "S": [
+    {
+      "id": "minimalist-gallery-plinth",
+      "slug": "minimalist-gallery-plinth",
+      "name": "Minimalist Travertine Gallery Stage",
+      "summary": "Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.",
+      "category": "architecture",
+      "subcategory": "exhibition",
+      "path": "registry/assets/architecture/exhibition/minimalist-gallery-plinth",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L3",
+      "style": "minimalist",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "warm-gallery",
+      "normalization": "stage-scale",
+      "estimatedTriangles": 19904,
+      "license": "MIT",
+      "tags": [
+        "architecture",
+        "gallery",
+        "plinth",
+        "pedestal",
+        "travertine",
+        "walnut",
+        "stage",
+        "interior"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          2.25,
+          1.48,
+          2.75
+        ],
+        "target": [
+          0,
+          0.72,
+          0
+        ],
+        "fov": 36
+      },
+      "paramsSchema": {
+        "brassAccent": {
+          "type": "color",
+          "label": "Brass Trim",
+          "default": "#c9a46c"
+        },
+        "skylightColor": {
+          "type": "color",
+          "label": "Skylight Tint",
+          "default": "#fff1d6"
+        },
+        "skylightIntensity": {
+          "type": "number",
+          "label": "Skylight Intensity",
+          "default": 2.1,
+          "min": 0.4,
+          "max": 4,
+          "step": 0.1
+        },
+        "fluteCount": {
+          "type": "number",
+          "label": "Walnut Flutes",
+          "default": 18,
+          "min": 10,
+          "max": 28,
+          "step": 2
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts",
+        "metaFile": "registry/assets/architecture/exhibition/minimalist-gallery-plinth/meta.json",
+        "lineCount": 215,
+        "sha256": "8a887835a48ed18d",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/architecture/exhibition/minimalist-gallery-plinth/provenance.json",
+        "promptFile": "registry/assets/architecture/exhibition/minimalist-gallery-plinth/prompt.md",
+        "refs": [],
+        "promptSummary": "Warm minimalist architectural exhibition stage with honed travertine dais, fluted walnut feature wall, brushed brass inlays, cantilevered warm skylight canopy, and central display plinth.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Procedural Travertine & Walnut PBR"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural architecture and procedural stone/wood textures authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/minimalist-gallery-plinth/hero.png",
+        "quad": "previews/minimalist-gallery-plinth/quad.png",
+        "card": "previews/minimalist-gallery-plinth/card.png",
+        "galleryQuery": "?asset=minimalist-gallery-plinth"
+      }
+    },
+    {
+      "id": "bar-chart-podium",
+      "slug": "bar-chart-podium",
+      "name": "3D Glass-Core Bar Chart Podium",
+      "summary": "Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.",
+      "category": "data-viz",
+      "subcategory": "charts",
+      "path": "registry/assets/data-viz/charts/bar-chart-podium",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 38040,
+      "license": "MIT",
+      "tags": [
+        "bar-chart",
+        "data-viz",
+        "kpi",
+        "metrics",
+        "keynote",
+        "podium",
+        "glass",
+        "infographic"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.05,
+          0.72,
+          1.3
+        ],
+        "target": [
+          0,
+          0.36,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "valuesCsv": {
+          "type": "string",
+          "label": "Data Values (CSV)",
+          "default": "32,48,41,68,84,100"
+        },
+        "primaryColor": {
+          "type": "color",
+          "label": "Series Color",
+          "default": "#38bdf8"
+        },
+        "highlightColor": {
+          "type": "color",
+          "label": "Peak Accent",
+          "default": "#f59e0b"
+        },
+        "podiumColor": {
+          "type": "color",
+          "label": "Podium Finish",
+          "default": "#161b24"
+        },
+        "glassSleeves": {
+          "type": "boolean",
+          "label": "Frosted Glass Sleeves",
+          "default": true
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/data-viz/charts/bar-chart-podium/index.ts",
+        "metaFile": "registry/assets/data-viz/charts/bar-chart-podium/meta.json",
+        "lineCount": 243,
+        "sha256": "046c053dc4612878",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeOutExpo",
+          "lerp",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/data-viz/charts/bar-chart-podium/provenance.json",
+        "promptFile": "registry/assets/data-viz/charts/bar-chart-podium/prompt.md",
+        "refs": [],
+        "promptSummary": "Keynote-grade 3D bar chart sculpture on a stepped matte-metal and brushed-brass podium with frosted glass sleeves encasing glowing metric cores and staggered exponential growth animation.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Data-Driven Parametric Builder"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/bar-chart-podium/hero.png",
+        "quad": "previews/bar-chart-podium/quad.png",
+        "card": "previews/bar-chart-podium/card.png",
+        "galleryQuery": "?asset=bar-chart-podium"
+      }
+    },
+    {
+      "id": "ai-accelerator-chip",
+      "slug": "ai-accelerator-chip",
+      "name": "AI Tensor Accelerator Module",
+      "summary": "Datacenter AI silicon interposer with dual iridescent lithography compute dies, 8 HBM3e stacks, instanced SMD capacitors, and an explodable copper-fin vapor chamber heatsink.",
+      "category": "devices",
+      "subcategory": "semiconductors",
+      "path": "registry/assets/devices/semiconductors/ai-accelerator-chip",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 48692,
+      "license": "MIT",
+      "tags": [
+        "ai-chip",
+        "gpu",
+        "silicon",
+        "npu",
+        "hbm",
+        "semiconductor",
+        "exploded-view",
+        "hardware"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.02,
+          0.8,
+          1.1
+        ],
+        "target": [
+          0,
+          0.18,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "substrateColor": {
+          "type": "color",
+          "label": "PCB Substrate",
+          "default": "#0e2824"
+        },
+        "glowColor": {
+          "type": "color",
+          "label": "Tensor Die Glow",
+          "default": "#38bdf8"
+        },
+        "explodeLift": {
+          "type": "number",
+          "label": "Heatsink Explode Lift",
+          "default": 0.24,
+          "min": 0,
+          "max": 0.5,
+          "step": 0.02
+        },
+        "showHeatsink": {
+          "type": "boolean",
+          "label": "Show Vapor Chamber",
+          "default": true
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/devices/semiconductors/ai-accelerator-chip/index.ts",
+        "metaFile": "registry/assets/devices/semiconductors/ai-accelerator-chip/meta.json",
+        "lineCount": 336,
+        "sha256": "aa9fc75c663f63b8",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createProceduralCanvasTexture",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/devices/semiconductors/ai-accelerator-chip/provenance.json",
+        "promptFile": "registry/assets/devices/semiconductors/ai-accelerator-chip/prompt.md",
+        "refs": [],
+        "promptSummary": "Datacenter AI tensor chip module featuring dual iridescent compute dies, eight HBM3e stacks, instanced perimeter SMD capacitors, nickel retention frame, and an animated exploding copper vapor-chamber heatsink.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Canvas2D Lithography Shader Map"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry and lithography texture authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/ai-accelerator-chip/hero.png",
+        "quad": "previews/ai-accelerator-chip/quad.png",
+        "card": "previews/ai-accelerator-chip/card.png",
+        "galleryQuery": "?asset=ai-accelerator-chip"
+      }
+    },
+    {
+      "id": "flagship-phone",
+      "slug": "flagship-phone",
+      "name": "Flagship Titanium Smartphone",
+      "summary": "CNC-machined brushed titanium flagship smartphone with sapphire triple-lens camera island, procedural OLED telemetry display, and keynote hover animation.",
+      "category": "devices",
+      "subcategory": "mobile",
+      "path": "registry/assets/devices/mobile/flagship-phone",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 30358,
+      "license": "MIT",
+      "tags": [
+        "smartphone",
+        "iphone",
+        "titanium",
+        "mobile",
+        "keynote",
+        "product-reveal",
+        "oled",
+        "hardware"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.14,
+          0.66,
+          1.65
+        ],
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "bodyColor": {
+          "type": "color",
+          "label": "Titanium Finish",
+          "default": "#8d9299",
+          "description": "Grade-5 brushed titanium chassis color"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "OLED Accent",
+          "default": "#38bdf8",
+          "description": "Primary glowing UI accent color on the OLED screen"
+        },
+        "screenBrightness": {
+          "type": "number",
+          "label": "Display Brightness",
+          "default": 1.08,
+          "min": 0.2,
+          "max": 2.2,
+          "step": 0.05
+        },
+        "hoverAmplitude": {
+          "type": "number",
+          "label": "Hover Float",
+          "default": 0.025,
+          "min": 0,
+          "max": 0.08,
+          "step": 0.005
+        },
+        "turntableTurns": {
+          "type": "number",
+          "label": "Showcase Rotations",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.25
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/devices/mobile/flagship-phone/index.ts",
+        "metaFile": "registry/assets/devices/mobile/flagship-phone/meta.json",
+        "lineCount": 449,
+        "sha256": "0a04b863726bab6e",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "createProceduralCanvasTexture",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/devices/mobile/flagship-phone/provenance.json",
+        "promptFile": "registry/assets/devices/mobile/flagship-phone/prompt.md",
+        "refs": [],
+        "promptSummary": "Photoreal grade-5 brushed titanium flagship smartphone with beveled flat rails, recessed sapphire triple-camera array, tactile buttons, and deterministic OLED keynote display.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Procedural PBR Studio"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License; no proprietary logos or third-party assets included."
+      },
+      "previews": {
+        "hero": "previews/flagship-phone/hero.png",
+        "quad": "previews/flagship-phone/quad.png",
+        "card": "previews/flagship-phone/card.png",
+        "galleryQuery": "?asset=flagship-phone"
+      }
+    },
+    {
+      "id": "server-rack",
+      "slug": "server-rack",
+      "name": "AI Compute Server Rack",
+      "summary": "42U-proportioned datacenter GPU cabinet with modular compute blades, CNC pull handles, curved fiber-optic patch cables, copper liquid-cooling manifold, and pulsing telemetry LEDs.",
+      "category": "devices",
+      "subcategory": "infrastructure",
+      "path": "registry/assets/devices/infrastructure/server-rack",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "industrial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 54368,
+      "license": "MIT",
+      "tags": [
+        "server",
+        "datacenter",
+        "rack",
+        "gpu-cluster",
+        "cloud",
+        "infrastructure",
+        "fiber-optic",
+        "ai-compute"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.05,
+          0.72,
+          1.32
+        ],
+        "target": [
+          0,
+          0.48,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "chassisColor": {
+          "type": "color",
+          "label": "Cabinet Steel",
+          "default": "#1b2029"
+        },
+        "telemetryColor": {
+          "type": "color",
+          "label": "Telemetry LED",
+          "default": "#38bdf8"
+        },
+        "alertColor": {
+          "type": "color",
+          "label": "Health LED",
+          "default": "#22c55e"
+        },
+        "bladeCount": {
+          "type": "number",
+          "label": "Compute Blades",
+          "default": 7,
+          "min": 4,
+          "max": 9,
+          "step": 1
+        },
+        "pulseSpeed": {
+          "type": "number",
+          "label": "Telemetry Pulse",
+          "default": 1,
+          "min": 0.2,
+          "max": 3,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/devices/infrastructure/server-rack/index.ts",
+        "metaFile": "registry/assets/devices/infrastructure/server-rack/meta.json",
+        "lineCount": 305,
+        "sha256": "11b045ba34da7513",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "createSeededRandom",
+          "disposeObject3D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/devices/infrastructure/server-rack/provenance.json",
+        "promptFile": "registry/assets/devices/infrastructure/server-rack/prompt.md",
+        "refs": [],
+        "promptSummary": "Industrial AI compute server rack cabinet with top network switch, modular louvered GPU blades, CNC pull handles, curved fiber patch cables, copper liquid-cooling manifold, and deterministic LED waves.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "CatmullRom Fiber Routing"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/server-rack/hero.png",
+        "quad": "previews/server-rack/quad.png",
+        "card": "previews/server-rack/card.png",
+        "galleryQuery": "?asset=server-rack"
+      }
+    },
+    {
+      "id": "ultrabook-laptop",
+      "slug": "ultrabook-laptop",
+      "name": "Unibody Pro Ultrabook",
+      "summary": "CNC-anodized aluminum ultrabook with articulated hinge, instanced backlit chiclet keyboard, glass trackpad, Thunderbolt ports, and deterministic Code-to-Video IDE screen.",
+      "category": "devices",
+      "subcategory": "computing",
+      "path": "registry/assets/devices/computing/ultrabook-laptop",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 76168,
+      "license": "MIT",
+      "tags": [
+        "laptop",
+        "ultrabook",
+        "macbook",
+        "aluminum",
+        "ide",
+        "software-demo",
+        "keynote",
+        "hardware"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.12,
+          0.76,
+          1.24
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "chassisColor": {
+          "type": "color",
+          "label": "Aluminum Finish",
+          "default": "#c7ccd4"
+        },
+        "accentColor": {
+          "type": "color",
+          "label": "IDE Accent",
+          "default": "#38bdf8"
+        },
+        "openAngleDeg": {
+          "type": "number",
+          "label": "Lid Open Angle (°)",
+          "default": 108,
+          "min": 15,
+          "max": 132,
+          "step": 1
+        },
+        "animateLid": {
+          "type": "boolean",
+          "label": "Animate Lid Reveal",
+          "default": true
+        },
+        "screenBrightness": {
+          "type": "number",
+          "label": "Display Brightness",
+          "default": 1.05,
+          "min": 0.2,
+          "max": 2,
+          "step": 0.05
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/devices/computing/ultrabook-laptop/index.ts",
+        "metaFile": "registry/assets/devices/computing/ultrabook-laptop/meta.json",
+        "lineCount": 422,
+        "sha256": "ecfa93fba91d7edc",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createProceduralCanvasTexture",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "lerp",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/devices/computing/ultrabook-laptop/provenance.json",
+        "promptFile": "registry/assets/devices/computing/ultrabook-laptop/prompt.md",
+        "refs": [],
+        "promptSummary": "Unibody brushed aluminum ultrabook with articulated hinge, backlit instanced keyboard, glass Force Touch trackpad, side USB-C ports, and procedural IDE viewport.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "InstancedMesh Keyboard Builder"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/ultrabook-laptop/hero.png",
+        "quad": "previews/ultrabook-laptop/quad.png",
+        "card": "previews/ultrabook-laptop/card.png",
+        "galleryQuery": "?asset=ultrabook-laptop"
+      }
+    },
+    {
+      "id": "studio-cyclorama-stage",
+      "slug": "studio-cyclorama-stage",
+      "name": "Infinity Cyclorama & Softbox Studio",
+      "summary": "Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.",
+      "category": "rigs-and-lighting",
+      "subcategory": "studios",
+      "path": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L3",
+      "style": "cinematic",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "stage-scale",
+      "estimatedTriangles": 12522,
+      "license": "MIT",
+      "tags": [
+        "studio",
+        "cyclorama",
+        "lighting",
+        "softbox",
+        "turntable",
+        "keynote",
+        "stage",
+        "rig"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          2.35,
+          1.55,
+          2.85
+        ],
+        "target": [
+          0,
+          0.62,
+          0.05
+        ],
+        "fov": 36
+      },
+      "paramsSchema": {
+        "coveColor": {
+          "type": "color",
+          "label": "Cyclorama Wall",
+          "default": "#1a202c"
+        },
+        "keyTint": {
+          "type": "color",
+          "label": "Key Softbox",
+          "default": "#f8fafc"
+        },
+        "rimTint": {
+          "type": "color",
+          "label": "Rim Accent",
+          "default": "#38bdf8"
+        },
+        "turntableTurns": {
+          "type": "number",
+          "label": "Turntable Turns",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 0.25
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/index.ts",
+        "metaFile": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/meta.json",
+        "lineCount": 236,
+        "sha256": "2d815040aea23541",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/provenance.json",
+        "promptFile": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/prompt.md",
+        "refs": [],
+        "promptSummary": "Commercial product photography studio featuring an extruded curved infinity cyclorama, overhead truss gantry, articulated glowing softboxes, and a calibrated motorized titanium turntable.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Bezier Extruded C-Cove"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural studio architecture authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/studio-cyclorama-stage/hero.png",
+        "quad": "previews/studio-cyclorama-stage/quad.png",
+        "card": "previews/studio-cyclorama-stage/card.png",
+        "galleryQuery": "?asset=studio-cyclorama-stage"
+      }
+    }
+  ],
+  "A": [
+    {
+      "id": "metric-ribbon-stage",
+      "slug": "metric-ribbon-stage",
+      "name": "3D Telemetry Metric Ribbon Stage",
+      "summary": "Luminous 3D growth spline curve with translucent area curtain, comparison trendline, machined milestone nodes, and a deterministic traveling telemetry probe.",
+      "category": "data-viz",
+      "subcategory": "charts",
+      "path": "registry/assets/data-viz/charts/metric-ribbon-stage",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L2",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 18160,
+      "license": "MIT",
+      "tags": [
+        "line-chart",
+        "growth-curve",
+        "ribbon",
+        "telemetry",
+        "data-viz",
+        "saas",
+        "analytics"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.02,
+          0.68,
+          1.28
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "curveColor": {
+          "type": "color",
+          "label": "Primary Curve",
+          "default": "#38bdf8"
+        },
+        "secondaryColor": {
+          "type": "color",
+          "label": "Baseline Curve",
+          "default": "#a855f7"
+        },
+        "deckColor": {
+          "type": "color",
+          "label": "Stage Deck",
+          "default": "#121824"
+        },
+        "ribbonOpacity": {
+          "type": "number",
+          "label": "Curtain Opacity",
+          "default": 0.42,
+          "min": 0.1,
+          "max": 0.85,
+          "step": 0.04
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/data-viz/charts/metric-ribbon-stage/index.ts",
+        "metaFile": "registry/assets/data-viz/charts/metric-ribbon-stage/meta.json",
+        "lineCount": 237,
+        "sha256": "f03ff84d94725379",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "easeOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/data-viz/charts/metric-ribbon-stage/provenance.json",
+        "promptFile": "registry/assets/data-viz/charts/metric-ribbon-stage/prompt.md",
+        "refs": [],
+        "promptSummary": "Dark metallic coordinate deck carrying a glowing CatmullRom 3D growth spline, translucent glass area ribbon, secondary comparison curve, machined milestone nodes, and animated cursor probe.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "CatmullRom Spline Curtain"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/metric-ribbon-stage/hero.png",
+        "quad": "previews/metric-ribbon-stage/quad.png",
+        "card": "previews/metric-ribbon-stage/card.png",
+        "galleryQuery": "?asset=metric-ribbon-stage"
+      }
+    },
+    {
+      "id": "glass-prism-monolith",
+      "slug": "glass-prism-monolith",
+      "name": "Dichroic Glass Prism Monolith",
+      "summary": "Precision-beveled high-IOR optical glass triangular prism with iridescent inner core, orbiting chrome ring, and luminous CNC base — ideal for path-tracing calibration.",
+      "category": "props",
+      "subcategory": "optics",
+      "path": "registry/assets/props/optics/glass-prism-monolith",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L1",
+      "style": "cinematic",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 6656,
+      "license": "MIT",
+      "tags": [
+        "glass",
+        "prism",
+        "optics",
+        "refraction",
+        "pathtracing",
+        "sculpture",
+        "crystal",
+        "prop"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.32,
+          0.92,
+          1.68
+        ],
+        "target": [
+          0,
+          0.48,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "glassTint": {
+          "type": "color",
+          "label": "Glass Tint",
+          "default": "#eaf6ff"
+        },
+        "coreAccent": {
+          "type": "color",
+          "label": "Dichroic Core",
+          "default": "#38bdf8"
+        },
+        "ior": {
+          "type": "number",
+          "label": "Refraction IOR",
+          "default": 1.62,
+          "min": 1.3,
+          "max": 2.2,
+          "step": 0.02
+        },
+        "iridescence": {
+          "type": "number",
+          "label": "Iridescence Coat",
+          "default": 0.75,
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/optics/glass-prism-monolith/index.ts",
+        "metaFile": "registry/assets/props/optics/glass-prism-monolith/meta.json",
+        "lineCount": 156,
+        "sha256": "64054cea9c3dbfd3",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/optics/glass-prism-monolith/provenance.json",
+        "promptFile": "registry/assets/props/optics/glass-prism-monolith/prompt.md",
+        "refs": [],
+        "promptSummary": "Optical crystal triangular monolith with beveled glass edges, suspended glowing octahedron core, orbiting polished chrome ring, and dark titanium luminous base.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Physical Transmission & Iridescence"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/glass-prism-monolith/hero.png",
+        "quad": "previews/glass-prism-monolith/quad.png",
+        "card": "previews/glass-prism-monolith/card.png",
+        "galleryQuery": "?asset=glass-prism-monolith"
+      }
+    },
+    {
+      "id": "cinematic-dolly-rig",
+      "slug": "cinematic-dolly-rig",
+      "name": "Cinematic Track Dolly & Camera Rig",
+      "summary": "Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.",
+      "category": "rigs-and-lighting",
+      "subcategory": "cameras",
+      "path": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L3",
+      "style": "industrial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "daylight-clean",
+      "normalization": "stage-scale",
+      "estimatedTriangles": 30104,
+      "license": "MIT",
+      "tags": [
+        "camera",
+        "dolly",
+        "rig",
+        "cinema",
+        "track",
+        "motion-control",
+        "filmmaking",
+        "lens"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.45,
+          0.86,
+          1.55
+        ],
+        "target": [
+          0,
+          0.26,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "trackLength": {
+          "type": "number",
+          "label": "Track Length (m)",
+          "default": 2,
+          "min": 1.2,
+          "max": 3.2,
+          "step": 0.2
+        },
+        "cameraBodyColor": {
+          "type": "color",
+          "label": "Camera Chassis",
+          "default": "#1b2028"
+        },
+        "tallyColor": {
+          "type": "color",
+          "label": "Tally LED",
+          "default": "#ef4444"
+        },
+        "targetZOffset": {
+          "type": "number",
+          "label": "Subject Distance",
+          "default": -1.1,
+          "min": -2.5,
+          "max": -0.5,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/index.ts",
+        "metaFile": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/meta.json",
+        "lineCount": 281,
+        "sha256": "8410e35dac0536bb",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "lerp",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/provenance.json",
+        "promptFile": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/prompt.md",
+        "refs": [],
+        "promptSummary": "Cinema track dolly rig with stainless steel rails, machined cross-ties, four rolling wheels, fluid head, box cinema camera with matte box and coated prime lens, plus deterministic camera pose helper.",
+        "tools": [
+          "scenecn/core",
+          "Three.js r187",
+          "Kinematic Track Evaluator"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural mechanical rig authored for scenecn under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/cinematic-dolly-rig/hero.png",
+        "quad": "previews/cinematic-dolly-rig/quad.png",
+        "card": "previews/cinematic-dolly-rig/card.png",
+        "galleryQuery": "?asset=cinematic-dolly-rig"
+      }
+    }
+  ],
+  "B": []
+}

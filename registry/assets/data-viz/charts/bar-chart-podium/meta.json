@@ -1,0 +1,75 @@
+{
+  "id": "bar-chart-podium",
+  "slug": "bar-chart-podium",
+  "name": "3D Glass-Core Bar Chart Podium",
+  "summary": "Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.",
+  "category": "data-viz",
+  "subcategory": "charts",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 38040,
+  "license": "MIT",
+  "tags": [
+    "bar-chart",
+    "data-viz",
+    "kpi",
+    "metrics",
+    "keynote",
+    "podium",
+    "glass",
+    "infographic"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.05,
+      0.72,
+      1.3
+    ],
+    "target": [
+      0,
+      0.36,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "valuesCsv": {
+      "type": "string",
+      "label": "Data Values (CSV)",
+      "default": "32,48,41,68,84,100"
+    },
+    "primaryColor": {
+      "type": "color",
+      "label": "Series Color",
+      "default": "#38bdf8"
+    },
+    "highlightColor": {
+      "type": "color",
+      "label": "Peak Accent",
+      "default": "#f59e0b"
+    },
+    "podiumColor": {
+      "type": "color",
+      "label": "Podium Finish",
+      "default": "#161b24"
+    },
+    "glassSleeves": {
+      "type": "boolean",
+      "label": "Frosted Glass Sleeves",
+      "default": true
+    }
+  }
+}

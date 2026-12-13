@@ -1,0 +1,76 @@
+{
+  "id": "minimalist-gallery-plinth",
+  "slug": "minimalist-gallery-plinth",
+  "name": "Minimalist Travertine Gallery Stage",
+  "summary": "Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.",
+  "category": "architecture",
+  "subcategory": "exhibition",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L3",
+  "style": "minimalist",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "warm-gallery",
+  "normalization": "stage-scale",
+  "estimatedTriangles": 19904,
+  "license": "MIT",
+  "tags": [
+    "architecture",
+    "gallery",
+    "plinth",
+    "pedestal",
+    "travertine",
+    "walnut",
+    "stage",
+    "interior"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      2.25,
+      1.48,
+      2.75
+    ],
+    "target": [
+      0,
+      0.72,
+      0
+    ],
+    "fov": 36
+  },
+  "paramsSchema": {
+    "brassAccent": {
+      "type": "color",
+      "label": "Brass Trim",
+      "default": "#c9a46c"
+    },
+    "skylightColor": {
+      "type": "color",
+      "label": "Skylight Tint",
+      "default": "#fff1d6"
+    },
+    "skylightIntensity": {
+      "type": "number",
+      "label": "Skylight Intensity",
+      "default": 2.1,
+      "min": 0.4,
+      "max": 4.0,
+      "step": 0.1
+    },
+    "fluteCount": {
+      "type": "number",
+      "label": "Walnut Flutes",
+      "default": 18,
+      "min": 10,
+      "max": 28,
+      "step": 2
+    }
+  }
+}

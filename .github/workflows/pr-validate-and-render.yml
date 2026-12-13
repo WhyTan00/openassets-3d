@@ -1,0 +1,81 @@
+name: PR Validate & Visual Render
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  validate-and-render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate Asset Contracts & Determinism
+        run: pnpm run validate
+
+      - name: Build Registry & Library
+        run: pnpm run build
+
+      - name: Run Typecheck, Tests & Security Hygiene Gate
+        run: pnpm run typecheck && pnpm run test && pnpm run security:check
+
+      - name: Install Chromium for Headless WebGL Render
+        run: pnpm exec playwright install chromium --with-deps
+
+      - name: Render 4-View Visual Inspection Previews
+        run: pnpm run render:previews
+
+      - name: Upload Visual Inspection Previews
+        uses: actions/upload-artifact@v4
+        with:
+          name: scenecn-visual-previews
+          path: public/previews
+          retention-days: 14
+
+      - name: Comment Visual & Contract Summary on PR
+        if: github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const manifest = JSON.parse(fs.readFileSync('registry/registry.json', 'utf8'));
+            const rows = manifest.assets.map((a) =>
+              `| \`${a.slug}\` | Tier **${a.tier}** (${a.tierLabel}) | \`${a.complexity}\` | \`${a.category}/${a.subcategory}\` | ${a.estimatedTriangles.toLocaleString()} | \`${a.license}\` | ${a.author.handle} |`
+            ).join('\n');
+            const body = [
+              '### scenecn Automated Visual & Contract Verification Passed',
+              '',
+              `- **Total Assets**: ${manifest.counts.total} (S: ${manifest.counts.byTier.S} · A: ${manifest.counts.byTier.A} · B: ${manifest.counts.byTier.B})`,
+              '- **Checks**: Asset Contract, Y-up/1m normalization, deterministic `update(time, progress)`, license allowlist, security hygiene, and headless Playwright 4-view pixel determinism (`det=EXACT`).',
+              '- **Visual Artifacts**: Download `scenecn-visual-previews` from this workflow run to inspect Hero, 4-View Quad, and Social Showcase Cards.',
+              '',
+              '| Asset | Tier | Level | Taxonomy | Triangles | License | Author |',
+              '|---|---|---|---|---:|---|---|',
+              rows,
+            ].join('\n');
+            await github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body,
+            });

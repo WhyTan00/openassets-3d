@@ -1,0 +1,76 @@
+{
+  "id": "cinematic-dolly-rig",
+  "slug": "cinematic-dolly-rig",
+  "name": "Cinematic Track Dolly & Camera Rig",
+  "summary": "Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.",
+  "category": "rigs-and-lighting",
+  "subcategory": "cameras",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L3",
+  "style": "industrial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "daylight-clean",
+  "normalization": "stage-scale",
+  "estimatedTriangles": 30104,
+  "license": "MIT",
+  "tags": [
+    "camera",
+    "dolly",
+    "rig",
+    "cinema",
+    "track",
+    "motion-control",
+    "filmmaking",
+    "lens"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.45,
+      0.86,
+      1.55
+    ],
+    "target": [
+      0,
+      0.26,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "trackLength": {
+      "type": "number",
+      "label": "Track Length (m)",
+      "default": 2.0,
+      "min": 1.2,
+      "max": 3.2,
+      "step": 0.2
+    },
+    "cameraBodyColor": {
+      "type": "color",
+      "label": "Camera Chassis",
+      "default": "#1b2028"
+    },
+    "tallyColor": {
+      "type": "color",
+      "label": "Tally LED",
+      "default": "#ef4444"
+    },
+    "targetZOffset": {
+      "type": "number",
+      "label": "Subject Distance",
+      "default": -1.1,
+      "min": -2.5,
+      "max": -0.5,
+      "step": 0.1
+    }
+  }
+}

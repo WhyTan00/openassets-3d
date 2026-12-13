@@ -1,0 +1,73 @@
+{
+  "id": "studio-cyclorama-stage",
+  "slug": "studio-cyclorama-stage",
+  "name": "Infinity Cyclorama & Softbox Studio",
+  "summary": "Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.",
+  "category": "rigs-and-lighting",
+  "subcategory": "studios",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L3",
+  "style": "cinematic",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "stage-scale",
+  "estimatedTriangles": 12522,
+  "license": "MIT",
+  "tags": [
+    "studio",
+    "cyclorama",
+    "lighting",
+    "softbox",
+    "turntable",
+    "keynote",
+    "stage",
+    "rig"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      2.35,
+      1.55,
+      2.85
+    ],
+    "target": [
+      0,
+      0.62,
+      0.05
+    ],
+    "fov": 36
+  },
+  "paramsSchema": {
+    "coveColor": {
+      "type": "color",
+      "label": "Cyclorama Wall",
+      "default": "#1a202c"
+    },
+    "keyTint": {
+      "type": "color",
+      "label": "Key Softbox",
+      "default": "#f8fafc"
+    },
+    "rimTint": {
+      "type": "color",
+      "label": "Rim Accent",
+      "default": "#38bdf8"
+    },
+    "turntableTurns": {
+      "type": "number",
+      "label": "Turntable Turns",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "step": 0.25
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "server-rack",
+  "slug": "server-rack",
+  "name": "AI Compute Server Rack",
+  "summary": "42U-proportioned datacenter GPU cabinet with modular compute blades, CNC pull handles, curved fiber-optic patch cables, copper liquid-cooling manifold, and pulsing telemetry LEDs.",
+  "category": "devices",
+  "subcategory": "infrastructure",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "industrial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 54368,
+  "license": "MIT",
+  "tags": [
+    "server",
+    "datacenter",
+    "rack",
+    "gpu-cluster",
+    "cloud",
+    "infrastructure",
+    "fiber-optic",
+    "ai-compute"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.05,
+      0.72,
+      1.32
+    ],
+    "target": [
+      0,
+      0.48,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "chassisColor": {
+      "type": "color",
+      "label": "Cabinet Steel",
+      "default": "#1b2029"
+    },
+    "telemetryColor": {
+      "type": "color",
+      "label": "Telemetry LED",
+      "default": "#38bdf8"
+    },
+    "alertColor": {
+      "type": "color",
+      "label": "Health LED",
+      "default": "#22c55e"
+    },
+    "bladeCount": {
+      "type": "number",
+      "label": "Compute Blades",
+      "default": 7,
+      "min": 4,
+      "max": 9,
+      "step": 1
+    },
+    "pulseSpeed": {
+      "type": "number",
+      "label": "Telemetry Pulse",
+      "default": 1.0,
+      "min": 0.2,
+      "max": 3.0,
+      "step": 0.1
+    }
+  }
+}

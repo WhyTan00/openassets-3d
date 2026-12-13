@@ -1,0 +1,88 @@
+{
+  "name": "scenecn",
+  "version": "0.1.0",
+  "description": "Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
+  "type": "module",
+  "license": "MIT",
+  "author": "WhyTan00",
+  "homepage": "https://whytan00.github.io/scenecn/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WhyTan00/scenecn.git"
+  },
+  "keywords": [
+    "threejs",
+    "webgpu",
+    "3d",
+    "code-to-video",
+    "hyperframes",
+    "remotion",
+    "shadcn",
+    "pathtracing",
+    "mcp",
+    "procedural-3d",
+    "asset-registry"
+  ],
+  "bin": {
+    "scenecn": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    },
+    "./registry": {
+      "types": "./dist/registry/search.d.ts",
+      "import": "./dist/registry/search.js"
+    }
+  },
+  "files": [
+    "dist",
+    "registry",
+    "public/r",
+    "public/registry.json",
+    "public/llms.txt",
+    "SKILL.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --port 4173",
+    "build:lib": "tsc -p tsconfig.build.json",
+    "build:registry": "tsx src/cli/index.ts build",
+    "build:web": "vite build",
+    "build": "pnpm run build:registry && pnpm run build:lib && pnpm run build:web",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx src/cli/index.ts validate",
+    "render:previews": "node scripts/render-previews.mjs",
+    "security:check": "node scripts/security-check.mjs",
+    "test": "vitest run",
+    "scenecn": "tsx src/cli/index.ts",
+    "mcp": "tsx src/mcp/server.ts",
+    "check": "pnpm run validate && pnpm run typecheck && pnpm run test && pnpm run security:check"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "three": "^0.187.0",
+    "three-gpu-pathtracer": "^0.0.31",
+    "three-mesh-bvh": "^0.10.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/three": "^0.187.0",
+    "playwright": "^1.59.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.3"
+  }
+}

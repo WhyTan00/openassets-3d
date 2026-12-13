@@ -1,0 +1,114 @@
+{
+  "schema": "scenecn-taxonomy-v1",
+  "version": "1.0.0",
+  "tiers": [
+    {
+      "id": "S",
+      "label": "showcase",
+      "rank": 3,
+      "title": "Showcase Hero",
+      "description": "Studio-grade procedural craftsmanship, multi-part chamfered geometry, PBR materials, path-tracer verified, full multi-angle previews, and documented creative provenance."
+    },
+    {
+      "id": "A",
+      "label": "verified",
+      "rank": 2,
+      "title": "Verified Production",
+      "description": "Production-ready Code-to-Video asset passing all contract, determinism, normalization, and visual verification gates."
+    },
+    {
+      "id": "B",
+      "label": "community",
+      "rank": 1,
+      "title": "Community Contributed",
+      "description": "Low-friction community contribution passing core Asset Contract, render-safety, and commercial license validation."
+    }
+  ],
+  "complexities": [
+    {
+      "id": "L1",
+      "label": "prop",
+      "title": "L1 · Prop & Material Study",
+      "description": "Focused single prop, optical piece, or material study normalized within a 1m bounding cube."
+    },
+    {
+      "id": "L2",
+      "label": "hero-asset",
+      "title": "L2 · Hero Product / Data Asset",
+      "description": "Multi-part procedural industrial product, hardware module, or animated 3D data sculpture normalized within 1m."
+    },
+    {
+      "id": "L3",
+      "label": "stage-and-rig",
+      "title": "L3 · Architectural Stage & Rig",
+      "description": "Complete exhibition plinth, studio cyclorama lighting stage, or deterministic camera dolly rig."
+    }
+  ],
+  "categories": [
+    {
+      "id": "devices",
+      "title": "Devices & Hardware",
+      "description": "Consumer electronics, compute infrastructure, and silicon modules for product reveals and tech explainers.",
+      "subcategories": [
+        { "id": "mobile", "title": "Mobile & Wearables" },
+        { "id": "computing", "title": "Laptops & Workstations" },
+        { "id": "infrastructure", "title": "Servers & Data Centers" },
+        { "id": "semiconductors", "title": "AI Chips & Boards" }
+      ]
+    },
+    {
+      "id": "data-viz",
+      "title": "3D Data Visualization",
+      "description": "Deterministic, data-driven 3D charts, metric ribbons, and executive KPI stages.",
+      "subcategories": [
+        { "id": "charts", "title": "Charts & Metric Stages" },
+        { "id": "diagrams", "title": "Architecture & Flow" }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture & Spaces",
+      "description": "Minimalist galleries, plinths, architectural pavilions, and interior display sets.",
+      "subcategories": [
+        { "id": "exhibition", "title": "Exhibition & Plinths" },
+        { "id": "interiors", "title": "Interiors & Studios" }
+      ]
+    },
+    {
+      "id": "props",
+      "title": "Design & Tech Props",
+      "description": "Optical prisms, kinetic sculptures, desk objects, and hero storytelling accents.",
+      "subcategories": [
+        { "id": "optics", "title": "Optics & Sculptures" },
+        { "id": "desk", "title": "Workspace Objects" }
+      ]
+    },
+    {
+      "id": "rigs-and-lighting",
+      "title": "Rigs, Cameras & Studios",
+      "description": "Deterministic camera motion rigs, cyclorama stages, and studio lighting setups.",
+      "subcategories": [
+        { "id": "studios", "title": "Cyclorama & Light Stages" },
+        { "id": "cameras", "title": "Camera Motion Rigs" }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "title": "Vehicles & Mobility",
+      "description": "Autonomous vehicles, drones, aerospace hardware, and mobility concepts (open for community claims).",
+      "subcategories": [
+        { "id": "aerial", "title": "Drones & Aerospace" },
+        { "id": "ground", "title": "EVs & Robotics" }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Procedural PBR Materials",
+      "description": "Standalone procedural shaders, shader balls, and physical material presets (open for community claims).",
+      "subcategories": [
+        { "id": "metals", "title": "Machined Metals" },
+        { "id": "surfaces", "title": "Glass, Stone & Wood" }
+      ]
+    }
+  ]
+}

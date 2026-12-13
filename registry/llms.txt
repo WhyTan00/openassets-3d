@@ -1,0 +1,84 @@
+# scenecn — Git-Native Three.js / WebGPU 3D Asset Registry for Code-to-Video
+
+> Pure-code, deterministic, photoreal PBR Three.js procedural 3D components with zero binary GLB bloat.
+> Compatible with HyperFrames, Remotion, React Three Fiber, and plain Three.js / WebGPU.
+
+- Repository: https://github.com/WhyTan00/scenecn
+- Interactive Gallery: https://whytan00.github.io/scenecn/
+- Install into your project (shadcn-style): `npx scenecn add <slug> --out src/3d`
+- MCP Server: `npx scenecn mcp` (exposes `search_assets`, `get_asset`, `fetch_asset`, `list_taxonomy`)
+- Quality Tiers: S (showcase hero) > A (verified production) > B (community). Default recall prioritizes S and A.
+- Complexity Levels: L1 (prop) · L2 (hero asset, 1m normalized) · L3 (architectural stage or camera rig).
+
+## Asset Catalog (Tier-Prioritized)
+
+### minimalist-gallery-plinth — Minimalist Travertine Gallery Stage [Tier S:showcase | L3 | architecture/exhibition]
+- Summary: Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.
+- Specs: style=minimalist | render=realtime+pathtraced | triangles≈19904 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: architecture, gallery, plinth, pedestal, travertine, walnut, stage, interior
+- Install: `npx scenecn add minimalist-gallery-plinth`
+- Source: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts` | Provenance: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/provenance.json` | Preview: `public/previews/minimalist-gallery-plinth/hero.png`
+
+### bar-chart-podium — 3D Glass-Core Bar Chart Podium [Tier S:showcase | L2 | data-viz/charts]
+- Summary: Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈38040 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: bar-chart, data-viz, kpi, metrics, keynote, podium, glass, infographic
+- Install: `npx scenecn add bar-chart-podium`
+- Source: `registry/assets/data-viz/charts/bar-chart-podium/index.ts` | Provenance: `registry/assets/data-viz/charts/bar-chart-podium/provenance.json` | Preview: `public/previews/bar-chart-podium/hero.png`
+
+### ai-accelerator-chip — AI Tensor Accelerator Module [Tier S:showcase | L2 | devices/semiconductors]
+- Summary: Datacenter AI silicon interposer with dual iridescent lithography compute dies, 8 HBM3e stacks, instanced SMD capacitors, and an explodable copper-fin vapor chamber heatsink.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈48692 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: ai-chip, gpu, silicon, npu, hbm, semiconductor, exploded-view, hardware
+- Install: `npx scenecn add ai-accelerator-chip`
+- Source: `registry/assets/devices/semiconductors/ai-accelerator-chip/index.ts` | Provenance: `registry/assets/devices/semiconductors/ai-accelerator-chip/provenance.json` | Preview: `public/previews/ai-accelerator-chip/hero.png`
+
+### flagship-phone — Flagship Titanium Smartphone [Tier S:showcase | L2 | devices/mobile]
+- Summary: CNC-machined brushed titanium flagship smartphone with sapphire triple-lens camera island, procedural OLED telemetry display, and keynote hover animation.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈30358 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: smartphone, iphone, titanium, mobile, keynote, product-reveal, oled, hardware
+- Install: `npx scenecn add flagship-phone`
+- Source: `registry/assets/devices/mobile/flagship-phone/index.ts` | Provenance: `registry/assets/devices/mobile/flagship-phone/provenance.json` | Preview: `public/previews/flagship-phone/hero.png`
+
+### server-rack — AI Compute Server Rack [Tier S:showcase | L2 | devices/infrastructure]
+- Summary: 42U-proportioned datacenter GPU cabinet with modular compute blades, CNC pull handles, curved fiber-optic patch cables, copper liquid-cooling manifold, and pulsing telemetry LEDs.
+- Specs: style=industrial | render=realtime+pathtraced | triangles≈54368 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: server, datacenter, rack, gpu-cluster, cloud, infrastructure, fiber-optic, ai-compute
+- Install: `npx scenecn add server-rack`
+- Source: `registry/assets/devices/infrastructure/server-rack/index.ts` | Provenance: `registry/assets/devices/infrastructure/server-rack/provenance.json` | Preview: `public/previews/server-rack/hero.png`
+
+### ultrabook-laptop — Unibody Pro Ultrabook [Tier S:showcase | L2 | devices/computing]
+- Summary: CNC-anodized aluminum ultrabook with articulated hinge, instanced backlit chiclet keyboard, glass trackpad, Thunderbolt ports, and deterministic Code-to-Video IDE screen.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈76168 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: laptop, ultrabook, macbook, aluminum, ide, software-demo, keynote, hardware
+- Install: `npx scenecn add ultrabook-laptop`
+- Source: `registry/assets/devices/computing/ultrabook-laptop/index.ts` | Provenance: `registry/assets/devices/computing/ultrabook-laptop/provenance.json` | Preview: `public/previews/ultrabook-laptop/hero.png`
+
+### studio-cyclorama-stage — Infinity Cyclorama & Softbox Studio [Tier S:showcase | L3 | rigs-and-lighting/studios]
+- Summary: Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈12522 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: studio, cyclorama, lighting, softbox, turntable, keynote, stage, rig
+- Install: `npx scenecn add studio-cyclorama-stage`
+- Source: `registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/index.ts` | Provenance: `registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/provenance.json` | Preview: `public/previews/studio-cyclorama-stage/hero.png`
+
+### metric-ribbon-stage — 3D Telemetry Metric Ribbon Stage [Tier A:verified | L2 | data-viz/charts]
+- Summary: Luminous 3D growth spline curve with translucent area curtain, comparison trendline, machined milestone nodes, and a deterministic traveling telemetry probe.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈18160 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: line-chart, growth-curve, ribbon, telemetry, data-viz, saas, analytics
+- Install: `npx scenecn add metric-ribbon-stage`
+- Source: `registry/assets/data-viz/charts/metric-ribbon-stage/index.ts` | Provenance: `registry/assets/data-viz/charts/metric-ribbon-stage/provenance.json` | Preview: `public/previews/metric-ribbon-stage/hero.png`
+
+### glass-prism-monolith — Dichroic Glass Prism Monolith [Tier A:verified | L1 | props/optics]
+- Summary: Precision-beveled high-IOR optical glass triangular prism with iridescent inner core, orbiting chrome ring, and luminous CNC base — ideal for path-tracing calibration.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈6656 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: glass, prism, optics, refraction, pathtracing, sculpture, crystal, prop
+- Install: `npx scenecn add glass-prism-monolith`
+- Source: `registry/assets/props/optics/glass-prism-monolith/index.ts` | Provenance: `registry/assets/props/optics/glass-prism-monolith/provenance.json` | Preview: `public/previews/glass-prism-monolith/hero.png`
+
+### cinematic-dolly-rig — Cinematic Track Dolly & Camera Rig [Tier A:verified | L3 | rigs-and-lighting/cameras]
+- Summary: Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.
+- Specs: style=industrial | render=realtime+pathtraced | triangles≈30104 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: camera, dolly, rig, cinema, track, motion-control, filmmaking, lens
+- Install: `npx scenecn add cinematic-dolly-rig`
+- Source: `registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/index.ts` | Provenance: `registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/provenance.json` | Preview: `public/previews/cinematic-dolly-rig/hero.png`
+

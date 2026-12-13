@@ -1,0 +1,81 @@
+{
+  "id": "ultrabook-laptop",
+  "slug": "ultrabook-laptop",
+  "name": "Unibody Pro Ultrabook",
+  "summary": "CNC-anodized aluminum ultrabook with articulated hinge, instanced backlit chiclet keyboard, glass trackpad, Thunderbolt ports, and deterministic Code-to-Video IDE screen.",
+  "category": "devices",
+  "subcategory": "computing",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 76168,
+  "license": "MIT",
+  "tags": [
+    "laptop",
+    "ultrabook",
+    "macbook",
+    "aluminum",
+    "ide",
+    "software-demo",
+    "keynote",
+    "hardware"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.12,
+      0.76,
+      1.24
+    ],
+    "target": [
+      0,
+      0.3,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "chassisColor": {
+      "type": "color",
+      "label": "Aluminum Finish",
+      "default": "#c7ccd4"
+    },
+    "accentColor": {
+      "type": "color",
+      "label": "IDE Accent",
+      "default": "#38bdf8"
+    },
+    "openAngleDeg": {
+      "type": "number",
+      "label": "Lid Open Angle (\u00b0)",
+      "default": 108,
+      "min": 15,
+      "max": 132,
+      "step": 1
+    },
+    "animateLid": {
+      "type": "boolean",
+      "label": "Animate Lid Reveal",
+      "default": true
+    },
+    "screenBrightness": {
+      "type": "number",
+      "label": "Display Brightness",
+      "default": 1.05,
+      "min": 0.2,
+      "max": 2.0,
+      "step": 0.05
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "ultrabook-laptop",
+  "createdAt": "2026-12-13",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "InstancedMesh Keyboard Builder"],
+  "promptSummary": "Unibody brushed aluminum ultrabook with articulated hinge, backlit instanced keyboard, glass Force Touch trackpad, side USB-C ports, and procedural IDE viewport.",
+  "promptFile": "prompt.md",
+  "designNotes": "Pivot axis of the display lid sits precisely inside the rear clutch barrel so lid animation sweeps cleanly from 24° to 132° with zero base intersection.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Modeled unibody deck, rubber feet, thumb notch, instanced 70-key chiclet matrix, speaker strips, glass trackpad, and hinged display lid."
+    },
+    {
+      "round": 2,
+      "note": "Authored deterministic Canvas2D Code-to-Video IDE display showing syntax-highlighted script, wireframe viewport, and timeline tracks."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License."
+}

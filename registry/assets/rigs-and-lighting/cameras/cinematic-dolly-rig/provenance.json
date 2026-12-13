@@ -1,0 +1,22 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "cinematic-dolly-rig",
+  "createdAt": "2026-12-13",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Kinematic Track Evaluator"],
+  "promptSummary": "Cinema track dolly rig with stainless steel rails, machined cross-ties, four rolling wheels, fluid head, box cinema camera with matte box and coated prime lens, plus deterministic camera pose helper.",
+  "promptFile": "prompt.md",
+  "designNotes": "Wheels rotate accurately by `-x / wheelRadius` while the camera head smoothly pans to maintain lookAt aim on the configured subject point along -Z.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Engineered steel rail sleepers, end-stop bumpers, rolling CNC carriage, cinema box body, prime lens with focus gear ring, and exported evaluateDollyCameraPose helper."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural mechanical rig authored for scenecn under the MIT License."
+}

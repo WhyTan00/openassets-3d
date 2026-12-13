@@ -1,0 +1,26 @@
+{
+  "schema": "scenecn-provenance-v1",
+  "assetId": "ai-accelerator-chip",
+  "createdAt": "2026-12-13",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["scenecn/core", "Three.js r187", "Canvas2D Lithography Shader Map"],
+  "promptSummary": "Datacenter AI tensor chip module featuring dual iridescent compute dies, eight HBM3e stacks, instanced perimeter SMD capacitors, nickel retention frame, and an animated exploding copper vapor-chamber heatsink.",
+  "promptFile": "prompt.md",
+  "designNotes": "Heatsink assembly is hierarchically separated so timeline progress smoothly lifts the coldplate and copper heatpipes to reveal the glowing silicon compute dies underneath.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Built emerald-obsidian substrate, gold trace border, 48 instanced SMD capacitors, nickel retention frame, dual dies, and 8 HBM stacks."
+    },
+    {
+      "round": 2,
+      "note": "Added 15-fin copper-heatpipe vapor chamber assembly with deterministic exploded-view hover choreography."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural geometry and lithography texture authored for scenecn under the MIT License."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "metric-ribbon-stage",
+  "slug": "metric-ribbon-stage",
+  "name": "3D Telemetry Metric Ribbon Stage",
+  "summary": "Luminous 3D growth spline curve with translucent area curtain, comparison trendline, machined milestone nodes, and a deterministic traveling telemetry probe.",
+  "category": "data-viz",
+  "subcategory": "charts",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L2",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 18160,
+  "license": "MIT",
+  "tags": [
+    "line-chart",
+    "growth-curve",
+    "ribbon",
+    "telemetry",
+    "data-viz",
+    "saas",
+    "analytics"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.02,
+      0.68,
+      1.28
+    ],
+    "target": [
+      0,
+      0.3,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "curveColor": {
+      "type": "color",
+      "label": "Primary Curve",
+      "default": "#38bdf8"
+    },
+    "secondaryColor": {
+      "type": "color",
+      "label": "Baseline Curve",
+      "default": "#a855f7"
+    },
+    "deckColor": {
+      "type": "color",
+      "label": "Stage Deck",
+      "default": "#121824"
+    },
+    "ribbonOpacity": {
+      "type": "number",
+      "label": "Curtain Opacity",
+      "default": 0.42,
+      "min": 0.1,
+      "max": 0.85,
+      "step": 0.04
+    }
+  }
+}

@@ -1,0 +1,43 @@
+name: Request a 3D Code Asset (Wishlist)
+description: Propose a new procedural Three.js / WebGPU 3D asset for the community Wishlist
+title: "[Wishlist]: "
+labels: ["wishlist", "asset-request"]
+body:
+  - type: input
+    id: asset_name
+    attributes:
+      label: Proposed Asset Name & Slug
+      placeholder: "e.g., studio-headphones (devices/mobile)"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Target Category
+      options:
+        - devices
+        - data-viz
+        - architecture
+        - props
+        - rigs-and-lighting
+        - vehicles
+        - materials
+    validations:
+      required: true
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Expected Complexity Level
+      options:
+        - L1 · Prop & Material Study
+        - L2 · Hero Product / Data Asset (1m normalized)
+        - L3 · Architectural Stage or Camera Rig
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Code-to-Video Use Case & Visual Brief
+      placeholder: "Describe the silhouette, key PBR materials, and deterministic animation beats needed for HyperFrames / Remotion videos."
+    validations:
+      required: true
