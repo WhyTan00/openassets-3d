@@ -186,7 +186,7 @@ export function createMinimalistGalleryPlinth(
   const { root, bounds } = normalizeAssetGroup(assembly, {
     scaleToFit: false,
   });
-  root.name = 'scenecn:minimalist-gallery-plinth';
+  root.name = 'openassets-3d:minimalist-gallery-plinth';
 
   return {
     id: 'minimalist-gallery-plinth',

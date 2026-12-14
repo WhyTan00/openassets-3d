@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "studio-cyclorama-stage",
   "createdAt": "2026-12-13",
   "author": {
@@ -7,7 +7,7 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "Bezier Extruded C-Cove"],
+  "tools": ["openassets-3d/core", "Three.js r187", "Bezier Extruded C-Cove"],
   "promptSummary": "Commercial product photography studio featuring an extruded curved infinity cyclorama, overhead truss gantry, articulated glowing softboxes, and a calibrated motorized titanium turntable.",
   "promptFile": "prompt.md",
   "designNotes": "Cyclorama floor-to-wall curve uses a smooth quadratic Bezier profile so studio shadows fall softly without a visible floor horizon seam.",
@@ -18,5 +18,5 @@
     }
   ],
   "references": [],
-  "licenseDeclaration": "Original procedural studio architecture authored for scenecn under the MIT License."
+  "licenseDeclaration": "Original procedural studio architecture authored for OpenAssets-3D under the MIT License."
 }

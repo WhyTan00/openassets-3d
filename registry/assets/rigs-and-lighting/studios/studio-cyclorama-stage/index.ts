@@ -207,7 +207,7 @@ export function createStudioCycloramaStage(
   const { root, bounds } = normalizeAssetGroup(assembly, {
     scaleToFit: false,
   });
-  root.name = 'scenecn:studio-cyclorama-stage';
+  root.name = 'openassets-3d:studio-cyclorama-stage';
 
   return {
     id: 'studio-cyclorama-stage',

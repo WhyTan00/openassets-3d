@@ -303,7 +303,7 @@ export function createAiAcceleratorChip(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:ai-accelerator-chip';
+  root.name = 'openassets-3d:ai-accelerator-chip';
 
   return {
     id: 'ai-accelerator-chip',

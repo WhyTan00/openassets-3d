@@ -250,7 +250,7 @@ export function createQuadcopterCinemaDrone(
     scaleToFit: true,
     yOffset: 0.03,
   });
-  root.name = 'scenecn:quadcopter-cinema-drone';
+  root.name = 'openassets-3d:quadcopter-cinema-drone';
 
   const baseY = assembly.position.y;
 

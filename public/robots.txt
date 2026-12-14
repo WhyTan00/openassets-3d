@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://whytan00.github.io/scenecn/sitemap.xml
+Sitemap: https://whytan00.github.io/openassets-3d/sitemap.xml

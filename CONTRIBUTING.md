@@ -1,8 +1,8 @@
-# Contributing to `scenecn`
+# Contributing to `OpenAssets-3D`
 
 Thank you for helping build the open-source, Git-native 3D code asset library for Code-to-Video!
 
-We designed `scenecn` so submitting a new procedural Three.js / WebGPU asset takes **under 5 minutes** from scaffold to PR, while keeping quality, visual consistency, and author attribution front and center.
+We designed `OpenAssets-3D` so submitting a new procedural Three.js / WebGPU asset takes **under 5 minutes** from scaffold to PR, while keeping quality, visual consistency, and author attribution front and center.
 
 ---
 
@@ -14,7 +14,7 @@ Browse [WISHLIST.md](WISHLIST.md) for high-demand Code-to-Video assets (drones, 
 ### 2. Scaffold Under the Canonical 2-Level Taxonomy
 ```bash
 pnpm install
-pnpm run scenecn init my-asset \
+pnpm run openassets-3d init my-asset \
   --category devices \
   --subcategory mobile \
   --complexity L2 \
@@ -35,7 +35,7 @@ registry/assets/<category>/<subcategory>/<slug>/
 
 ### 3. Craft & Inspect Locally in the 3D Workbench
 ```bash
-pnpm run scenecn dev my-asset
+pnpm run openassets-3d dev my-asset
 ```
 Use the workbench toolbar to check:
 - **1m Bounds & Grid**: L1/L2 assets sit cleanly on `y = 0`, centered on X/Z, within a 1.0m cube (use `normalizeAssetGroup`).
@@ -44,11 +44,11 @@ Use the workbench toolbar to check:
 
 ### 4. Validate, Render & Submit
 ```bash
-pnpm run scenecn validate my-asset
+pnpm run openassets-3d validate my-asset
 pnpm run render:previews my-asset
-pnpm run scenecn submit my-asset
+pnpm run openassets-3d submit my-asset
 ```
-`scenecn submit` runs every static and runtime gate, compiles `registry.json`, `llms.txt`, and `public/r/<slug>.json`, and prints the exact commands (or opens a GitHub PR with `--open-pr`) complete with your attribution and reproducibility summary.
+`openassets-3d submit` runs every static and runtime gate, compiles `registry.json`, `llms.txt`, and `public/r/<slug>.json`, and prints the exact commands (or opens a GitHub PR with `--open-pr`) complete with your attribution and reproducibility summary.
 
 ---
 
@@ -70,7 +70,7 @@ Contributors can start directly at **Tier B (`community`)** with minimal frictio
 
 | Tier | Label | Requirements |
 |---|---|---|
-| **Tier B** | `community` | Passes `scenecn validate` (Asset Contract, render-safety, license, `provenance.json`). |
+| **Tier B** | `community` | Passes `openassets-3d validate` (Asset Contract, render-safety, license, `provenance.json`). |
 | **Tier A** | `verified` | Clean chamfered geometry, tuned PBR materials, zero clipping across 4-view CI renders, rich `paramsSchema`. |
 | **Tier S** | `showcase` | Studio hero craftsmanship, multi-part assembly detail, path-tracer verified, `prompt.md` creative brief, and signature animation choreography. |
 

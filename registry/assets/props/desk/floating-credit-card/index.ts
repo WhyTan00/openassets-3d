@@ -21,7 +21,7 @@ export interface FloatingCreditCardParams extends Record<string, unknown> {
 export const defaultParams: FloatingCreditCardParams = {
   cardColor: '#171c26',
   accentColor: '#d8b06c',
-  holderName: 'SCENECN STUDIO',
+  holderName: 'OPENASSETS-3D',
   flipTurns: 1.0,
 };
 
@@ -222,7 +222,7 @@ export function createFloatingCreditCard(
     scaleToFit: true,
     yOffset: 0.06,
   });
-  root.name = 'scenecn:floating-credit-card';
+  root.name = 'openassets-3d:floating-credit-card';
 
   const baseY = assembly.position.y;
 

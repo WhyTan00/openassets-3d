@@ -1,9 +1,9 @@
 {
-  "schema": "scenecn-registry-v1",
-  "version": "0.2.0",
+  "schema": "openassets-3d-registry-v1",
+  "version": "0.3.0",
   "generatedAt": "2026-12-14T00:00:00Z",
-  "repository": "https://github.com/WhyTan00/scenecn",
-  "homepage": "https://whytan00.github.io/scenecn/",
+  "repository": "https://github.com/WhyTan00/openassets-3d",
+  "homepage": "https://whytan00.github.io/openassets-3d/",
   "counts": {
     "total": 20,
     "byTier": {
@@ -108,7 +108,7 @@
         "entryFile": "registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts",
         "metaFile": "registry/assets/architecture/exhibition/minimalist-gallery-plinth/meta.json",
         "lineCount": 215,
-        "sha256": "8a887835a48ed18d",
+        "sha256": "bc5cda9472257d12",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -127,7 +127,7 @@
         "refs": [],
         "promptSummary": "Warm minimalist architectural exhibition stage with honed travertine dais, fluted walnut feature wall, brushed brass inlays, cantilevered warm skylight canopy, and central display plinth.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Procedural Travertine & Walnut PBR"
         ],
@@ -136,7 +136,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural architecture and procedural stone/wood textures authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural architecture and procedural stone/wood textures authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/minimalist-gallery-plinth/hero.png",
@@ -225,7 +225,7 @@
         "entryFile": "registry/assets/data-viz/charts/bar-chart-podium/index.ts",
         "metaFile": "registry/assets/data-viz/charts/bar-chart-podium/meta.json",
         "lineCount": 243,
-        "sha256": "046c053dc4612878",
+        "sha256": "3de9d479ede920a2",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -245,7 +245,7 @@
         "refs": [],
         "promptSummary": "Keynote-grade 3D bar chart sculpture on a stepped matte-metal and brushed-brass podium with frosted glass sleeves encasing glowing metric cores and staggered exponential growth animation.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Data-Driven Parametric Builder"
         ],
@@ -254,7 +254,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural geometry authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/bar-chart-podium/hero.png",
@@ -341,7 +341,7 @@
         "entryFile": "registry/assets/data-viz/diagrams/globe-network-arcs/index.ts",
         "metaFile": "registry/assets/data-viz/diagrams/globe-network-arcs/meta.json",
         "lineCount": 265,
-        "sha256": "756c4d6f3873d218",
+        "sha256": "4c2d5c97aff9b257",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -360,7 +360,7 @@
         "refs": [],
         "promptSummary": "Dark clearcoat telemetry globe suspended in a brass meridian cradle with deterministic hub dot clusters, elevated great-circle QuadraticBezier network arcs, and animated signal packets.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Spherical Great-Circle Arc Projection"
         ],
@@ -369,7 +369,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Adapted from vasturiano/three-globe (MIT License, Copyright (c) 2019 Vasco Asturiano) and upgraded for scenecn under the MIT License; full upstream notice preserved in THIRD_PARTY_NOTICES.md."
+        "licenseDeclaration": "Adapted from vasturiano/three-globe (MIT License, Copyright (c) 2019 Vasco Asturiano) and upgraded for OpenAssets-3D under the MIT License; full upstream notice preserved in THIRD_PARTY_NOTICES.md."
       },
       "previews": {
         "hero": "previews/globe-network-arcs/hero.png",
@@ -455,7 +455,7 @@
         "entryFile": "registry/assets/data-viz/diagrams/node-graph-architecture/index.ts",
         "metaFile": "registry/assets/data-viz/diagrams/node-graph-architecture/meta.json",
         "lineCount": 209,
-        "sha256": "3bb93e9157c9cdac",
+        "sha256": "ff4a89fc2c31ed6f",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -475,7 +475,7 @@
         "refs": [],
         "promptSummary": "Dark blueprint telemetry deck hosting an elevated glass-and-titanium orchestrator core linked via glowing arced conduits to five specialized worker nodes with traveling white signal packets.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "CatmullRom Signal Conduit Topology"
         ],
@@ -484,7 +484,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural architecture diagram authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural architecture diagram authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/node-graph-architecture/hero.png",
@@ -571,7 +571,7 @@
         "entryFile": "registry/assets/devices/semiconductors/ai-accelerator-chip/index.ts",
         "metaFile": "registry/assets/devices/semiconductors/ai-accelerator-chip/meta.json",
         "lineCount": 336,
-        "sha256": "aa9fc75c663f63b8",
+        "sha256": "8d5b25b02c3bf548",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -592,7 +592,7 @@
         "refs": [],
         "promptSummary": "Datacenter AI tensor chip module featuring dual iridescent compute dies, eight HBM3e stacks, instanced perimeter SMD capacitors, nickel retention frame, and an animated exploding copper vapor-chamber heatsink.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Canvas2D Lithography Shader Map"
         ],
@@ -601,7 +601,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry and lithography texture authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural geometry and lithography texture authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/ai-accelerator-chip/hero.png",
@@ -701,7 +701,7 @@
         "entryFile": "registry/assets/devices/mobile/flagship-phone/index.ts",
         "metaFile": "registry/assets/devices/mobile/flagship-phone/meta.json",
         "lineCount": 449,
-        "sha256": "0a04b863726bab6e",
+        "sha256": "7498c39c6356cb46",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -722,7 +722,7 @@
         "refs": [],
         "promptSummary": "Photoreal grade-5 brushed titanium flagship smartphone with beveled flat rails, recessed sapphire triple-camera array, tactile buttons, and deterministic OLED keynote display.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Procedural PBR Studio"
         ],
@@ -731,7 +731,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License; no proprietary logos or third-party assets included."
+        "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for OpenAssets-3D under the MIT License; no proprietary logos or third-party assets included."
       },
       "previews": {
         "hero": "previews/flagship-phone/hero.png",
@@ -814,7 +814,7 @@
         "entryFile": "registry/assets/devices/computing/mechanical-keyboard/index.ts",
         "metaFile": "registry/assets/devices/computing/mechanical-keyboard/meta.json",
         "lineCount": 223,
-        "sha256": "1d1514011f723643",
+        "sha256": "f628471d6dbde9a1",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -834,7 +834,7 @@
         "refs": [],
         "promptSummary": "65% custom CNC brushed aluminum mechanical keyboard angled at 6.5 degrees with two-tone PBT keycaps, orange Esc/Enter accents, brass rotary knob, rear brass bar, and animated typing ripple.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "InstancedMesh Sculpted Keycaps"
         ],
@@ -843,7 +843,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural computing hardware asset authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural computing hardware asset authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/mechanical-keyboard/hero.png",
@@ -938,7 +938,7 @@
         "entryFile": "registry/assets/devices/infrastructure/server-rack/index.ts",
         "metaFile": "registry/assets/devices/infrastructure/server-rack/meta.json",
         "lineCount": 305,
-        "sha256": "11b045ba34da7513",
+        "sha256": "e4a183e10f20a7af",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -958,7 +958,7 @@
         "refs": [],
         "promptSummary": "Industrial AI compute server rack cabinet with top network switch, modular louvered GPU blades, CNC pull handles, curved fiber patch cables, copper liquid-cooling manifold, and deterministic LED waves.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "CatmullRom Fiber Routing"
         ],
@@ -967,7 +967,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural geometry authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/server-rack/hero.png",
@@ -1054,7 +1054,7 @@
         "entryFile": "registry/assets/devices/mobile/studio-headphones/index.ts",
         "metaFile": "registry/assets/devices/mobile/studio-headphones/meta.json",
         "lineCount": 211,
-        "sha256": "8efc2b2bae1a5009",
+        "sha256": "78ee8e6bc13bddd7",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1073,7 +1073,7 @@
         "refs": [],
         "promptSummary": "Anodized over-ear reference studio headphones on a dark display stand with twin polished stainless headband rails, fabric-sheen crown cushion, elliptical aluminum cups, and rotary crown dial.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Ergonomic Tube & Lathe Earcups"
         ],
@@ -1082,7 +1082,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural audio hardware asset authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural audio hardware asset authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/studio-headphones/hero.png",
@@ -1177,7 +1177,7 @@
         "entryFile": "registry/assets/devices/computing/ultrabook-laptop/index.ts",
         "metaFile": "registry/assets/devices/computing/ultrabook-laptop/meta.json",
         "lineCount": 422,
-        "sha256": "ecfa93fba91d7edc",
+        "sha256": "ffdf07d83df0fb6a",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1199,7 +1199,7 @@
         "refs": [],
         "promptSummary": "Unibody brushed aluminum ultrabook with articulated hinge, backlit instanced keyboard, glass Force Touch trackpad, side USB-C ports, and procedural IDE viewport.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "InstancedMesh Keyboard Builder"
         ],
@@ -1208,7 +1208,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/ultrabook-laptop/hero.png",
@@ -1290,7 +1290,7 @@
         "entryFile": "registry/assets/materials/metals/pbr-shader-ball-suite/index.ts",
         "metaFile": "registry/assets/materials/metals/pbr-shader-ball-suite/meta.json",
         "lineCount": 191,
-        "sha256": "30901522d707a371",
+        "sha256": "98af4a56c2c1b762",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1311,7 +1311,7 @@
         "refs": [],
         "promptSummary": "Industry-style PBR shader ball calibration rig with cutaway brushed titanium shells exposing a copper core, optical glass meridian halo, and four procedural material reference swatches.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Procedural PBR Material Calibration"
         ],
@@ -1320,7 +1320,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural calibration suite authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural calibration suite authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/pbr-shader-ball-suite/hero.png",
@@ -1392,7 +1392,7 @@
         "holderName": {
           "type": "string",
           "label": "Cardholder Text",
-          "default": "SCENECN STUDIO"
+          "default": "OPENASSETS-3D"
         },
         "flipTurns": {
           "type": "number",
@@ -1407,7 +1407,7 @@
         "entryFile": "registry/assets/props/desk/floating-credit-card/index.ts",
         "metaFile": "registry/assets/props/desk/floating-credit-card/meta.json",
         "lineCount": 256,
-        "sha256": "157fdefac4008a40",
+        "sha256": "de04e17a243c1ef6",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1426,7 +1426,7 @@
         "refs": [],
         "promptSummary": "Luxury brushed dark-titanium fintech metal card with machined gold beveled perimeter, sculpted recessed EMV chip with contact grooves, procedural guilloche face, and keynote flip animation.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "ISO 7810 ID-1 Procedural Card"
         ],
@@ -1435,7 +1435,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural fintech prop authored for scenecn under the MIT License with synthetic placeholder text and no proprietary logos."
+        "licenseDeclaration": "Original procedural fintech prop authored for OpenAssets-3D under the MIT License with synthetic placeholder text and no proprietary logos."
       },
       "previews": {
         "hero": "previews/floating-credit-card/hero.png",
@@ -1522,7 +1522,7 @@
         "entryFile": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/index.ts",
         "metaFile": "registry/assets/rigs-and-lighting/studios/studio-cyclorama-stage/meta.json",
         "lineCount": 236,
-        "sha256": "2d815040aea23541",
+        "sha256": "2c3f2fa7df2d4c54",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1541,7 +1541,7 @@
         "refs": [],
         "promptSummary": "Commercial product photography studio featuring an extruded curved infinity cyclorama, overhead truss gantry, articulated glowing softboxes, and a calibrated motorized titanium turntable.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Bezier Extruded C-Cove"
         ],
@@ -1550,7 +1550,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural studio architecture authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural studio architecture authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/studio-cyclorama-stage/hero.png",
@@ -1640,7 +1640,7 @@
         "entryFile": "registry/assets/vehicles/aerial/quadcopter-cinema-drone/index.ts",
         "metaFile": "registry/assets/vehicles/aerial/quadcopter-cinema-drone/meta.json",
         "lineCount": 293,
-        "sha256": "f03e271c7ccb2e55",
+        "sha256": "b7bf34be318a4fd4",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1660,7 +1660,7 @@
         "refs": [],
         "promptSummary": "Industrial aerial cinema quadcopter drone with sculpted carbon-matte fuselage, folding swept arms, visible copper motor stators, aviation port/starboard LEDs, and counter-stabilized underside gimbal.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Counter-Stabilized Gimbal Kinematics"
         ],
@@ -1669,7 +1669,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural vehicle asset authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural vehicle asset authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/quadcopter-cinema-drone/hero.png",
@@ -1756,7 +1756,7 @@
         "entryFile": "registry/assets/architecture/exhibition/procedural-glass-tower/index.ts",
         "metaFile": "registry/assets/architecture/exhibition/procedural-glass-tower/meta.json",
         "lineCount": 198,
-        "sha256": "4ee345a4193f7c80",
+        "sha256": "36ecc06e32b777b2",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1775,7 +1775,7 @@
         "refs": [],
         "promptSummary": "Parametric architectural glass tower with three setback volumes, bronze vertical mullions, cantilevered stone spandrels, warm illuminated interior floors, and honed travertine plaza.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Parametric Architectural Floor Grammar"
         ],
@@ -1870,7 +1870,7 @@
         "entryFile": "registry/assets/data-viz/charts/metric-ribbon-stage/index.ts",
         "metaFile": "registry/assets/data-viz/charts/metric-ribbon-stage/meta.json",
         "lineCount": 237,
-        "sha256": "f03ff84d94725379",
+        "sha256": "a59792522c1b73c0",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -1890,7 +1890,7 @@
         "refs": [],
         "promptSummary": "Dark metallic coordinate deck carrying a glowing CatmullRom 3D growth spline, translucent glass area ribbon, secondary comparison curve, machined milestone nodes, and animated cursor probe.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "CatmullRom Spline Curtain"
         ],
@@ -1899,7 +1899,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural geometry authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/metric-ribbon-stage/hero.png",
@@ -1989,7 +1989,7 @@
         "entryFile": "registry/assets/props/optics/glass-prism-monolith/index.ts",
         "metaFile": "registry/assets/props/optics/glass-prism-monolith/meta.json",
         "lineCount": 156,
-        "sha256": "64054cea9c3dbfd3",
+        "sha256": "bb3a572ab502b43c",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -2007,7 +2007,7 @@
         "refs": [],
         "promptSummary": "Optical crystal triangular monolith with beveled glass edges, suspended glowing octahedron core, orbiting polished chrome ring, and dark titanium luminous base.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Physical Transmission & Iridescence"
         ],
@@ -2016,7 +2016,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural geometry authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/glass-prism-monolith/hero.png",
@@ -2106,7 +2106,7 @@
         "entryFile": "registry/assets/props/optics/procedural-exoplanet/index.ts",
         "metaFile": "registry/assets/props/optics/procedural-exoplanet/meta.json",
         "lineCount": 198,
-        "sha256": "d94252023989e0b9",
+        "sha256": "f3091458b24964bd",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -2125,7 +2125,7 @@
         "refs": [],
         "promptSummary": "Procedural fBM-displaced exoplanet with ocean-to-snow elevation biomes, glowing atmospheric halo, translucent planetary rings, orbiting moonlet, and dark observatory pedestal.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "fBM Spherical Elevation Displacement"
         ],
@@ -2224,7 +2224,7 @@
         "entryFile": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/index.ts",
         "metaFile": "registry/assets/rigs-and-lighting/cameras/cinematic-dolly-rig/meta.json",
         "lineCount": 281,
-        "sha256": "8410e35dac0536bb",
+        "sha256": "184ebd422cb70dcb",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -2246,7 +2246,7 @@
         "refs": [],
         "promptSummary": "Cinema track dolly rig with stainless steel rails, machined cross-ties, four rolling wheels, fluid head, box cinema camera with matte box and coated prime lens, plus deterministic camera pose helper.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Kinematic Track Evaluator"
         ],
@@ -2255,7 +2255,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural mechanical rig authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural mechanical rig authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/cinematic-dolly-rig/hero.png",
@@ -2345,7 +2345,7 @@
         "entryFile": "registry/assets/vehicles/ground/autonomous-delivery-rover/index.ts",
         "metaFile": "registry/assets/vehicles/ground/autonomous-delivery-rover/meta.json",
         "lineCount": 225,
-        "sha256": "8053efca68d15013",
+        "sha256": "d96d30e03113a67f",
         "coreDependencies": [
           "PBRMaterials",
           "clamp",
@@ -2365,7 +2365,7 @@
         "refs": [],
         "promptSummary": "Six-wheel autonomous urban delivery rover with clearcoat white cargo shell, dark rocker-bogie suspension, glowing front LED visor, and spinning rooftop optical LiDAR dome.",
         "tools": [
-          "scenecn/core",
+          "openassets-3d/core",
           "Three.js r187",
           "Rocker-Bogie Assembly"
         ],
@@ -2374,7 +2374,7 @@
           "handle": "@WhyTan00",
           "url": "https://github.com/WhyTan00"
         },
-        "licenseDeclaration": "Original procedural vehicle asset authored for scenecn under the MIT License."
+        "licenseDeclaration": "Original procedural vehicle asset authored for OpenAssets-3D under the MIT License."
       },
       "previews": {
         "hero": "previews/autonomous-delivery-rover/hero.png",

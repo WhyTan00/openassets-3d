@@ -190,7 +190,7 @@ export function createAutonomousDeliveryRover(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:autonomous-delivery-rover';
+  root.name = 'openassets-3d:autonomous-delivery-rover';
 
   return {
     id: 'autonomous-delivery-rover',

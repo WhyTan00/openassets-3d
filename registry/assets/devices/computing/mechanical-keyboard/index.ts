@@ -193,7 +193,7 @@ export function createMechanicalKeyboard(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:mechanical-keyboard';
+  root.name = 'openassets-3d:mechanical-keyboard';
 
   return {
     id: 'mechanical-keyboard',

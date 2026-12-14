@@ -1,6 +1,6 @@
-# `scenecn` Asset Contract Specification (v1)
+# `OpenAssets-3D` Asset Contract Specification (v1)
 
-Every 3D asset in `scenecn` is a **pure-code, Git-native, deterministic Three.js / WebGPU module** designed to render identically across local preview, headless CI verification, HyperFrames, Remotion, and React Three Fiber.
+Every 3D asset in `OpenAssets-3D` is a **pure-code, Git-native, deterministic Three.js / WebGPU module** designed to render identically across local preview, headless CI verification, HyperFrames, Remotion, and React Three Fiber.
 
 ---
 
@@ -49,7 +49,7 @@ export interface SceneAssetInstance<TParams> {
 
 Code-to-Video engines (HyperFrames, Remotion, FFmpeg frame capture) seek arbitrary frames out of order and render frames across distributed workers. Therefore:
 
-- **Forbidden in asset code** (enforced statically by `scenecn validate` and CI):
+- **Forbidden in asset code** (enforced statically by `openassets-3d validate` and CI):
   - `Math.random()` -> use `createSeededRandom(seed)`
   - `Date.now()` / `new Date()` / `performance.now()` -> use `time` and `progress` arguments
   - `requestAnimationFrame()` / `setInterval()` / `setTimeout()` -> host drives `update(time, progress)`
@@ -57,7 +57,7 @@ Code-to-Video engines (HyperFrames, Remotion, FFmpeg frame capture) seek arbitra
   - `fetch()` / `XMLHttpRequest`
   - External binary model/HDRI file imports (`.glb`, `.gltf`, `.fbx`, `.obj`, `.hdr`, `.exr`)
 - **Verified at Runtime & Pixel Level**:
-  - `scenecn validate` calls `update(0, 0)` then `update(2.5, 0.5)` across independent instances and asserts bit-identical transforms.
+  - `openassets-3d validate` calls `update(0, 0)` then `update(2.5, 0.5)` across independent instances and asserts bit-identical transforms.
   - `scripts/render-previews.mjs` captures the hero frame, rewinds to `0`, seeks back to `0.55`, and asserts `det=EXACT` pixel-identical PNG output.
 
 ---

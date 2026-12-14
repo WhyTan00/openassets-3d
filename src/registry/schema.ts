@@ -59,7 +59,7 @@ export const AssetMetaSchema = z.object({
 });
 
 export const AssetProvenanceSchema = z.object({
-  schema: z.literal('scenecn-provenance-v1'),
+  schema: z.literal('openassets-3d-provenance-v1'),
   assetId: z.string().min(1),
   createdAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'createdAt must be YYYY-MM-DD'),
   author: AuthorSchema,
@@ -87,7 +87,7 @@ export const AssetProvenanceSchema = z.object({
 });
 
 export const TaxonomySchema = z.object({
-  schema: z.literal('scenecn-taxonomy-v1'),
+  schema: z.literal('openassets-3d-taxonomy-v1'),
   version: z.string(),
   tiers: z.array(
     z.object({

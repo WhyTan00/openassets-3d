@@ -1,36 +1,42 @@
-# scenecn
+# OpenAssets-3D
 
-> **shadcn/ui for Code-to-Video 3D Assets** — Git-native, photoreal Three.js / WebGPU procedural components with dual-mode rendering (Realtime PBR + GPU Path Tracing), deterministic timeline control, zero-install CLI, and MCP Server.
+> **shadcn/ui for Code-to-Video 3D Assets** — the flagship first release of the **`OpenAssets`** open-source asset family (`OpenAssets-*`): Git-native, photoreal Three.js / WebGPU procedural 3D components with dual-mode rendering (Realtime PBR + GPU Path Tracing), deterministic timeline control, zero-install CLI, and MCP Server.
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/scenecn/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/openassets-3d/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
 
-[![npm: @whytan/scenecn](https://img.shields.io/npm/v/@whytan/scenecn?color=cb3837&label=npm)](https://www.npmjs.com/package/@whytan/scenecn)
+[![npm: @whytan/openassets-3d](https://img.shields.io/npm/v/@whytan/openassets-3d?color=cb3837&label=npm)](https://www.npmjs.com/package/@whytan/openassets-3d)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](LICENSE)
 [![Three.js r187+](https://img.shields.io/badge/Three.js-r187%2B-0f172a.svg)](https://threejs.org/)
-[![Assets: 20 across 7 Categories](https://img.shields.io/badge/Assets-20%20%2F%207%20Categories-818cf8.svg)](https://whytan00.github.io/scenecn/?view=gallery)
+[![Assets: 20 across 7 Categories](https://img.shields.io/badge/Assets-20%20%2F%207%20Categories-818cf8.svg)](https://whytan00.github.io/openassets-3d/?view=gallery)
 [![Render Safety: Deterministic](https://img.shields.io/badge/Render--Safety-Deterministic-34d399.svg)](docs/ASSET-CONTRACT.md)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server%20Included-f5b942.svg)](SKILL.md)
 
+### Side-by-Side Demo: Raw AI Three.js vs. `OpenAssets-3D`
+
+[![OpenAssets-3D Split-Screen Launch Demo](examples/launch-demo/demo-frame.png)](examples/launch-demo/openassets-3d-launch-demo.mp4)
+
+> **[Watch Full 10s Split-Screen MP4 Demo](examples/launch-demo/openassets-3d-launch-demo.mp4)** · **[Open Live Interactive 3D Studio](https://whytan00.github.io/openassets-3d/)** · Rendered deterministically at 1280×720 (`examples/launch-demo/render-demo.mjs`) with zero `.glb` files.
+
 ---
 
-## Why `scenecn`?
+## Why `OpenAssets-3D`?
 
 The **Code-to-Video** wave (HyperFrames, Remotion, Three.js / WebGPU, and AI Coding Agents) has a missing piece: **high-craft 3D assets you can version in Git, customize with props, animate deterministically per frame, and install in one command without shipping 40 MB `.glb` binaries.**
 
-| | Binary `.glb` Stock Models | **`scenecn` Pure-Code 3D Registry** |
+| | Binary `.glb` Stock Models | **`OpenAssets-3D` Pure-Code 3D Registry** |
 |---|---|---|
 | **Bundle Size** | 15–80 MB opaque binary blobs | **1.1–3.5 KB gzipped** readable TypeScript |
 | **Git Diff & PR Review** | Unreviewable binary blobs | **Pure TypeScript + `meta.json` + automated CI 4-view renders** |
 | **Code-to-Video Frame Safety** | Random timers / ad-hoc loops | **Strict `update(time, progress)` determinism verified pixel-for-pixel** |
 | **Framework Lock-In** | Often tied to R3F / specific runtime | **Native `THREE.Group` — works in HyperFrames, Remotion, R3F & vanilla HTML** |
 | **Rendering Fidelity** | Flat uncalibrated primitives | **Chamfered CNC geometry, PBR maps, procedural HDRI & `three-gpu-pathtracer` WebGPU** |
-| **AI Coding Agent Discovery** | Manual downloading & path wiring | **Zero-install MCP Server + tier-ranked `llms.txt` + `npx -y @whytan/scenecn`** |
+| **AI Coding Agent Discovery** | Manual downloading & path wiring | **Zero-install MCP Server + tier-ranked `llms.txt` + `npx -y @whytan/openassets-3d`** |
 
 ---
 
 ## Showcase Catalog (20 Assets · All 7 Categories Populated · Zero Binary Blobs)
 
-All previews below were rendered deterministically by `scenecn`'s headless Chromium CI studio (`det=EXACT`, zero external `.glb` or texture files). Browse interactively in the [Live 3D Gallery](https://whytan00.github.io/scenecn/?view=gallery):
+All previews below were rendered deterministically by `OpenAssets-3D`'s headless Chromium CI studio (`det=EXACT`, zero external `.glb` or texture files). Browse interactively in the [Live 3D Gallery](https://whytan00.github.io/openassets-3d/?view=gallery):
 
 ### Devices & Hardware (`devices/` · 6 Assets)
 | Flagship Titanium Smartphone (`S · L2`) | Unibody Pro Ultrabook (`S · L2`) |
@@ -95,18 +101,18 @@ Like `shadcn/ui`, `add` copies clean, self-contained TypeScript + lightweight `_
 
 ```bash
 # Browse all 20 assets ranked by quality tier (S -> A -> B) without cloning
-npx -y @whytan/scenecn list
+npx -y @whytan/openassets-3d list
 
 # Copy standalone TypeScript source into your project
-npx -y @whytan/scenecn add flagship-phone --out src/3d/scenecn
+npx -y @whytan/openassets-3d add flagship-phone --out src/3d/openassets-3d
 ```
 
 ### 2. Drive Deterministic Video Frames Anywhere
 
 ```ts
 import * as THREE from 'three';
-import flagshipPhone from './src/3d/scenecn/flagship-phone.js';
-import { createStudioRig } from './src/3d/scenecn/_core/index.js';
+import flagshipPhone from './src/3d/openassets-3d/flagship-phone.js';
+import { createStudioRig } from './src/3d/openassets-3d/_core/index.js';
 
 const scene = new THREE.Scene();
 const studio = createStudioRig('apple-keynote');
@@ -142,14 +148,14 @@ Every asset lives in a semantic 2-level directory (`registry/assets/<category>/<
 
 ### Zero-Install MCP Server & Agent Skill
 
-Connect any MCP-compatible Coding Agent (Claude Code, Codex, Cursor, Antigravity) to `scenecn` with zero local clone:
+Connect any MCP-compatible Coding Agent (Claude Code, Codex, Cursor, Antigravity) to `OpenAssets-3D` with zero local clone:
 
 ```json
 {
   "mcpServers": {
-    "scenecn": {
+    "openassets-3d": {
       "command": "npx",
-      "args": ["-y", "@whytan/scenecn", "mcp"]
+      "args": ["-y", "@whytan/openassets-3d", "mcp"]
     }
   }
 }
@@ -161,13 +167,13 @@ Exposed MCP tools:
 - `fetch_asset` — retrieve complete standalone TypeScript source files ready to drop straight into your project.
 - `list_taxonomy` — inspect the full 2-level category tree and live tier counts.
 
-Static discovery endpoints: [`https://whytan00.github.io/scenecn/llms.txt`](https://whytan00.github.io/scenecn/llms.txt) · [`llms-full.txt`](https://whytan00.github.io/scenecn/llms-full.txt) · [`registry.json`](https://whytan00.github.io/scenecn/registry.json) · [`sitemap.xml`](https://whytan00.github.io/scenecn/sitemap.xml) · [`SKILL.md`](SKILL.md).
+Static discovery endpoints: [`https://whytan00.github.io/openassets-3d/llms.txt`](https://whytan00.github.io/openassets-3d/llms.txt) · [`llms-full.txt`](https://whytan00.github.io/openassets-3d/llms-full.txt) · [`registry.json`](https://whytan00.github.io/openassets-3d/registry.json) · [`sitemap.xml`](https://whytan00.github.io/openassets-3d/sitemap.xml) · [`SKILL.md`](SKILL.md).
 
 ---
 
 ## Dual-Mode Photoreal Rendering
 
-`scenecn` ships a dual-mode studio engine in `src/core/renderer.ts`:
+`OpenAssets-3D` ships a dual-mode studio engine in `src/core/renderer.ts`:
 - **Realtime PBR Mode (`WebGL2` + ACES Filmic + Procedural PMREM Softbox HDRI)**: Millisecond frame seeks for interactive scrubbing, agent self-checks, and CI 4-view verification.
 - **Path-Traced Studio Mode (`three-gpu-pathtracer/webgpu` `WebGPUPathTracer`)**: Progressive multi-bounce GPU path tracing on WebGPU-capable browsers, with a transparent supersampled WebGL studio fallback when WebGPU is unavailable.
 
@@ -188,7 +194,7 @@ registry/assets/<category>/<subcategory>/<slug>/
 
 ![Attributed Social Showcase Card Example](public/previews/flagship-phone/card.png)
 
-Open the [Interactive 3D Workbench](https://whytan00.github.io/scenecn/) and click **Share Showcase Card** on any asset to download its attributed 1200×630 PNG card or share straight to X.
+Open the [Interactive 3D Workbench](https://whytan00.github.io/openassets-3d/) and click **Share Showcase Card** on any asset to download its attributed 1200×630 PNG card or share straight to X.
 
 ---
 

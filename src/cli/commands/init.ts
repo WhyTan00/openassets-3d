@@ -125,7 +125,7 @@ export function create${pascal}(
     targetMaxExtent: 1.0,
     scaleToFit: ${complexity === 'L3' ? 'false' : 'true'},
   });
-  root.name = 'scenecn:${slug}';
+  root.name = 'openassets-3d:${slug}';
 
   return {
     id: '${slug}',
@@ -196,21 +196,21 @@ export default ${camel}Factory;
   };
 
   const provenanceJson = {
-    schema: 'scenecn-provenance-v1',
+    schema: 'openassets-3d-provenance-v1',
     assetId: slug,
     createdAt: today,
     author: {
       name: authorName,
       handle: authorHandle,
     },
-    tools: ['scenecn/core', 'Three.js r187'],
+    tools: ['openassets-3d/core', 'Three.js r187'],
     promptSummary,
     promptFile: 'prompt.md',
     designNotes: 'Describe key proportions, chamfered sub-parts, and material choices for community reproducibility.',
     iterations: [
       {
         round: 1,
-        note: 'Initial procedural scaffold generated via scenecn init.',
+        note: 'Initial procedural scaffold generated via openassets-3d init.',
       },
     ],
     references: [],

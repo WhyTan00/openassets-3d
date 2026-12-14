@@ -1,205 +1,205 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://whytan00.github.io/scenecn/</loc>
+    <loc>https://whytan00.github.io/openassets-3d/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/llms.txt</loc>
+    <loc>https://whytan00.github.io/openassets-3d/llms.txt</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/registry.json</loc>
+    <loc>https://whytan00.github.io/openassets-3d/registry.json</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=devices</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=devices</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=data-viz</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=data-viz</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=architecture</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=architecture</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=props</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=props</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=rigs-and-lighting</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=rigs-and-lighting</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=vehicles</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=vehicles</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;category=materials</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;category=materials</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;tier=S</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;tier=S</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;tier=A</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;tier=A</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?view=gallery&amp;tier=B</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?view=gallery&amp;tier=B</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=minimalist-gallery-plinth</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=minimalist-gallery-plinth</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=bar-chart-podium</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=bar-chart-podium</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=globe-network-arcs</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=globe-network-arcs</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=node-graph-architecture</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=node-graph-architecture</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=ai-accelerator-chip</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=ai-accelerator-chip</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=flagship-phone</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=flagship-phone</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=mechanical-keyboard</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=mechanical-keyboard</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=server-rack</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=server-rack</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=studio-headphones</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=studio-headphones</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=ultrabook-laptop</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=ultrabook-laptop</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=pbr-shader-ball-suite</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=pbr-shader-ball-suite</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=floating-credit-card</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=floating-credit-card</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=studio-cyclorama-stage</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=studio-cyclorama-stage</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=quadcopter-cinema-drone</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=quadcopter-cinema-drone</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=procedural-glass-tower</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=procedural-glass-tower</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=metric-ribbon-stage</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=metric-ribbon-stage</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=glass-prism-monolith</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=glass-prism-monolith</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=procedural-exoplanet</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=procedural-exoplanet</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=cinematic-dolly-rig</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=cinematic-dolly-rig</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://whytan00.github.io/scenecn/?asset=autonomous-delivery-rover</loc>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=autonomous-delivery-rover</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

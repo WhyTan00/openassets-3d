@@ -11,10 +11,10 @@ import {
   normalizeAssetGroup,
 } from '../src/core/index.js';
 
-describe('scenecn core deterministic & photoreal primitives', () => {
+describe('OpenAssets-3D core deterministic & photoreal primitives', () => {
   it('produces identical sequences from createSeededRandom', () => {
-    const a = createSeededRandom('scenecn-seed');
-    const b = createSeededRandom('scenecn-seed');
+    const a = createSeededRandom('openassets-3d-seed');
+    const b = createSeededRandom('openassets-3d-seed');
     const seqA = Array.from({ length: 16 }, () => a());
     const seqB = Array.from({ length: 16 }, () => b());
     expect(seqA).toEqual(seqB);

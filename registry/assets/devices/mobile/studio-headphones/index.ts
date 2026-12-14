@@ -181,7 +181,7 @@ export function createStudioHeadphones(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:studio-headphones';
+  root.name = 'openassets-3d:studio-headphones';
 
   return {
     id: 'studio-headphones',

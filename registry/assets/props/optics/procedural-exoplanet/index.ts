@@ -28,7 +28,7 @@ export const defaultParams: ProceduralExoplanetParams = {
 /**
  * Multi-octave procedural planet vertex displacement and elevation-based biome shading,
  * adapted from Daniel Greenheck's `dgreenheck/threejs-procedural-planets` (MIT License)
- * using scenecn's deterministic fBM noise for bit-identical video frame reproduction.
+ * using OpenAssets-3D's deterministic fBM noise for bit-identical video frame reproduction.
  */
 function buildDisplacedPlanetGeometry(radius: number, amplitude: number, seed: number): THREE.BufferGeometry {
   const geom = new THREE.IcosahedronGeometry(radius, 5);
@@ -167,7 +167,7 @@ export function createProceduralExoplanet(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:procedural-exoplanet';
+  root.name = 'openassets-3d:procedural-exoplanet';
 
   const basePlanetY = planetPivot.position.y;
 

@@ -1,6 +1,6 @@
-# `scenecn` Most Wanted — Community Asset Wishlist
+# `OpenAssets-3D` Most Wanted — Community Asset Wishlist
 
-Looking for a high-impact first PR? Claim any open Code-to-Video asset below by opening a **[Claim Issue](.github/ISSUE_TEMPLATE/asset-submission.yml)** or submitting a PR directly with `pnpm run scenecn init <slug>`!
+Looking for a high-impact first PR? Claim any open Code-to-Video asset below by opening a **[Claim Issue](.github/ISSUE_TEMPLATE/asset-submission.yml)** or submitting a PR directly with `pnpm run openassets-3d init <slug>`!
 
 Every merged asset receives permanent **author attribution** in `registry.json`, `llms.txt`, the Interactive 3D Gallery, and its downloadable **1200×630 Social Showcase Card** for sharing on X / GitHub.
 

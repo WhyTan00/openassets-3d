@@ -9,14 +9,14 @@ import { buildRegistry } from '../src/registry/builder.js';
 
 const rootDir = resolve(__dirname, '..');
 
-describe('shadcn-style CLI `scenecn add` zero-lock-in installation', () => {
+describe('shadcn-style CLI `openassets-3d add` zero-lock-in installation', () => {
   it('installs standalone TypeScript source + _core helpers that execute independently', async () => {
     buildRegistry(rootDir);
-    const scratch = mkdtempSync(join(tmpdir(), 'scenecn-add-test-'));
+    const scratch = mkdtempSync(join(tmpdir(), 'openassets-3d-add-test-'));
     try {
       symlinkSync(join(rootDir, 'node_modules'), join(scratch, 'node_modules'), 'dir');
       writeFileSync(join(scratch, 'package.json'), '{"type":"module"}\n', 'utf8');
-      const outDir = join(scratch, 'src', '3d', 'scenecn');
+      const outDir = join(scratch, 'src', '3d', 'openassets-3d');
       const res = await runAddCommand({
         rootDir,
         slug: 'flagship-phone',

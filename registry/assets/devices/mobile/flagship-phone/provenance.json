@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "flagship-phone",
   "createdAt": "2026-12-13",
   "author": {
@@ -7,7 +7,7 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "Procedural PBR Studio"],
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural PBR Studio"],
   "promptSummary": "Photoreal grade-5 brushed titanium flagship smartphone with beveled flat rails, recessed sapphire triple-camera array, tactile buttons, and deterministic OLED keynote display.",
   "promptFile": "prompt.md",
   "designNotes": "Built entirely in procedural TypeScript using chamfered extrusions, machined lathe rings, optical iridescence on camera optics, and a Canvas2D procedural OLED lockscreen so no external texture or GLB binaries are required.",
@@ -22,5 +22,5 @@
     }
   ],
   "references": [],
-  "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License; no proprietary logos or third-party assets included."
+  "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for OpenAssets-3D under the MIT License; no proprietary logos or third-party assets included."
 }

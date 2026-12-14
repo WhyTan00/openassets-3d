@@ -124,7 +124,7 @@ export function createGlassPrismMonolith(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:glass-prism-monolith';
+  root.name = 'openassets-3d:glass-prism-monolith';
 
   return {
     id: 'glass-prism-monolith',

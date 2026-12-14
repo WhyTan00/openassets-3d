@@ -253,7 +253,7 @@ export function createCinematicDollyRig(
   const { root, bounds } = normalizeAssetGroup(assembly, {
     scaleToFit: false,
   });
-  root.name = 'scenecn:cinematic-dolly-rig';
+  root.name = 'openassets-3d:cinematic-dolly-rig';
 
   return {
     id: 'cinematic-dolly-rig',

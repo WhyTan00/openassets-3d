@@ -72,7 +72,7 @@ export interface ProvenanceReference {
 }
 
 export interface AssetProvenance {
-  schema: 'scenecn-provenance-v1';
+  schema: 'openassets-3d-provenance-v1';
   assetId: string;
   createdAt: string;
   author: AssetAuthor;
@@ -155,7 +155,7 @@ export interface RegistryEntry {
 }
 
 export interface RegistryManifest {
-  schema: 'scenecn-registry-v1';
+  schema: 'openassets-3d-registry-v1';
   version: string;
   generatedAt: string;
   repository: string;

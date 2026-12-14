@@ -198,7 +198,7 @@ export function createBarChartPodium(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:bar-chart-podium';
+  root.name = 'openassets-3d:bar-chart-podium';
 
   return {
     id: 'bar-chart-podium',

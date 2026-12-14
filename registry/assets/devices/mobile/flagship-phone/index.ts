@@ -414,7 +414,7 @@ export function createFlagshipPhone(
     scaleToFit: true,
     yOffset: 0.02,
   });
-  root.name = 'scenecn:flagship-phone';
+  root.name = 'openassets-3d:flagship-phone';
 
   const baseY = assembly.position.y;
 

@@ -74,8 +74,8 @@ export async function runSubmitCommand(opts: SubmitOptions): Promise<{
     '```',
     '',
     '### Verification Checklist',
-    '- [x] `scenecn validate` passed (Asset Contract, deterministic `update(time, progress)`, license, render-safety)',
-    '- [x] `scenecn build` updated `registry.json`, `llms.txt`, and `public/r/' + entry.slug + '.json`',
+    '- [x] `openassets-3d validate` passed (Asset Contract, deterministic `update(time, progress)`, license, render-safety)',
+    '- [x] `openassets-3d build` updated `registry.json`, `llms.txt`, and `public/r/' + entry.slug + '.json`',
     '- [x] `provenance.json` includes author attribution & commercial license declaration',
   ].join('\n');
 

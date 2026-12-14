@@ -2,13 +2,13 @@ import { resolve } from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { describe, expect, it } from 'vitest';
-import { createScenecnMcpServer } from '../src/mcp/server.js';
+import { createOpenAssets3DMcpServer } from '../src/mcp/server.js';
 
 const rootDir = resolve(__dirname, '..');
 
-describe('scenecn MCP Server', () => {
+describe('OpenAssets-3D MCP Server', () => {
   it('exposes search_assets, get_asset, fetch_asset, and list_taxonomy over MCP protocol', async () => {
-    const server = createScenecnMcpServer(rootDir);
+    const server = createOpenAssets3DMcpServer(rootDir);
     const client = new Client({ name: 'test-agent', version: '1.0.0' }, { capabilities: {} });
     const [clientTransport, serverTransport] = InMemoryTransport.createLinkedPair();
 

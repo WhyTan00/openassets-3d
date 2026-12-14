@@ -166,7 +166,7 @@ export function createProceduralGlassTower(
   const { root, bounds } = normalizeAssetGroup(assembly, {
     scaleToFit: false,
   });
-  root.name = 'scenecn:procedural-glass-tower';
+  root.name = 'openassets-3d:procedural-glass-tower';
 
   return {
     id: 'procedural-glass-tower',

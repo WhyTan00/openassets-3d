@@ -48,7 +48,7 @@ jobs:
       - name: Upload Visual Inspection Previews
         uses: actions/upload-artifact@v4
         with:
-          name: scenecn-visual-previews
+          name: openassets-3d-visual-previews
           path: public/previews
           retention-days: 14
 
@@ -63,11 +63,11 @@ jobs:
               `| \`${a.slug}\` | Tier **${a.tier}** (${a.tierLabel}) | \`${a.complexity}\` | \`${a.category}/${a.subcategory}\` | ${a.estimatedTriangles.toLocaleString()} | \`${a.license}\` | ${a.author.handle} |`
             ).join('\n');
             const body = [
-              '### scenecn Automated Visual & Contract Verification Passed',
+              '### OpenAssets-3D Automated Visual & Contract Verification Passed',
               '',
               `- **Total Assets**: ${manifest.counts.total} (S: ${manifest.counts.byTier.S} · A: ${manifest.counts.byTier.A} · B: ${manifest.counts.byTier.B})`,
               '- **Checks**: Asset Contract, Y-up/1m normalization, deterministic `update(time, progress)`, license allowlist, security hygiene, and headless Playwright 4-view pixel determinism (`det=EXACT`).',
-              '- **Visual Artifacts**: Download `scenecn-visual-previews` from this workflow run to inspect Hero, 4-View Quad, and Social Showcase Cards.',
+              '- **Visual Artifacts**: Download `openassets-3d-visual-previews` from this workflow run to inspect Hero, 4-View Quad, and Social Showcase Cards.',
               '',
               '| Asset | Tier | Level | Taxonomy | Triangles | License | Author |',
               '|---|---|---|---|---:|---|---|',

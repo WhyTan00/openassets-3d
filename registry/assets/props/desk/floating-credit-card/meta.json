@@ -59,7 +59,7 @@
     "holderName": {
       "type": "string",
       "label": "Cardholder Text",
-      "default": "SCENECN STUDIO"
+      "default": "OPENASSETS-3D"
     },
     "flipTurns": {
       "type": "number",

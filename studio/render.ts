@@ -10,8 +10,8 @@ import { ASSET_LOADERS } from '@generated/asset-map.js';
 
 declare global {
   interface Window {
-    __SCENECN_READY__?: boolean;
-    __SCENECN_RENDER__?: (
+    __OPENASSETS_3D_READY__?: boolean;
+    __OPENASSETS_3D_RENDER__?: (
       slug: string,
       options?: { progress?: number; width?: number; height?: number },
     ) => Promise<{
@@ -178,7 +178,7 @@ async function composeShareCard(entry: RegistryEntry, heroUrl: string, triangles
   const rx = 776;
   ctx.fillStyle = '#38bdf8';
   ctx.font = '700 17px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText('SCENECN · 3D CODE REGISTRY', rx, 66);
+  ctx.fillText('OPENASSETS-3D · 3D CODE REGISTRY', rx, 66);
 
   ctx.fillStyle = entry.tier === 'S' ? 'rgba(245,185,66,0.2)' : 'rgba(56,189,248,0.2)';
   ctx.beginPath();
@@ -211,17 +211,23 @@ async function composeShareCard(entry: RegistryEntry, heroUrl: string, triangles
   ctx.stroke();
 
   ctx.fillStyle = '#bae6fd';
-  ctx.font = '600 16px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText(`$ npx scenecn add ${entry.slug}`, rx + 14, 524);
+  const cmdText = `$ npx -y @whytan/openassets-3d add ${entry.slug}`;
+  let cmdFont = 13.5;
+  ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+  while (ctx.measureText(cmdText).width > 368 && cmdFont > 9.5) {
+    cmdFont -= 0.5;
+    ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+  }
+  ctx.fillText(cmdText, rx + 14, 523);
 
   ctx.fillStyle = '#64748b';
   ctx.font = '500 14px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText('github.com/WhyTan00/scenecn', rx, 586);
+  ctx.fillText('github.com/WhyTan00/openassets-3d', rx, 586);
 
   return canvas.toDataURL('image/png');
 }
 
-window.__SCENECN_RENDER__ = async (slug, options = {}) => {
+window.__OPENASSETS_3D_RENDER__ = async (slug, options = {}) => {
   const { manifest: reg, studio: renderer } = await ensureBooted();
   const entry = reg.assets.find((a) => a.slug === slug);
   if (!entry) throw new Error(`Unknown asset slug: ${slug}`);
@@ -305,5 +311,5 @@ window.__SCENECN_RENDER__ = async (slug, options = {}) => {
 };
 
 void ensureBooted().then(() => {
-  window.__SCENECN_READY__ = true;
+  window.__OPENASSETS_3D_READY__ = true;
 });

@@ -1,6 +1,6 @@
 # Taxonomy, Quality Tiering & Creative Provenance
 
-`scenecn` organizes 3D code assets so **both humans browsing the gallery and AI Coding Agents querying via MCP / `llms.txt`** can locate the exact asset with minimal friction while giving contributors full attribution.
+`OpenAssets-3D` organizes 3D code assets so **both humans browsing the gallery and AI Coding Agents querying via MCP / `llms.txt`** can locate the exact asset with minimal friction while giving contributors full attribution.
 
 ---
 
@@ -29,7 +29,7 @@ Exposed explicitly in `registry.json`, `llms.txt`, Web Gallery badges, and MCP `
 |---|---|---|---|
 | **`S`** | `showcase` | Primary (`+30`) | Studio-grade industrial/architectural detail, chamfered multi-part silhouette, calibrated PBR + path-tracer ready, `prompt.md` creative brief, 4-view visual pass |
 | **`A`** | `verified` | Secondary (`+20`) | Contract-verified, crisp PBR geometry, zero clipping across 4-view renders, clean `paramsSchema` |
-| **`B`** | `community` | Base (`+10`) | Low-friction entry tier: passes `scenecn validate` (Asset Contract, determinism, commercial license, `provenance.json`) |
+| **`B`** | `community` | Base (`+10`) | Low-friction entry tier: passes `openassets-3d validate` (Asset Contract, determinism, commercial license, `provenance.json`) |
 
 ### Complexity Level (`L1 / L2 / L3`)
 - **`L1` (`prop`)**: Focused prop, optical sculpture, or material study (`1m` normalized).
@@ -44,7 +44,7 @@ To support **reproducibility, community learning, inspiration lineage, and clear
 
 - **`provenance.json`** *(required)*:
   - `author` (`name`, `handle`, optional `url`)
-  - `tools` (e.g., `scenecn/core`, `Three.js r187`)
+  - `tools` (e.g., `openassets-3d/core`, `Three.js r187`)
   - `promptSummary` (concise design intent summary)
   - `designNotes` & `iterations` (engineering/proportion decisions)
   - `references` (optional sketches or inspiration citations with explicit licenses)
@@ -55,7 +55,7 @@ To support **reproducibility, community learning, inspiration lineage, and clear
   - Lightweight reference sketches, orthographics, or diagrams (`<= 250 KB` per file, `<= 500 KB` total; `.png`, `.jpg`, `.jpeg`, `.webp`, `.svg` only, with license declared in `provenance.json`).
 
 ### Structured Bidirectional Index
-Running `scenecn build` emits a structured link graph inside `registry/registry.json` connecting:
+Running `openassets-3d build` emits a structured link graph inside `registry/registry.json` connecting:
 
 ```text
 Creative Brief (provenance.json + prompt.md + refs/)

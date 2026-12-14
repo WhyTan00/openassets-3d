@@ -151,7 +151,7 @@ async function mountActiveAsset(resetCamera = true): Promise<void> {
   el.hudAssetName.textContent = activeEntry.name;
   el.hudBadges.innerHTML = `<span class="badge badge-tier-${activeEntry.tier}">Tier ${activeEntry.tier} · ${activeEntry.tierLabel}</span> <span class="badge badge-level">${activeEntry.complexity}</span>`;
   el.hudStats.textContent = `${tris.toLocaleString()} tris · ${sz}m`;
-  el.installCmd.textContent = `npx -y @whytan/scenecn add ${activeEntry.slug}`;
+  el.installCmd.textContent = `npx -y @whytan/openassets-3d add ${activeEntry.slug}`;
 
   await renderer.notifySceneChanged();
 }
@@ -430,7 +430,7 @@ async function generateShareCardDataUrl(entry: RegistryEntry): Promise<string> {
   const rx = 776;
   ctx.fillStyle = '#38bdf8';
   ctx.font = '700 18px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText('SCENECN · 3D CODE REGISTRY', rx, 68);
+  ctx.fillText('OPENASSETS-3D · 3D CODE REGISTRY', rx, 68);
 
   // Tier pill
   ctx.fillStyle = entry.tier === 'S' ? 'rgba(245,185,66,0.2)' : 'rgba(56,189,248,0.2)';
@@ -468,12 +468,18 @@ async function generateShareCardDataUrl(entry: RegistryEntry): Promise<string> {
   ctx.stroke();
 
   ctx.fillStyle = '#bae6fd';
-  ctx.font = '600 17px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText(`$ npx scenecn add ${entry.slug}`, rx + 16, 528);
+  const cmdText = `$ npx -y @whytan/openassets-3d add ${entry.slug}`;
+  let cmdFont = 13.5;
+  ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+  while (ctx.measureText(cmdText).width > 364 && cmdFont > 9.5) {
+    cmdFont -= 0.5;
+    ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+  }
+  ctx.fillText(cmdText, rx + 16, 527);
 
   ctx.fillStyle = '#64748b';
   ctx.font = '500 14px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText('github.com/WhyTan00/scenecn', rx, 588);
+  ctx.fillText('github.com/WhyTan00/openassets-3d', rx, 588);
 
   return canvas.toDataURL('image/png');
 }
@@ -619,11 +625,11 @@ async function boot(): Promise<void> {
     const cardUrl = await generateShareCardDataUrl(activeEntry);
     el.sharePreviewImg.src = cardUrl;
     el.btnDownloadCard.href = cardUrl;
-    el.btnDownloadCard.download = `scenecn-${activeEntry.slug}-card.png`;
+    el.btnDownloadCard.download = `openassets-3d-${activeEntry.slug}-card.png`;
     const shareLink = `${window.location.origin}${window.location.pathname}?asset=${activeEntry.slug}`;
     el.shareLinkText.textContent = shareLink;
     const tweet = encodeURIComponent(
-      `Check out "${activeEntry.name}" (Tier ${activeEntry.tier} procedural Three.js / WebGPU 3D asset by ${activeEntry.author.handle}) on scenecn — zero GLB bloat, deterministic for Code-to-Video.\n\nnpx scenecn add ${activeEntry.slug}\n\n${shareLink}`,
+      `Check out "${activeEntry.name}" (Tier ${activeEntry.tier} procedural Three.js / WebGPU 3D asset by ${activeEntry.author.handle}) on OpenAssets-3D — zero GLB bloat, deterministic for Code-to-Video.\n\nnpx -y @whytan/openassets-3d add ${activeEntry.slug}\n\n${shareLink}`,
     );
     el.btnPostX.href = `https://x.com/intent/tweet?text=${tweet}`;
     el.shareModal.classList.add('open');

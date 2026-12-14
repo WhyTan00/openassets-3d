@@ -154,7 +154,7 @@ export function createPbrShaderBallSuite(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:pbr-shader-ball-suite';
+  root.name = 'openassets-3d:pbr-shader-ball-suite';
 
   return {
     id: 'pbr-shader-ball-suite',

@@ -1,6 +1,6 @@
 # Third-Party Notices & Open-Source Attribution
 
-`scenecn` is released under the MIT License. Certain procedural 3D assets in the registry adapt algorithms or geometric concepts from MIT-licensed open-source Three.js projects. We gratefully acknowledge and preserve every upstream copyright notice, license, and source URL below.
+`OpenAssets-3D` is released under the MIT License. Certain procedural 3D assets in the registry adapt algorithms or geometric concepts from MIT-licensed open-source Three.js projects. We gratefully acknowledge and preserve every upstream copyright notice, license, and source URL below.
 
 ---
 
@@ -9,7 +9,7 @@
 ### 1. `vasturiano/three-globe` (MIT License)
 - **Used in**: `registry/assets/data-viz/diagrams/globe-network-arcs/`
 - **Upstream Repository**: https://github.com/vasturiano/three-globe
-- **Adaptation Scope**: Spherical latitude/longitude Cartesian conversion and elevated great-circle quadratic Bezier arc concepts, rebuilt as a standalone deterministic `scenecn` asset with CNC brass meridian cradle and instanced hub dot clusters.
+- **Adaptation Scope**: Spherical latitude/longitude Cartesian conversion and elevated great-circle quadratic Bezier arc concepts, rebuilt as a standalone deterministic `OpenAssets-3D` asset with CNC brass meridian cradle and instanced hub dot clusters.
 - **License Notice**:
 ```text
 MIT License
@@ -38,7 +38,7 @@ SOFTWARE.
 ### 2. `dgreenheck/threejs-procedural-planets` (MIT License)
 - **Used in**: `registry/assets/props/optics/procedural-exoplanet/`
 - **Upstream Repository**: https://github.com/dgreenheck/threejs-procedural-planets
-- **Adaptation Scope**: Multi-octave fBM spherical elevation displacement and ocean-to-snow elevation biome shading concepts, rebuilt with `scenecn/core`'s deterministic `fbm2D` engine, planetary rings, orbiting moonlet, and observatory stand.
+- **Adaptation Scope**: Multi-octave fBM spherical elevation displacement and ocean-to-snow elevation biome shading concepts, rebuilt with `openassets-3d/core`'s deterministic `fbm2D` engine, planetary rings, orbiting moonlet, and observatory stand.
 - **License Notice**:
 ```text
 MIT License

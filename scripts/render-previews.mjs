@@ -69,15 +69,18 @@ async function main() {
   try {
     await waitForServer(`${baseUrl}/render.html`);
     const executablePath = findLocalChromiumExecutable();
+    const useMetal = process.platform === 'darwin' && !process.env.CI && process.env.SWIFTSHADER !== '1';
     browser = await chromium.launch({
       headless: true,
       executablePath,
-      args: [
-        '--use-gl=angle',
-        '--use-angle=swiftshader',
-        '--enable-unsafe-swiftshader',
-        '--ignore-gpu-blocklist',
-      ],
+      args: useMetal
+        ? ['--use-gl=angle', '--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist']
+        : [
+            '--use-gl=angle',
+            '--use-angle=swiftshader',
+            '--enable-unsafe-swiftshader',
+            '--ignore-gpu-blocklist',
+          ],
     });
 
     const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
@@ -88,12 +91,12 @@ async function main() {
     });
 
     await page.goto(`${baseUrl}/render.html`, { waitUntil: 'networkidle' });
-    await page.waitForFunction(() => window.__SCENECN_READY__ === true, null, { timeout: 25000 });
+    await page.waitForFunction(() => window.__OPENASSETS_3D_READY__ === true, null, { timeout: 25000 });
 
     const report = [];
     for (const asset of targets) {
       const result = await page.evaluate(async (slug) => {
-        return await window.__SCENECN_RENDER__(slug, { progress: 0.55 });
+        return await window.__OPENASSETS_3D_RENDER__(slug, { progress: 0.55 });
       }, asset.slug);
 
       const outDir = join(rootDir, 'public', 'previews', asset.slug);

@@ -8,7 +8,7 @@ export interface AddOptions {
     force?: boolean;
 }
 export interface AssetBundlePayload {
-    schema: 'scenecn-asset-bundle-v1';
+    schema: 'openassets-3d-asset-bundle-v1';
     entry: RegistryEntry;
     files: Array<{
         target: string;

@@ -45,7 +45,7 @@ const FORBIDDEN_PATTERNS: Array<{ code: string; regex: RegExp; message: string }
   {
     code: 'RENDER_SAFETY_RANDOM',
     regex: /\bMath\.random\s*\(/,
-    message: 'Unseeded Math.random() is forbidden. Use createSeededRandom(seed) from scenecn/core.',
+    message: 'Unseeded Math.random() is forbidden. Use createSeededRandom(seed) from openassets-3d/core.',
   },
   {
     code: 'RENDER_SAFETY_DATE_NOW',

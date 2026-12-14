@@ -50,17 +50,17 @@ function parseFlags(args: string[]): { positional: string[]; flags: Record<strin
 
 function printHelp(): void {
   console.log(`
-scenecn — Git-native Three.js / WebGPU 3D Asset Registry for Code-to-Video
+OpenAssets-3D — Git-native Three.js / WebGPU 3D Asset Registry for Code-to-Video
 
 Usage:
-  scenecn list [--category <cat>] [--tier S|A|B] [--complexity L1|L2|L3] [--query <text>]
-  scenecn add <slug> [--out src/3d/scenecn] [--from <path-or-url>] [--force] [--dry-run]
-  scenecn init <slug> [--category props] [--subcategory optics] [--tier B] [--complexity L2]
-  scenecn dev [slug] [--port 4173]
-  scenecn validate [slug] [--skip-runtime]
-  scenecn build
-  scenecn submit <slug> [--open-pr]
-  scenecn mcp
+  openassets-3d list [--category <cat>] [--tier S|A|B] [--complexity L1|L2|L3] [--query <text>]
+  openassets-3d add <slug> [--out src/3d/openassets-3d] [--from <path-or-url>] [--force] [--dry-run]
+  openassets-3d init <slug> [--category props] [--subcategory optics] [--tier B] [--complexity L2]
+  openassets-3d dev [slug] [--port 4173]
+  openassets-3d validate [slug] [--skip-runtime]
+  openassets-3d build
+  openassets-3d submit <slug> [--open-pr]
+  openassets-3d mcp
 `.trim());
 }
 
@@ -103,7 +103,7 @@ async function main(): Promise<void> {
   if (cmd === 'init') {
     const slug = positional[0];
     if (!slug) {
-      console.error('Error: missing <slug>. Example: scenecn init studio-speaker --category devices --subcategory mobile');
+      console.error('Error: missing <slug>. Example: openassets-3d init studio-speaker --category devices --subcategory mobile');
       process.exit(1);
     }
     const res = runInitCommand({
@@ -119,7 +119,7 @@ async function main(): Promise<void> {
     });
     console.log(`Scaffolded asset at ${res.dir}`);
     for (const f of res.files) console.log(`  + ${f}`);
-    console.log(`\nNext:\n  1. Edit index.ts, meta.json, provenance.json & prompt.md\n  2. Run: npx scenecn dev ${slug}\n  3. Run: npx scenecn submit ${slug}`);
+    console.log(`\nNext:\n  1. Edit index.ts, meta.json, provenance.json & prompt.md\n  2. Run: npx -y @whytan/openassets-3d dev ${slug}\n  3. Run: npx -y @whytan/openassets-3d submit ${slug}`);
     return;
   }
 
@@ -150,7 +150,7 @@ async function main(): Promise<void> {
   if (cmd === 'build') {
     const { manifest, writtenFiles } = buildRegistry(rootDir);
     console.log(
-      `Built scenecn registry v${manifest.version}: ${manifest.counts.total} assets (S:${manifest.counts.byTier.S} A:${manifest.counts.byTier.A} B:${manifest.counts.byTier.B}), wrote ${writtenFiles.length} file(s).`,
+      `Built OpenAssets-3D registry v${manifest.version}: ${manifest.counts.total} assets (S:${manifest.counts.byTier.S} A:${manifest.counts.byTier.A} B:${manifest.counts.byTier.B}), wrote ${writtenFiles.length} file(s).`,
     );
     return;
   }
@@ -158,10 +158,10 @@ async function main(): Promise<void> {
   if (cmd === 'add') {
     const slug = positional[0];
     if (!slug) {
-      console.error('Error: missing <slug>. Run `scenecn list` to browse available assets.');
+      console.error('Error: missing <slug>. Run `openassets-3d list` to browse available assets.');
       process.exit(1);
     }
-    const outDir = typeof flags.out === 'string' ? flags.out : 'src/3d/scenecn';
+    const outDir = typeof flags.out === 'string' ? flags.out : 'src/3d/openassets-3d';
     const res = await runAddCommand({
       rootDir,
       slug,
@@ -182,7 +182,7 @@ async function main(): Promise<void> {
   if (cmd === 'submit') {
     const slug = positional[0];
     if (!slug) {
-      console.error('Error: missing <slug>. Example: scenecn submit flagship-phone');
+      console.error('Error: missing <slug>. Example: openassets-3d submit flagship-phone');
       process.exit(1);
     }
     const res = await runSubmitCommand({
@@ -215,7 +215,7 @@ async function main(): Promise<void> {
     const slug = positional[0];
     const port = typeof flags.port === 'string' ? flags.port : '4173';
     const url = `http://127.0.0.1:${port}/${slug ? `?asset=${encodeURIComponent(slug)}` : ''}`;
-    console.log(`Starting scenecn 3D Workbench at ${url}`);
+    console.log(`Starting OpenAssets-3D 3D Workbench at ${url}`);
     const child = spawn('pnpm', ['exec', 'vite', '--port', port], {
       cwd: rootDir,
       stdio: 'inherit',

@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "bar-chart-podium",
   "createdAt": "2026-12-13",
   "author": {
@@ -7,7 +7,7 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "Data-Driven Parametric Builder"],
+  "tools": ["openassets-3d/core", "Three.js r187", "Data-Driven Parametric Builder"],
   "promptSummary": "Keynote-grade 3D bar chart sculpture on a stepped matte-metal and brushed-brass podium with frosted glass sleeves encasing glowing metric cores and staggered exponential growth animation.",
   "promptFile": "prompt.md",
   "designNotes": "Data series values can be passed via CSV parameter and automatically normalize to the stage height while keeping socket bases, glass sleeves, and brushed top caps perfectly aligned.",
@@ -22,5 +22,5 @@
     }
   ],
   "references": [],
-  "licenseDeclaration": "Original procedural geometry authored for scenecn under the MIT License."
+  "licenseDeclaration": "Original procedural geometry authored for OpenAssets-3D under the MIT License."
 }

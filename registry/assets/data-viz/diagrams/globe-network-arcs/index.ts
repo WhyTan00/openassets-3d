@@ -81,7 +81,7 @@ export function createGlobeNetworkArcs(
   inputParams: Partial<GlobeNetworkArcsParams> = {},
 ): SceneAssetInstance<GlobeNetworkArcsParams> {
   const params: GlobeNetworkArcsParams = { ...defaultParams, ...inputParams };
-  const rand = createSeededRandom('scenecn-globe-network-v1');
+  const rand = createSeededRandom('OpenAssets-3D-globe-network-v1');
 
   const assembly = new THREE.Group();
   assembly.name = 'globe-network-arcs-assembly';
@@ -232,7 +232,7 @@ export function createGlobeNetworkArcs(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:globe-network-arcs';
+  root.name = 'openassets-3d:globe-network-arcs';
 
   return {
     id: 'globe-network-arcs',

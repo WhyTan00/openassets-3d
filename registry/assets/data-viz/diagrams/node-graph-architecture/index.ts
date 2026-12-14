@@ -168,7 +168,7 @@ export function createNodeGraphArchitecture(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:node-graph-architecture';
+  root.name = 'openassets-3d:node-graph-architecture';
 
   return {
     id: 'node-graph-architecture',

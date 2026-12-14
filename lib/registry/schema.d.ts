@@ -101,7 +101,7 @@ export declare const AssetMetaSchema: z.ZodObject<{
     }, z.core.$strip>>;
 }, z.core.$strip>;
 export declare const AssetProvenanceSchema: z.ZodObject<{
-    schema: z.ZodLiteral<"scenecn-provenance-v1">;
+    schema: z.ZodLiteral<"openassets-3d-provenance-v1">;
     assetId: z.ZodString;
     createdAt: z.ZodString;
     author: z.ZodObject<{
@@ -126,7 +126,7 @@ export declare const AssetProvenanceSchema: z.ZodObject<{
     licenseDeclaration: z.ZodString;
 }, z.core.$strip>;
 export declare const TaxonomySchema: z.ZodObject<{
-    schema: z.ZodLiteral<"scenecn-taxonomy-v1">;
+    schema: z.ZodLiteral<"openassets-3d-taxonomy-v1">;
     version: z.ZodString;
     tiers: z.ZodArray<z.ZodObject<{
         id: z.ZodEnum<{

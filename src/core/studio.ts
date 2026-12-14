@@ -201,7 +201,7 @@ export function createStudioRig(
 ): StudioRig {
   const preset = STUDIO_PRESETS[presetId];
   const group = new THREE.Group();
-  group.name = `scenecn-studio-${presetId}`;
+  group.name = `openassets-3d-studio-${presetId}`;
 
   const key = new THREE.DirectionalLight(preset.keyLight.color, preset.keyLight.intensity);
   key.position.set(...preset.keyLight.position);

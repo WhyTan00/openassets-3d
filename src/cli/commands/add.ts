@@ -12,13 +12,13 @@ export interface AddOptions {
 }
 
 export interface AssetBundlePayload {
-  schema: 'scenecn-asset-bundle-v1';
+  schema: 'openassets-3d-asset-bundle-v1';
   entry: RegistryEntry;
   files: Array<{ target: string; content: string }>;
   dependencies: Record<string, string>;
 }
 
-const DEFAULT_REMOTE_REGISTRY = 'https://whytan00.github.io/scenecn';
+const DEFAULT_REMOTE_REGISTRY = 'https://whytan00.github.io/openassets-3d';
 
 async function loadBundle(slug: string, rootDir: string, from?: string): Promise<AssetBundlePayload> {
   // 1. Explicit remote URL

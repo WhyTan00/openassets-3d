@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "globe-network-arcs",
   "createdAt": "2026-12-14",
   "author": {
@@ -7,10 +7,10 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "Spherical Great-Circle Arc Projection"],
+  "tools": ["openassets-3d/core", "Three.js r187", "Spherical Great-Circle Arc Projection"],
   "promptSummary": "Dark clearcoat telemetry globe suspended in a brass meridian cradle with deterministic hub dot clusters, elevated great-circle QuadraticBezier network arcs, and animated signal packets.",
   "promptFile": "prompt.md",
-  "designNotes": "Spherical lat/lon Cartesian conversion and elevated great-circle Bezier arc routing adapted from Vasco Asturiano's MIT-licensed vasturiano/three-globe project, standardized to scenecn's deterministic Asset Contract with physical studio mounting.",
+  "designNotes": "Spherical lat/lon Cartesian conversion and elevated great-circle Bezier arc routing adapted from Vasco Asturiano's MIT-licensed vasturiano/three-globe project, standardized to OpenAssets-3D's deterministic Asset Contract with physical studio mounting.",
   "iterations": [
     {
       "round": 1,
@@ -24,5 +24,5 @@
       "license": "MIT"
     }
   ],
-  "licenseDeclaration": "Adapted from vasturiano/three-globe (MIT License, Copyright (c) 2019 Vasco Asturiano) and upgraded for scenecn under the MIT License; full upstream notice preserved in THIRD_PARTY_NOTICES.md."
+  "licenseDeclaration": "Adapted from vasturiano/three-globe (MIT License, Copyright (c) 2019 Vasco Asturiano) and upgraded for OpenAssets-3D under the MIT License; full upstream notice preserved in THIRD_PARTY_NOTICES.md."
 }

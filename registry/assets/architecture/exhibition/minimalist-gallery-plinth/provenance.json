@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "minimalist-gallery-plinth",
   "createdAt": "2026-12-13",
   "author": {
@@ -7,10 +7,10 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "Procedural Travertine & Walnut PBR"],
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural Travertine & Walnut PBR"],
   "promptSummary": "Warm minimalist architectural exhibition stage with honed travertine dais, fluted walnut feature wall, brushed brass inlays, cantilevered warm skylight canopy, and central display plinth.",
   "promptFile": "prompt.md",
-  "designNotes": "Built at stage-scale (2.2m wide) so any 1m-normalized L1/L2 scenecn asset can sit directly atop the central brass tray at y = 0.719m.",
+  "designNotes": "Built at stage-scale (2.2m wide) so any 1m-normalized L1/L2 OpenAssets-3D asset can sit directly atop the central brass tray at y = 0.719m.",
   "iterations": [
     {
       "round": 1,
@@ -18,5 +18,5 @@
     }
   ],
   "references": [],
-  "licenseDeclaration": "Original procedural architecture and procedural stone/wood textures authored for scenecn under the MIT License."
+  "licenseDeclaration": "Original procedural architecture and procedural stone/wood textures authored for OpenAssets-3D under the MIT License."
 }

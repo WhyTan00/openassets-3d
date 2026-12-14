@@ -51,7 +51,7 @@ function createLaptopScreenTexture(accentColor: string): THREE.Texture {
       });
       ctx.fillStyle = '#94a3b8';
       ctx.font = '600 18px ui-monospace, SFMono-Regular, Menlo, monospace';
-      ctx.fillText('scenecn studio — flagship-reveal.ts', 120, 29);
+      ctx.fillText('OpenAssets-3D studio — flagship-reveal.ts', 120, 29);
 
       // Left code editor pane
       ctx.fillStyle = '#0d1320';
@@ -386,7 +386,7 @@ export function createUltrabookLaptop(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:ultrabook-laptop';
+  root.name = 'openassets-3d:ultrabook-laptop';
 
   return {
     id: 'ultrabook-laptop',

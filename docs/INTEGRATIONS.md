@@ -1,9 +1,9 @@
 # Framework Integrations (HyperFrames, Remotion, R3F & Vanilla Three.js)
 
-Every `scenecn` asset exports a native Three.js `SceneAssetFactory` with zero React or framework lock-in. First, install any asset straight into your repo:
+Every `OpenAssets-3D` asset exports a native Three.js `SceneAssetFactory` with zero React or framework lock-in. First, install any asset straight into your repo:
 
 ```bash
-npx scenecn add flagship-phone --out src/3d/scenecn
+npx -y @whytan/openassets-3d add flagship-phone --out src/3d/openassets-3d
 ```
 
 ---
@@ -14,8 +14,8 @@ HyperFrames opens a standard HTML page in headless Chrome and seeks frame-by-fra
 
 ```ts
 import * as THREE from 'three';
-import flagshipPhone from './3d/scenecn/flagship-phone.js';
-import { createStudioRig } from './3d/scenecn/_core/index.js';
+import flagshipPhone from './3d/openassets-3d/flagship-phone.js';
+import { createStudioRig } from './3d/openassets-3d/_core/index.js';
 
 const durationSec = 5.0;
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -54,7 +54,7 @@ In Remotion, never rely on `useFrame()` wall-clock deltas for video rendering. D
 ```tsx
 import { useEffect, useMemo } from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
-import barChartPodium from './3d/scenecn/bar-chart-podium';
+import barChartPodium from './3d/openassets-3d/bar-chart-podium';
 
 export const RevenueChart3D: React.FC = () => {
   const frame = useCurrentFrame();
@@ -85,7 +85,7 @@ export const RevenueChart3D: React.FC = () => {
 ```tsx
 import { useEffect, useMemo } from 'react';
 import { useFrame } from '@react-three/fiber';
-import aiChip from './3d/scenecn/ai-accelerator-chip';
+import aiChip from './3d/openassets-3d/ai-accelerator-chip';
 
 export function AcceleratorHero() {
   const chip = useMemo(() => aiChip.create({ glowColor: '#38bdf8', explodeLift: 0.28 }), []);
@@ -107,7 +107,7 @@ export function AcceleratorHero() {
 Stage/Rig assets (`L3`) can export deterministic pose evaluators alongside their 3D geometry:
 
 ```ts
-import { evaluateDollyCameraPose } from './3d/scenecn/cinematic-dolly-rig.js';
+import { evaluateDollyCameraPose } from './3d/openassets-3d/cinematic-dolly-rig.js';
 
 const pose = evaluateDollyCameraPose(progress, { trackLength: 2.4, targetZOffset: -1.2 });
 camera.position.set(...pose.position);

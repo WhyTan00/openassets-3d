@@ -199,7 +199,7 @@ export function createMetricRibbonStage(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:metric-ribbon-stage';
+  root.name = 'openassets-3d:metric-ribbon-stage';
 
   return {
     id: 'metric-ribbon-stage',

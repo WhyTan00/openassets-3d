@@ -32,7 +32,7 @@ describe('Registry Builder, Taxonomy, SEO & Tier-Priority Search', () => {
     expect(existsSync(join(rootDir, 'public', 'sitemap.xml'))).toBe(true);
 
     const sitemap = readFileSync(join(rootDir, 'public', 'sitemap.xml'), 'utf8');
-    expect(sitemap).toContain('https://whytan00.github.io/scenecn/');
+    expect(sitemap).toContain('https://whytan00.github.io/openassets-3d/');
     expect(sitemap).toContain('?asset=quadcopter-cinema-drone');
     expect(sitemap).toContain('?asset=pbr-shader-ball-suite');
 
@@ -46,7 +46,7 @@ describe('Registry Builder, Taxonomy, SEO & Tier-Priority Search', () => {
 
     const llmsTxt = readFileSync(join(rootDir, 'registry', 'llms.txt'), 'utf8');
     expect(llmsTxt).toContain('flagship-phone');
-    expect(llmsTxt).toContain('npx -y @whytan/scenecn');
+    expect(llmsTxt).toContain('npx -y @whytan/openassets-3d');
     expect(llmsTxt).toContain('Tier S:showcase');
   });
 

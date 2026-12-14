@@ -1,29 +1,35 @@
-# scenecn
+# OpenAssets-3D
 
-> **面向 Code-to-Video 时代的 shadcn 式 3D 代码组件库** — Git 原生、写实 PBR 的 Three.js / WebGPU 3D 资产注册表，内置双模式渲染底座（实时 PBR + GPU 路径追踪）、确定性帧动画契约、免安装 CLI 与 MCP Server。
+> **面向 Code-to-Video 时代的 shadcn 式 3D 代码组件库** — **`OpenAssets` 开源资产家族（`OpenAssets-*`）首发项目**：Git 原生、写实 PBR 的 Three.js / WebGPU 3D 资产注册表，内置双模式渲染底座（实时 PBR + GPU 路径追踪）、确定性帧动画契约、免安装 CLI 与 MCP Server。
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [npm 包 `@whytan/scenecn`](https://www.npmjs.com/package/@whytan/scenecn) · [在线 3D 预览画廊](https://whytan00.github.io/scenecn/) · [资产契约规范](docs/ASSET-CONTRACT.md) · [贡献指南](CONTRIBUTING.md) · [社区需求清单 (Wishlist)](WISHLIST.md) · [第三方开源致谢](THIRD_PARTY_NOTICES.md) · [冷启动推广手册](docs/LAUNCH-PLAYBOOK.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [npm 包 `@whytan/openassets-3d`](https://www.npmjs.com/package/@whytan/openassets-3d) · [在线 3D 预览画廊](https://whytan00.github.io/openassets-3d/) · [资产契约规范](docs/ASSET-CONTRACT.md) · [贡献指南](CONTRIBUTING.md) · [社区需求清单 (Wishlist)](WISHLIST.md) · [第三方开源致谢](THIRD_PARTY_NOTICES.md) · [冷启动推广手册](docs/LAUNCH-PLAYBOOK.md)
+
+### 分屏实测对比：原生 AI 手写 Three.js vs. `OpenAssets-3D`
+
+[![OpenAssets-3D 分屏对比演示预览](examples/launch-demo/demo-frame.png)](examples/launch-demo/openassets-3d-launch-demo.mp4)
+
+> **[点击观看 10 秒 720p 分屏对比 MP4 演示](examples/launch-demo/openassets-3d-launch-demo.mp4)** · **[打开在线 3D 交互预览画廊](https://whytan00.github.io/openassets-3d/)** · 全程基于纯 TypeScript 确定性逐帧渲染（零 `.glb` 二进制文件）。
 
 ---
 
-## 为什么做 `scenecn`？
+## 为什么做 `OpenAssets-3D`？
 
 在 HyperFrames、Remotion、Three.js / WebGPU 以及各类 AI Coding Agent 推动的 **Code-to-Video（代码生成视频）** 浪潮中，一直缺少一个关键基础设施：**能直接用 Git 管理、可参数化定制、严格按帧确定性渲染、并且无需塞入几十 MB `.glb` 二进制文件的高品质 3D 资产库。**
 
-| 维度 | 传统二进制 `.glb` 模型库 | **`scenecn` 纯代码 3D 资产注册表** |
+| 维度 | 传统二进制 `.glb` 模型库 | **`OpenAssets-3D` 纯代码 3D 资产注册表** |
 |---|---|---|
 | **体积** | 单个资产动辄 15–80 MB | **仅 1.1–3.5 KB（gzip）可读 TypeScript 源码** |
 | **Git 协作与 Review** | 黑盒二进制，无法 diff | **纯源码 + `meta.json` + CI 自动渲染四视图核查** |
 | **视频渲染确定性** | 常含随机或实时计时器，跳帧漂移 | **强制 `update(time, progress)` 确定性契约，逐像素一致** |
 | **框架兼容性** | 经常绑定特定 React 生态 | **原生 `THREE.Group`，无缝兼容 HyperFrames、Remotion、R3F 与纯 HTML** |
 | **写实质感** | 简陋方块与默认塑料材质 | **CNC 倒角几何、程序化 PBR 贴图、软箱 HDRI 与 `three-gpu-pathtracer` WebGPU** |
-| **AI Agent 消费** | 手工找素材、手写加载器 | **零安装 MCP Server + 分级 `llms.txt` + `npx -y @whytan/scenecn`** |
+| **AI Agent 消费** | 手工找素材、手写加载器 | **零安装 MCP Server + 分级 `llms.txt` + `npx -y @whytan/openassets-3d`** |
 
 ---
 
 ## 20 个全品类标杆资产（7 大分类全覆盖 · 零二进制 `.glb`）
 
-全部预览图均由本仓库无头 Playwright Chromium 视觉流水线实机渲染生成（`det=EXACT`，零外部贴图或 `.glb`），前往 [在线 3D 预览画廊](https://whytan00.github.io/scenecn/?view=gallery) 可实时旋转、拖帧并按关键词/分类/分级筛选并分享直链：
+全部预览图均由本仓库无头 Playwright Chromium 视觉流水线实机渲染生成（`det=EXACT`，零外部贴图或 `.glb`），前往 [在线 3D 预览画廊](https://whytan00.github.io/openassets-3d/?view=gallery) 可实时旋转、拖帧并按关键词/分类/分级筛选并分享直链：
 
 ### 硬件与设备（`devices/` · 6 个）
 | 旗舰钛金属智能手机 (`S · L2`) | Unibody 超薄专业笔记本 (`S · L2`) |
@@ -86,10 +92,10 @@
 
 ```bash
 # 按质量分级（S -> A -> B）浏览全部 20 个资产
-npx -y @whytan/scenecn list
+npx -y @whytan/openassets-3d list
 
 # 将独立 TypeScript 源码与轻量 _core 辅助模块拷贝到项目目录（零运行时锁定）
-npx -y @whytan/scenecn add flagship-phone --out src/3d/scenecn
+npx -y @whytan/openassets-3d add flagship-phone --out src/3d/openassets-3d
 ```
 
 ### 2. 在 Claude Code / Codex / Cursor / Antigravity 中接入零安装 MCP Server
@@ -97,15 +103,15 @@ npx -y @whytan/scenecn add flagship-phone --out src/3d/scenecn
 ```json
 {
   "mcpServers": {
-    "scenecn": {
+    "openassets-3d": {
       "command": "npx",
-      "args": ["-y", "@whytan/scenecn", "mcp"]
+      "args": ["-y", "@whytan/openassets-3d", "mcp"]
     }
   }
 }
 ```
 
-同时提供静态 AI 发现入口：[`llms.txt`](https://whytan00.github.io/scenecn/llms.txt) · [`llms-full.txt`](https://whytan00.github.io/scenecn/llms-full.txt) · [`registry.json`](https://whytan00.github.io/scenecn/registry.json) · [`sitemap.xml`](https://whytan00.github.io/scenecn/sitemap.xml) · [`SKILL.md`](SKILL.md)。
+同时提供静态 AI 发现入口：[`llms.txt`](https://whytan00.github.io/openassets-3d/llms.txt) · [`llms-full.txt`](https://whytan00.github.io/openassets-3d/llms-full.txt) · [`registry.json`](https://whytan00.github.io/openassets-3d/registry.json) · [`sitemap.xml`](https://whytan00.github.io/openassets-3d/sitemap.xml) · [`SKILL.md`](SKILL.md)。
 
 ---
 

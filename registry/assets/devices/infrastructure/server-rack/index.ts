@@ -32,7 +32,7 @@ export function createServerRack(
   inputParams: Partial<ServerRackParams> = {},
 ): SceneAssetInstance<ServerRackParams> {
   const params: ServerRackParams = { ...defaultParams, ...inputParams };
-  const rand = createSeededRandom('scenecn-server-rack-v1');
+  const rand = createSeededRandom('OpenAssets-3D-server-rack-v1');
 
   const W = 0.44;
   const H = 0.98;
@@ -272,7 +272,7 @@ export function createServerRack(
     targetMaxExtent: 1.0,
     scaleToFit: true,
   });
-  root.name = 'scenecn:server-rack';
+  root.name = 'openassets-3d:server-rack';
 
   return {
     id: 'server-rack',

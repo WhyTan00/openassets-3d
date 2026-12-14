@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "ultrabook-laptop",
   "createdAt": "2026-12-13",
   "author": {
@@ -7,7 +7,7 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "InstancedMesh Keyboard Builder"],
+  "tools": ["openassets-3d/core", "Three.js r187", "InstancedMesh Keyboard Builder"],
   "promptSummary": "Unibody brushed aluminum ultrabook with articulated hinge, backlit instanced keyboard, glass Force Touch trackpad, side USB-C ports, and procedural IDE viewport.",
   "promptFile": "prompt.md",
   "designNotes": "Pivot axis of the display lid sits precisely inside the rear clutch barrel so lid animation sweeps cleanly from 24° to 132° with zero base intersection.",
@@ -22,5 +22,5 @@
     }
   ],
   "references": [],
-  "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for scenecn under the MIT License."
+  "licenseDeclaration": "Original procedural geometry and procedural canvas artwork authored for OpenAssets-3D under the MIT License."
 }

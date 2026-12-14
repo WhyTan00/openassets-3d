@@ -1,5 +1,5 @@
 {
-  "schema": "scenecn-provenance-v1",
+  "schema": "openassets-3d-provenance-v1",
   "assetId": "node-graph-architecture",
   "createdAt": "2026-12-14",
   "author": {
@@ -7,7 +7,7 @@
     "handle": "@WhyTan00",
     "url": "https://github.com/WhyTan00"
   },
-  "tools": ["scenecn/core", "Three.js r187", "CatmullRom Signal Conduit Topology"],
+  "tools": ["openassets-3d/core", "Three.js r187", "CatmullRom Signal Conduit Topology"],
   "promptSummary": "Dark blueprint telemetry deck hosting an elevated glass-and-titanium orchestrator core linked via glowing arced conduits to five specialized worker nodes with traveling white signal packets.",
   "promptFile": "prompt.md",
   "designNotes": "Built for AI agent workflow explainers, distributed systems architecture diagrams, and cloud launch keynotes.",
@@ -18,5 +18,5 @@
     }
   ],
   "references": [],
-  "licenseDeclaration": "Original procedural architecture diagram authored for scenecn under the MIT License."
+  "licenseDeclaration": "Original procedural architecture diagram authored for OpenAssets-3D under the MIT License."
 }

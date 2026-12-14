@@ -1,19 +1,21 @@
 {
-  "name": "@whytan/scenecn",
-  "version": "0.2.0",
+  "name": "@whytan/openassets-3d",
+  "version": "0.3.0",
   "publishConfig": {
     "access": "public"
   },
-  "description": "Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
+  "description": "OpenAssets-3D (part of the OpenAssets open-source family): Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
   "type": "module",
   "license": "MIT",
   "author": "WhyTan00",
-  "homepage": "https://whytan00.github.io/scenecn/",
+  "homepage": "https://whytan00.github.io/openassets-3d/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/WhyTan00/scenecn.git"
+    "url": "git+https://github.com/WhyTan00/openassets-3d.git"
   },
   "keywords": [
+    "openassets",
+    "openassets-3d",
     "threejs",
     "webgpu",
     "webgl",
@@ -32,7 +34,7 @@
     "asset-registry"
   ],
   "bin": {
-    "scenecn": "lib/cli/index.js"
+    "openassets-3d": "lib/cli/index.js"
   },
   "exports": {
     ".": {
@@ -77,7 +79,7 @@
     "render:previews": "node scripts/render-previews.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test": "vitest run",
-    "scenecn": "tsx src/cli/index.ts",
+    "openassets-3d": "tsx src/cli/index.ts",
     "mcp": "tsx src/mcp/server.ts",
     "check": "pnpm run validate && pnpm run typecheck && pnpm run test && pnpm run security:check"
   },
