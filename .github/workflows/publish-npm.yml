@@ -26,7 +26,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-          registry-url: https://registry.npmjs.org
           cache: pnpm
 
       - name: Install dependencies
@@ -36,4 +35,6 @@ jobs:
         run: pnpm run build && pnpm run check
 
       - name: Publish @whytan/openassets-3d via npm Trusted Publishing (OIDC)
+        # Note: Do NOT set registry-url on setup-node when using OIDC Trusted Publishing,
+        # because setup-node writes `_authToken=${NODE_AUTH_TOKEN}` to .npmrc which overrides OIDC.
         run: npm publish --provenance --access public
