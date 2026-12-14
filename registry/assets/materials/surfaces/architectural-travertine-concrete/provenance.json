@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "architectural-travertine-concrete",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural Mineral Vein & Pore DataTextures"],
+  "promptSummary": "Architectural mineral PBR study pairing Roman veined honed travertine with micro-pitted board-formed concrete on a split calibration orb, flanking monoliths, and brass-inlaid flat sample slabs.",
+  "promptFile": "prompt.md",
+  "designNotes": "Combines fBM sedimentary veining and deterministic micro-pitting noise textures to showcase matte architectural mineral roughness and bump micro-relief under gallery lighting.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Built split travertine/micro-cement calibration sphere with brass reveal seam, flanking architectural monoliths, and front comparison slabs."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+}

@@ -9,8 +9,9 @@ const rootDir = resolve(__dirname, '..');
 describe('Registry Builder, Taxonomy, SEO & Tier-Priority Search', () => {
   it('builds complete bidirectional registry manifest, llms.txt, robots.txt, and sitemap.xml across all 7 categories', () => {
     const { manifest } = buildRegistry(rootDir);
-    expect(manifest.assets.length).toBeGreaterThanOrEqual(20);
-    expect(manifest.counts.byTier.S).toBeGreaterThanOrEqual(12);
+    expect(manifest.assets.length).toBeGreaterThanOrEqual(30);
+    expect(manifest.counts.byTier.S).toBeGreaterThanOrEqual(20);
+    expect(manifest.counts.byCategory.materials).toBeGreaterThanOrEqual(6);
 
     // Every one of the 7 top-level categories must be populated
     for (const cat of [
@@ -35,6 +36,8 @@ describe('Registry Builder, Taxonomy, SEO & Tier-Priority Search', () => {
     expect(sitemap).toContain('https://whytan00.github.io/openassets-3d/');
     expect(sitemap).toContain('?asset=quadcopter-cinema-drone');
     expect(sitemap).toContain('?asset=pbr-shader-ball-suite');
+    expect(sitemap).toContain('?asset=procedural-botanical-tree');
+    expect(sitemap).toContain('?asset=woven-carbon-fiber');
 
     for (const asset of manifest.assets) {
       expect(asset.source.entryFile).toContain(asset.slug);

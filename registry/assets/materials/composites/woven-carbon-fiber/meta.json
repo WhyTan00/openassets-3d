@@ -1,0 +1,79 @@
+{
+  "id": "woven-carbon-fiber",
+  "slug": "woven-carbon-fiber",
+  "name": "2×2 Twill Woven Carbon Fiber Swatch",
+  "summary": "Procedural 2×2 twill carbon-fiber PBR material study comparing high-gloss automotive clearcoat weave against dry matte prepreg carbon with aluminum mount and accent pinstripe.",
+  "category": "materials",
+  "subcategory": "composites",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 17008,
+  "license": "MIT",
+  "tags": [
+    "material",
+    "pbr",
+    "carbon-fiber",
+    "composite",
+    "twill",
+    "clearcoat",
+    "motorsport",
+    "shader-ball"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.98,
+      0.66,
+      1.28
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "weaveScale": {
+      "type": "number",
+      "label": "Weave Density",
+      "default": 6,
+      "min": 2,
+      "max": 12,
+      "step": 1
+    },
+    "clearcoatGloss": {
+      "type": "number",
+      "label": "Clearcoat Layer",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "step": 0.1
+    },
+    "accentTrim": {
+      "type": "color",
+      "label": "Accent Pinstripe",
+      "default": "#ef4444"
+    },
+    "spinSpeed": {
+      "type": "number",
+      "label": "Turntable Speed",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.1
+    }
+  }
+}

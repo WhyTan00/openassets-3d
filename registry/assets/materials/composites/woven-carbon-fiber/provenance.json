@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "woven-carbon-fiber",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural 2x2 Twill Weave DataTexture"],
+  "promptSummary": "Procedural 2x2 twill carbon fiber PBR material showcase contrasting high-gloss clearcoat weave on a calibration sphere against satin dry-carbon torus ring and angled sample coupons.",
+  "promptFile": "prompt.md",
+  "designNotes": "Synthesizes a deterministic 2x2 twill carbon weave albedo, roughness, and bump DataTexture in pure TypeScript with zero image assets, paired with MeshPhysicalMaterial clearcoat specular highlights.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Created procedural 2x2 twill carbon DataTexture generator with micro-filament striations and gloss/satin dual comparison swatches."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+}

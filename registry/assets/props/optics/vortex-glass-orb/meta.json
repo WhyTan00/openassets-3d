@@ -1,0 +1,73 @@
+{
+  "id": "vortex-glass-orb",
+  "slug": "vortex-glass-orb",
+  "name": "Refractive Vortex Glass Orb",
+  "summary": "Optical glass sphere with thin-film iridescence and machined obsidian-brass cradle enclosing a deterministic multi-helix luminous energy vortex and 180 swirling internal particles.",
+  "category": "props",
+  "subcategory": "optics",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "cinematic",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "cyber-studio",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 32480,
+  "license": "MIT",
+  "tags": [
+    "vortex",
+    "glass",
+    "orb",
+    "sphere",
+    "optics",
+    "particles",
+    "refraction",
+    "iridescence"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from Codrops / MisterPrada vortex-glass-sphere)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.26,
+      0.78,
+      1.62
+    ],
+    "target": [
+      0,
+      0.5,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "vortexPrimaryColor": {
+      "type": "color",
+      "label": "Primary Vortex",
+      "default": "#38bdf8"
+    },
+    "vortexSecondaryColor": {
+      "type": "color",
+      "label": "Secondary Helix",
+      "default": "#a855f7"
+    },
+    "glassTint": {
+      "type": "color",
+      "label": "Crystal Glass",
+      "default": "#e6f6ff"
+    },
+    "swirlSpeed": {
+      "type": "number",
+      "label": "Vortex Speed",
+      "default": 1,
+      "min": 0.2,
+      "max": 2.5,
+      "step": 0.1
+    }
+  }
+}

@@ -13,6 +13,15 @@
 
 ## Asset Catalog (Tier-Prioritized)
 
+### diorama-terrain-island — Alpine Cutaway Terrain Island Diorama [Tier S:showcase | L3 | architecture/exhibition]
+- Summary: Architectural geological cutaway island with ridged fBM mountain peaks, elevation biomes, striated bedrock skirt, pine forest clusters, translucent lagoon water, and orbiting cloud puffs.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈13072 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: terrain, island, mountain, landscape, diorama, fbm, water, clouds
+- Install: `npx -y @whytan/openassets-3d add diorama-terrain-island`
+- Source: `registry/assets/architecture/exhibition/diorama-terrain-island/index.ts` | Provenance: `registry/assets/architecture/exhibition/diorama-terrain-island/provenance.json` | Preview: `public/previews/diorama-terrain-island/hero.png`
+- Creative Intent (Reproducibility): Architectural geological cutaway alpine island diorama featuring ridged fBM peaks, multi-band elevation biome coloring, sealed striated bedrock walls, translucent lagoon water, conifer clusters, and orbiting clouds.
+- Parameters: seed: number (default=771); peakHeight: number (default=0.58); waterColor: color (default="#178ca8"); snowColor: color (default="#f1f5f9"); cloudSpeed: number (default=1)
+
 ### minimalist-gallery-plinth — Minimalist Travertine Gallery Stage [Tier S:showcase | L3 | architecture/exhibition]
 - Summary: Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.
 - Specs: style=minimalist | render=realtime+pathtraced | triangles≈19904 | bounds=stage-scale | license=MIT | author=@WhyTan00
@@ -21,6 +30,15 @@
 - Source: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts` | Provenance: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/provenance.json` | Preview: `public/previews/minimalist-gallery-plinth/hero.png`
 - Creative Intent (Reproducibility): Warm minimalist architectural exhibition stage with honed travertine dais, fluted walnut feature wall, brushed brass inlays, cantilevered warm skylight canopy, and central display plinth.
 - Parameters: brassAccent: color (default="#c9a46c"); skylightColor: color (default="#fff1d6"); skylightIntensity: number (default=2.1); fluteCount: number (default=18)
+
+### procedural-classic-arch — Neoclassical Triumphal Arch Monument [Tier S:showcase | L3 | architecture/landmarks]
+- Summary: Monumental honed-travertine triumphal arch with true semicircular coffered barrel vault, four fluted classical columns, bronze triglyph frieze, urn finials, and architectural uplighting.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈76780 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: architecture, landmark, monument, arch, neoclassical, columns, travertine, colonnade
+- Install: `npx -y @whytan/openassets-3d add procedural-classic-arch`
+- Source: `registry/assets/architecture/landmarks/procedural-classic-arch/index.ts` | Provenance: `registry/assets/architecture/landmarks/procedural-classic-arch/provenance.json` | Preview: `public/previews/procedural-classic-arch/hero.png`
+- Creative Intent (Reproducibility): Neoclassical honed-travertine triumphal arch monument on a 3-step podium with true semicircular coffered barrel vault, four engaged fluted classical columns, dark marble triglyph frieze, bronze reliefs, urn finials, and warm architectural uplights.
+- Parameters: stoneSeed: number (default=512); bronzeAccent: color (default="#b8894c"); uplightColor: color (default="#ffcf87"); uplightIntensity: number (default=2)
 
 ### bar-chart-podium — 3D Glass-Core Bar Chart Podium [Tier S:showcase | L2 | data-viz/charts]
 - Summary: Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.
@@ -103,6 +121,42 @@
 - Creative Intent (Reproducibility): Unibody brushed aluminum ultrabook with articulated hinge, backlit instanced keyboard, glass Force Touch trackpad, side USB-C ports, and procedural IDE viewport.
 - Parameters: chassisColor: color (default="#c7ccd4"); accentColor: color (default="#38bdf8"); openAngleDeg: number (default=108); animateLid: boolean (default=true); screenBrightness: number (default=1.05)
 
+### architectural-travertine-concrete — Travertine & Micro-Cement Swatch [Tier S:showcase | L1 | materials/surfaces]
+- Summary: Architectural mineral PBR material study pairing Roman veined honed travertine with micro-pitted architectural concrete, inlaid brushed-brass reveal seams, and paired monolith blocks.
+- Specs: style=minimalist | render=realtime+pathtraced | triangles≈15704 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, travertine, concrete, stone, micro-cement, architecture, shader-ball
+- Install: `npx -y @whytan/openassets-3d add architectural-travertine-concrete`
+- Source: `registry/assets/materials/surfaces/architectural-travertine-concrete/index.ts` | Provenance: `registry/assets/materials/surfaces/architectural-travertine-concrete/provenance.json` | Preview: `public/previews/architectural-travertine-concrete/hero.png`
+- Creative Intent (Reproducibility): Architectural mineral PBR study pairing Roman veined honed travertine with micro-pitted board-formed concrete on a split calibration orb, flanking monoliths, and brass-inlaid flat sample slabs.
+- Parameters: stoneSeed: number (default=904); brassInlayColor: color (default="#c9a15a"); spinSpeed: number (default=1)
+
+### brushed-aerospace-titanium — Brushed Aerospace Titanium Swatch [Tier S:showcase | L1 | materials/metals]
+- Summary: Grade-5 brushed titanium and dark anodized aluminum PBR calibration shader ball with mirror-chamfered equatorial collars, CNC billet coupons, and deterministic studio turntable.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈29732 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, titanium, anodized, metal, brushed-metal, shader-ball, aerospace
+- Install: `npx -y @whytan/openassets-3d add brushed-aerospace-titanium`
+- Source: `registry/assets/materials/metals/brushed-aerospace-titanium/index.ts` | Provenance: `registry/assets/materials/metals/brushed-aerospace-titanium/provenance.json` | Preview: `public/previews/brushed-aerospace-titanium/hero.png`
+- Creative Intent (Reproducibility): Grade-5 brushed aerospace titanium and dark anodized aluminum PBR material study featuring a milled cutaway shader ball, mirror-chamfered bezel collars, and front billet swatch coupons.
+- Parameters: titaniumTint: color (default="#b4bac4"); anodizedTint: color (default="#2b3240"); brushIntensity: number (default=1); spinSpeed: number (default=1)
+
+### frosted-dichroic-glass — Frosted & Dichroic Optical Glass Swatch [Tier S:showcase | L1 | materials/surfaces]
+- Summary: Optical glass PBR calibration bench comparing acid-etched frosted glass, thin-film iridescent dichroic glass, and high-IOR crystal facets against chromatic backlight target bars.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈20764 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, glass, frosted-glass, dichroic, iridescence, transmission, optics
+- Install: `npx -y @whytan/openassets-3d add frosted-dichroic-glass`
+- Source: `registry/assets/materials/surfaces/frosted-dichroic-glass/index.ts` | Provenance: `registry/assets/materials/surfaces/frosted-dichroic-glass/provenance.json` | Preview: `public/previews/frosted-dichroic-glass/hero.png`
+- Creative Intent (Reproducibility): Optical glass PBR calibration bench pairing an iridescent dichroic glass orb, internal faceted crystal octahedron, frosted glass torus ring, front filter slabs, and chromatic reference backlight bars.
+- Parameters: frostedRoughness: number (default=0.34); iridescenceStrength: number (default=1); accentBacklight: color (default="#38bdf8"); orbitSpeed: number (default=1)
+
+### natural-walnut-timber — American Walnut & White Oak Swatch [Tier S:showcase | L1 | materials/surfaces]
+- Summary: Procedural wood-grain PBR material study contrasting satin hand-rubbed American black walnut against raw oiled white oak with curved bentwood arc and brass bowtie joinery.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈16616 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, wood, walnut, oak, timber, joinery, shader-ball
+- Install: `npx -y @whytan/openassets-3d add natural-walnut-timber`
+- Source: `registry/assets/materials/surfaces/natural-walnut-timber/index.ts` | Provenance: `registry/assets/materials/surfaces/natural-walnut-timber/provenance.json` | Preview: `public/previews/natural-walnut-timber/hero.png`
+- Creative Intent (Reproducibility): Hardwood PBR swatch pairing satin-lacquered American black walnut and raw white oak on a turned shader orb, bentwood calibration arc, and front planks joined with a brass bowtie spline.
+- Parameters: grainSeed: number (default=307); lacquerSheen: number (default=0.45); brassJoineryColor: color (default="#c89e55"); spinSpeed: number (default=1)
+
 ### pbr-shader-ball-suite — PBR Shader Ball & Material Swatch Suite [Tier S:showcase | L1 | materials/metals]
 - Summary: Studio calibration shader ball with nested brushed titanium cutaway shells, copper core, optical glass halo, and four procedural PBR swatches (copper, glass, walnut, travertine).
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈40912 | bounds=unit-1m | license=MIT | author=@WhyTan00
@@ -112,6 +166,15 @@
 - Creative Intent (Reproducibility): Industry-style PBR shader ball calibration rig with cutaway brushed titanium shells exposing a copper core, optical glass meridian halo, and four procedural material reference swatches.
 - Parameters: primaryFinish: color (default="#c7cdd6"); accentColor: color (default="#38bdf8"); orbitSpeed: number (default=1)
 
+### woven-carbon-fiber — 2×2 Twill Woven Carbon Fiber Swatch [Tier S:showcase | L1 | materials/composites]
+- Summary: Procedural 2×2 twill carbon-fiber PBR material study comparing high-gloss automotive clearcoat weave against dry matte prepreg carbon with aluminum mount and accent pinstripe.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈17008 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, carbon-fiber, composite, twill, clearcoat, motorsport, shader-ball
+- Install: `npx -y @whytan/openassets-3d add woven-carbon-fiber`
+- Source: `registry/assets/materials/composites/woven-carbon-fiber/index.ts` | Provenance: `registry/assets/materials/composites/woven-carbon-fiber/provenance.json` | Preview: `public/previews/woven-carbon-fiber/hero.png`
+- Creative Intent (Reproducibility): Procedural 2x2 twill carbon fiber PBR material showcase contrasting high-gloss clearcoat weave on a calibration sphere against satin dry-carbon torus ring and angled sample coupons.
+- Parameters: weaveScale: number (default=6); clearcoatGloss: number (default=1); accentTrim: color (default="#ef4444"); spinSpeed: number (default=1)
+
 ### floating-credit-card — Brushed Metal Fintech Card [Tier S:showcase | L1 | props/desk]
 - Summary: ISO-proportioned brushed dark-titanium fintech metal card with chamfered gold edge, sculpted EMV contact chip, procedural typography, magnetic stripe, and keynote flip reveal.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈3252 | bounds=unit-1m | license=MIT | author=@WhyTan00
@@ -120,6 +183,33 @@
 - Source: `registry/assets/props/desk/floating-credit-card/index.ts` | Provenance: `registry/assets/props/desk/floating-credit-card/provenance.json` | Preview: `public/previews/floating-credit-card/hero.png`
 - Creative Intent (Reproducibility): Luxury brushed dark-titanium fintech metal card with machined gold beveled perimeter, sculpted recessed EMV chip with contact grooves, procedural guilloche face, and keynote flip animation.
 - Parameters: cardColor: color (default="#171c26"); accentColor: color (default="#d8b06c"); holderName: string (default="OPENASSETS-3D"); flipTurns: number (default=1)
+
+### procedural-botanical-tree — Procedural Botanical Tree Planter [Tier S:showcase | L2 | props/nature]
+- Summary: Recursive multi-level tapered branching tree with procedural bark furrows, root buttresses, instanced foliage canopy, stone planter plinth, and deterministic wind sway.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈34924 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: tree, nature, botanical, foliage, procedural-tree, ez-tree, wind, planter
+- Install: `npx -y @whytan/openassets-3d add procedural-botanical-tree`
+- Source: `registry/assets/props/nature/procedural-botanical-tree/index.ts` | Provenance: `registry/assets/props/nature/procedural-botanical-tree/provenance.json` | Preview: `public/previews/procedural-botanical-tree/hero.png`
+- Creative Intent (Reproducibility): Recursive procedural botanical tree with gnarled tapered branches, flared roots, procedural bark DataTexture, instanced multi-tone foliage canopy, honed stone planter plinth, and deterministic wind sway.
+- Parameters: seed: number (default=2026); leafColor: color (default="#2d6a4f"); leafHighlightColor: color (default="#74c69d"); barkColor: color (default="#5c4033"); windStrength: number (default=1)
+
+### procedural-ocean-buoy — Procedural Ocean Swell & Buoy Tank [Tier S:showcase | L2 | props/nature]
+- Summary: Cross-sectional marine diorama with multi-harmonic directional waves, foam crests, optical glass walls, rippled caustic seabed, and a wave-coupled navigation buoy with pulsing LED beacon.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈15176 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: water, ocean, waves, buoy, maritime, fluid, diorama, nature
+- Install: `npx -y @whytan/openassets-3d add procedural-ocean-buoy`
+- Source: `registry/assets/props/nature/procedural-ocean-buoy/index.ts` | Provenance: `registry/assets/props/nature/procedural-ocean-buoy/provenance.json` | Preview: `public/previews/procedural-ocean-buoy/hero.png`
+- Creative Intent (Reproducibility): Cross-sectional ocean water tank with optical glass walls, rippled seabed caustics, deterministic directional Gerstner-inspired waves with foam crests, and a maritime navigation buoy pitching realistically on the swell.
+- Parameters: waterDeepColor: color (default="#073b5c"); waterShallowColor: color (default="#1ca3c4"); buoyColor: color (default="#ef5b25"); beaconColor: color (default="#fbbf24"); waveAmplitude: number (default=1)
+
+### vortex-glass-orb — Refractive Vortex Glass Orb [Tier S:showcase | L1 | props/optics]
+- Summary: Optical glass sphere with thin-film iridescence and machined obsidian-brass cradle enclosing a deterministic multi-helix luminous energy vortex and 180 swirling internal particles.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈32480 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: vortex, glass, orb, sphere, optics, particles, refraction, iridescence
+- Install: `npx -y @whytan/openassets-3d add vortex-glass-orb`
+- Source: `registry/assets/props/optics/vortex-glass-orb/index.ts` | Provenance: `registry/assets/props/optics/vortex-glass-orb/provenance.json` | Preview: `public/previews/vortex-glass-orb/hero.png`
+- Creative Intent (Reproducibility): Optical glass sphere cradled in machined obsidian and brass prongs containing a luminous triple-helix energy vortex and 180 swirling glowing particles animated deterministically.
+- Parameters: vortexPrimaryColor: color (default="#38bdf8"); vortexSecondaryColor: color (default="#a855f7"); glassTint: color (default="#e6f6ff"); swirlSpeed: number (default=1)
 
 ### studio-cyclorama-stage — Infinity Cyclorama & Softbox Studio [Tier S:showcase | L3 | rigs-and-lighting/studios]
 - Summary: Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.
@@ -157,6 +247,15 @@
 - Creative Intent (Reproducibility): Dark metallic coordinate deck carrying a glowing CatmullRom 3D growth spline, translucent glass area ribbon, secondary comparison curve, machined milestone nodes, and animated cursor probe.
 - Parameters: curveColor: color (default="#38bdf8"); secondaryColor: color (default="#a855f7"); deckColor: color (default="#121824"); ribbonOpacity: number (default=0.42)
 
+### anodized-copper-patina — Architectural Copper & Verdigris Patina [Tier A:verified | L1 | materials/metals]
+- Summary: Procedural metalness/roughness mask PBR study transitioning seamlessly from reflective bare copper across dark bronze tarnish into matte turquoise verdigris patina.
+- Specs: style=industrial | render=realtime+pathtraced | triangles≈13348 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, copper, patina, verdigris, metalness-map, weathered, shader-ball
+- Install: `npx -y @whytan/openassets-3d add anodized-copper-patina`
+- Source: `registry/assets/materials/metals/anodized-copper-patina/index.ts` | Provenance: `registry/assets/materials/metals/anodized-copper-patina/provenance.json` | Preview: `public/previews/anodized-copper-patina/hero.png`
+- Creative Intent (Reproducibility): Procedural weathered copper PBR swatch study blending reflective bare copper through a dark bronze tarnish boundary into chalky turquoise verdigris patina via synchronized fBM metalness, roughness, albedo, and bump DataTextures.
+- Parameters: oxidationSeed: number (default=618); patinaCoverage: number (default=0.48); spinSpeed: number (default=1)
+
 ### glass-prism-monolith — Dichroic Glass Prism Monolith [Tier A:verified | L1 | props/optics]
 - Summary: Precision-beveled high-IOR optical glass triangular prism with iridescent inner core, orbiting chrome ring, and luminous CNC base — ideal for path-tracing calibration.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈6656 | bounds=unit-1m | license=MIT | author=@WhyTan00
@@ -174,6 +273,15 @@
 - Source: `registry/assets/props/optics/procedural-exoplanet/index.ts` | Provenance: `registry/assets/props/optics/procedural-exoplanet/provenance.json` | Preview: `public/previews/procedural-exoplanet/hero.png`
 - Creative Intent (Reproducibility): Procedural fBM-displaced exoplanet with ocean-to-snow elevation biomes, glowing atmospheric halo, translucent planetary rings, orbiting moonlet, and dark observatory pedestal.
 - Parameters: seed: number (default=42); terrainAmplitude: number (default=0.048); ringColor: color (default="#d4b06a"); atmosphereColor: color (default="#38bdf8")
+
+### wind-swept-meadow-patch — Wind-Swept Meadow Turf Diorama [Tier A:verified | L2 | props/nature]
+- Summary: Cross-sectional meadow patch with 1,400 instanced Bezier-curved grass blades, root-to-tip chlorophyll gradient, stepping stones, wildflowers, and deterministic traveling wind gusts.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈17236 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: grass, meadow, nature, wind, foliage, instanced, diorama, flowers
+- Install: `npx -y @whytan/openassets-3d add wind-swept-meadow-patch`
+- Source: `registry/assets/props/nature/wind-swept-meadow-patch/index.ts` | Provenance: `registry/assets/props/nature/wind-swept-meadow-patch/provenance.json` | Preview: `public/previews/wind-swept-meadow-patch/hero.png`
+- Creative Intent (Reproducibility): Geological cross-section meadow diorama with 1,400 deterministic instanced curved grass blades, root-to-tip sunlit gradient, basalt stepping stones, wildflower blossoms, wooden trail marker, and traveling wind waves.
+- Parameters: seed: number (default=420); grassRootColor: color (default="#1f4d2b"); grassTipColor: color (default="#8fd14f"); flowerColor: color (default="#fef08a"); windIntensity: number (default=1)
 
 ### cinematic-dolly-rig — Cinematic Track Dolly & Camera Rig [Tier A:verified | L3 | rigs-and-lighting/cameras]
 - Summary: Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.

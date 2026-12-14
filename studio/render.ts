@@ -198,9 +198,10 @@ async function composeShareCard(entry: RegistryEntry, heroUrl: string, triangles
 
   ctx.fillStyle = '#cbd5e1';
   ctx.font = '500 14px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText(`Taxonomy : ${entry.category}/${entry.subcategory}`, rx, 392);
-  ctx.fillText(`Geometry : ${triangles.toLocaleString()} tris · ${entry.license}`, rx, 420);
-  ctx.fillText(`Author   : ${entry.author.name} (${entry.author.handle})`, rx, 448);
+  ctx.fillText(`Taxonomy : ${entry.category}/${entry.subcategory}`, rx, 392, 396);
+  ctx.fillText(`Geometry : ${triangles.toLocaleString()} tris · ${entry.license}`, rx, 420, 396);
+  const authorLine = `Author   : ${entry.author.name}`;
+  ctx.fillText(authorLine.length > 46 ? `${authorLine.slice(0, 45)}…` : authorLine, rx, 448, 396);
 
   ctx.fillStyle = '#070b12';
   ctx.strokeStyle = 'rgba(56,189,248,0.5)';
@@ -214,11 +215,11 @@ async function composeShareCard(entry: RegistryEntry, heroUrl: string, triangles
   const cmdText = `$ npx -y @whytan/openassets-3d add ${entry.slug}`;
   let cmdFont = 13.5;
   ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
-  while (ctx.measureText(cmdText).width > 368 && cmdFont > 9.5) {
+  while (ctx.measureText(cmdText).width > 364 && cmdFont > 8.0) {
     cmdFont -= 0.5;
     ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
   }
-  ctx.fillText(cmdText, rx + 14, 523);
+  ctx.fillText(cmdText, rx + 14, 523, 368);
 
   ctx.fillStyle = '#64748b';
   ctx.font = '500 14px ui-monospace, SFMono-Regular, Menlo, monospace';

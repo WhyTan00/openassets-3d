@@ -1,0 +1,28 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "procedural-botanical-tree",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00 (adapted from Daniel Greenheck / ez-tree)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Recursive Tapered Tube Branching"],
+  "promptSummary": "Recursive procedural botanical tree with gnarled tapered branches, flared roots, procedural bark DataTexture, instanced multi-tone foliage canopy, honed stone planter plinth, and deterministic wind sway.",
+  "promptFile": "prompt.md",
+  "designNotes": "Recursive multi-level tree branching grammar, organic taper, gnarl perturbation, and foliage tip distribution adapted from Daniel Greenheck's MIT-licensed dgreenheck/ez-tree repository and rebuilt as a zero-dependency deterministic OpenAssets-3D diorama.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Adapted recursive tapered branch generation and leaf cluster placement from dgreenheck/ez-tree (MIT); added honed stone planter plinth, brass collar, flared root buttresses, and deterministic wind animation."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/dgreenheck/ez-tree",
+      "caption": "Daniel Greenheck — ez-tree procedural Three.js tree generator (Copyright (c) 2024 Daniel Greenheck)",
+      "license": "MIT"
+    }
+  ],
+  "licenseDeclaration": "Adapted from dgreenheck/ez-tree (MIT License, Copyright (c) 2024 Daniel Greenheck) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+}

@@ -13,12 +13,26 @@
 
 ## Asset Catalog (Tier-Prioritized)
 
+### diorama-terrain-island — Alpine Cutaway Terrain Island Diorama [Tier S:showcase | L3 | architecture/exhibition]
+- Summary: Architectural geological cutaway island with ridged fBM mountain peaks, elevation biomes, striated bedrock skirt, pine forest clusters, translucent lagoon water, and orbiting cloud puffs.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈13072 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: terrain, island, mountain, landscape, diorama, fbm, water, clouds
+- Install: `npx -y @whytan/openassets-3d add diorama-terrain-island`
+- Source: `registry/assets/architecture/exhibition/diorama-terrain-island/index.ts` | Provenance: `registry/assets/architecture/exhibition/diorama-terrain-island/provenance.json` | Preview: `public/previews/diorama-terrain-island/hero.png`
+
 ### minimalist-gallery-plinth — Minimalist Travertine Gallery Stage [Tier S:showcase | L3 | architecture/exhibition]
 - Summary: Architectural exhibition stage with two-tier honed travertine dais, fluted walnut wall, brushed brass trim, cantilevered skylight canopy, and central hero display plinth.
 - Specs: style=minimalist | render=realtime+pathtraced | triangles≈19904 | bounds=stage-scale | license=MIT | author=@WhyTan00
 - Tags: architecture, gallery, plinth, pedestal, travertine, walnut, stage, interior
 - Install: `npx -y @whytan/openassets-3d add minimalist-gallery-plinth`
 - Source: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/index.ts` | Provenance: `registry/assets/architecture/exhibition/minimalist-gallery-plinth/provenance.json` | Preview: `public/previews/minimalist-gallery-plinth/hero.png`
+
+### procedural-classic-arch — Neoclassical Triumphal Arch Monument [Tier S:showcase | L3 | architecture/landmarks]
+- Summary: Monumental honed-travertine triumphal arch with true semicircular coffered barrel vault, four fluted classical columns, bronze triglyph frieze, urn finials, and architectural uplighting.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈76780 | bounds=stage-scale | license=MIT | author=@WhyTan00
+- Tags: architecture, landmark, monument, arch, neoclassical, columns, travertine, colonnade
+- Install: `npx -y @whytan/openassets-3d add procedural-classic-arch`
+- Source: `registry/assets/architecture/landmarks/procedural-classic-arch/index.ts` | Provenance: `registry/assets/architecture/landmarks/procedural-classic-arch/provenance.json` | Preview: `public/previews/procedural-classic-arch/hero.png`
 
 ### bar-chart-podium — 3D Glass-Core Bar Chart Podium [Tier S:showcase | L2 | data-viz/charts]
 - Summary: Executive 3D keynote bar chart resting on a stepped brass-trimmed architectural podium, featuring frosted glass column sleeves, glowing cores, and staggered exponential reveal.
@@ -83,6 +97,34 @@
 - Install: `npx -y @whytan/openassets-3d add ultrabook-laptop`
 - Source: `registry/assets/devices/computing/ultrabook-laptop/index.ts` | Provenance: `registry/assets/devices/computing/ultrabook-laptop/provenance.json` | Preview: `public/previews/ultrabook-laptop/hero.png`
 
+### architectural-travertine-concrete — Travertine & Micro-Cement Swatch [Tier S:showcase | L1 | materials/surfaces]
+- Summary: Architectural mineral PBR material study pairing Roman veined honed travertine with micro-pitted architectural concrete, inlaid brushed-brass reveal seams, and paired monolith blocks.
+- Specs: style=minimalist | render=realtime+pathtraced | triangles≈15704 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, travertine, concrete, stone, micro-cement, architecture, shader-ball
+- Install: `npx -y @whytan/openassets-3d add architectural-travertine-concrete`
+- Source: `registry/assets/materials/surfaces/architectural-travertine-concrete/index.ts` | Provenance: `registry/assets/materials/surfaces/architectural-travertine-concrete/provenance.json` | Preview: `public/previews/architectural-travertine-concrete/hero.png`
+
+### brushed-aerospace-titanium — Brushed Aerospace Titanium Swatch [Tier S:showcase | L1 | materials/metals]
+- Summary: Grade-5 brushed titanium and dark anodized aluminum PBR calibration shader ball with mirror-chamfered equatorial collars, CNC billet coupons, and deterministic studio turntable.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈29732 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, titanium, anodized, metal, brushed-metal, shader-ball, aerospace
+- Install: `npx -y @whytan/openassets-3d add brushed-aerospace-titanium`
+- Source: `registry/assets/materials/metals/brushed-aerospace-titanium/index.ts` | Provenance: `registry/assets/materials/metals/brushed-aerospace-titanium/provenance.json` | Preview: `public/previews/brushed-aerospace-titanium/hero.png`
+
+### frosted-dichroic-glass — Frosted & Dichroic Optical Glass Swatch [Tier S:showcase | L1 | materials/surfaces]
+- Summary: Optical glass PBR calibration bench comparing acid-etched frosted glass, thin-film iridescent dichroic glass, and high-IOR crystal facets against chromatic backlight target bars.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈20764 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, glass, frosted-glass, dichroic, iridescence, transmission, optics
+- Install: `npx -y @whytan/openassets-3d add frosted-dichroic-glass`
+- Source: `registry/assets/materials/surfaces/frosted-dichroic-glass/index.ts` | Provenance: `registry/assets/materials/surfaces/frosted-dichroic-glass/provenance.json` | Preview: `public/previews/frosted-dichroic-glass/hero.png`
+
+### natural-walnut-timber — American Walnut & White Oak Swatch [Tier S:showcase | L1 | materials/surfaces]
+- Summary: Procedural wood-grain PBR material study contrasting satin hand-rubbed American black walnut against raw oiled white oak with curved bentwood arc and brass bowtie joinery.
+- Specs: style=editorial | render=realtime+pathtraced | triangles≈16616 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, wood, walnut, oak, timber, joinery, shader-ball
+- Install: `npx -y @whytan/openassets-3d add natural-walnut-timber`
+- Source: `registry/assets/materials/surfaces/natural-walnut-timber/index.ts` | Provenance: `registry/assets/materials/surfaces/natural-walnut-timber/provenance.json` | Preview: `public/previews/natural-walnut-timber/hero.png`
+
 ### pbr-shader-ball-suite — PBR Shader Ball & Material Swatch Suite [Tier S:showcase | L1 | materials/metals]
 - Summary: Studio calibration shader ball with nested brushed titanium cutaway shells, copper core, optical glass halo, and four procedural PBR swatches (copper, glass, walnut, travertine).
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈40912 | bounds=unit-1m | license=MIT | author=@WhyTan00
@@ -90,12 +132,40 @@
 - Install: `npx -y @whytan/openassets-3d add pbr-shader-ball-suite`
 - Source: `registry/assets/materials/metals/pbr-shader-ball-suite/index.ts` | Provenance: `registry/assets/materials/metals/pbr-shader-ball-suite/provenance.json` | Preview: `public/previews/pbr-shader-ball-suite/hero.png`
 
+### woven-carbon-fiber — 2×2 Twill Woven Carbon Fiber Swatch [Tier S:showcase | L1 | materials/composites]
+- Summary: Procedural 2×2 twill carbon-fiber PBR material study comparing high-gloss automotive clearcoat weave against dry matte prepreg carbon with aluminum mount and accent pinstripe.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈17008 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, carbon-fiber, composite, twill, clearcoat, motorsport, shader-ball
+- Install: `npx -y @whytan/openassets-3d add woven-carbon-fiber`
+- Source: `registry/assets/materials/composites/woven-carbon-fiber/index.ts` | Provenance: `registry/assets/materials/composites/woven-carbon-fiber/provenance.json` | Preview: `public/previews/woven-carbon-fiber/hero.png`
+
 ### floating-credit-card — Brushed Metal Fintech Card [Tier S:showcase | L1 | props/desk]
 - Summary: ISO-proportioned brushed dark-titanium fintech metal card with chamfered gold edge, sculpted EMV contact chip, procedural typography, magnetic stripe, and keynote flip reveal.
 - Specs: style=photoreal | render=realtime+pathtraced | triangles≈3252 | bounds=unit-1m | license=MIT | author=@WhyTan00
 - Tags: credit-card, fintech, payments, titanium, metal-card, banking, keynote, prop
 - Install: `npx -y @whytan/openassets-3d add floating-credit-card`
 - Source: `registry/assets/props/desk/floating-credit-card/index.ts` | Provenance: `registry/assets/props/desk/floating-credit-card/provenance.json` | Preview: `public/previews/floating-credit-card/hero.png`
+
+### procedural-botanical-tree — Procedural Botanical Tree Planter [Tier S:showcase | L2 | props/nature]
+- Summary: Recursive multi-level tapered branching tree with procedural bark furrows, root buttresses, instanced foliage canopy, stone planter plinth, and deterministic wind sway.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈34924 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: tree, nature, botanical, foliage, procedural-tree, ez-tree, wind, planter
+- Install: `npx -y @whytan/openassets-3d add procedural-botanical-tree`
+- Source: `registry/assets/props/nature/procedural-botanical-tree/index.ts` | Provenance: `registry/assets/props/nature/procedural-botanical-tree/provenance.json` | Preview: `public/previews/procedural-botanical-tree/hero.png`
+
+### procedural-ocean-buoy — Procedural Ocean Swell & Buoy Tank [Tier S:showcase | L2 | props/nature]
+- Summary: Cross-sectional marine diorama with multi-harmonic directional waves, foam crests, optical glass walls, rippled caustic seabed, and a wave-coupled navigation buoy with pulsing LED beacon.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈15176 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: water, ocean, waves, buoy, maritime, fluid, diorama, nature
+- Install: `npx -y @whytan/openassets-3d add procedural-ocean-buoy`
+- Source: `registry/assets/props/nature/procedural-ocean-buoy/index.ts` | Provenance: `registry/assets/props/nature/procedural-ocean-buoy/provenance.json` | Preview: `public/previews/procedural-ocean-buoy/hero.png`
+
+### vortex-glass-orb — Refractive Vortex Glass Orb [Tier S:showcase | L1 | props/optics]
+- Summary: Optical glass sphere with thin-film iridescence and machined obsidian-brass cradle enclosing a deterministic multi-helix luminous energy vortex and 180 swirling internal particles.
+- Specs: style=cinematic | render=realtime+pathtraced | triangles≈32480 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: vortex, glass, orb, sphere, optics, particles, refraction, iridescence
+- Install: `npx -y @whytan/openassets-3d add vortex-glass-orb`
+- Source: `registry/assets/props/optics/vortex-glass-orb/index.ts` | Provenance: `registry/assets/props/optics/vortex-glass-orb/provenance.json` | Preview: `public/previews/vortex-glass-orb/hero.png`
 
 ### studio-cyclorama-stage — Infinity Cyclorama & Softbox Studio [Tier S:showcase | L3 | rigs-and-lighting/studios]
 - Summary: Seamless curved C-cove studio cyclorama with overhead aluminum lighting gantry, articulated dual softboxes on C-stands, and a motorized calibrated turntable.
@@ -125,6 +195,13 @@
 - Install: `npx -y @whytan/openassets-3d add metric-ribbon-stage`
 - Source: `registry/assets/data-viz/charts/metric-ribbon-stage/index.ts` | Provenance: `registry/assets/data-viz/charts/metric-ribbon-stage/provenance.json` | Preview: `public/previews/metric-ribbon-stage/hero.png`
 
+### anodized-copper-patina — Architectural Copper & Verdigris Patina [Tier A:verified | L1 | materials/metals]
+- Summary: Procedural metalness/roughness mask PBR study transitioning seamlessly from reflective bare copper across dark bronze tarnish into matte turquoise verdigris patina.
+- Specs: style=industrial | render=realtime+pathtraced | triangles≈13348 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: material, pbr, copper, patina, verdigris, metalness-map, weathered, shader-ball
+- Install: `npx -y @whytan/openassets-3d add anodized-copper-patina`
+- Source: `registry/assets/materials/metals/anodized-copper-patina/index.ts` | Provenance: `registry/assets/materials/metals/anodized-copper-patina/provenance.json` | Preview: `public/previews/anodized-copper-patina/hero.png`
+
 ### glass-prism-monolith — Dichroic Glass Prism Monolith [Tier A:verified | L1 | props/optics]
 - Summary: Precision-beveled high-IOR optical glass triangular prism with iridescent inner core, orbiting chrome ring, and luminous CNC base — ideal for path-tracing calibration.
 - Specs: style=cinematic | render=realtime+pathtraced | triangles≈6656 | bounds=unit-1m | license=MIT | author=@WhyTan00
@@ -138,6 +215,13 @@
 - Tags: planet, exoplanet, space, procedural-terrain, fbm, orrery, sci-fi, optics
 - Install: `npx -y @whytan/openassets-3d add procedural-exoplanet`
 - Source: `registry/assets/props/optics/procedural-exoplanet/index.ts` | Provenance: `registry/assets/props/optics/procedural-exoplanet/provenance.json` | Preview: `public/previews/procedural-exoplanet/hero.png`
+
+### wind-swept-meadow-patch — Wind-Swept Meadow Turf Diorama [Tier A:verified | L2 | props/nature]
+- Summary: Cross-sectional meadow patch with 1,400 instanced Bezier-curved grass blades, root-to-tip chlorophyll gradient, stepping stones, wildflowers, and deterministic traveling wind gusts.
+- Specs: style=photoreal | render=realtime+pathtraced | triangles≈17236 | bounds=unit-1m | license=MIT | author=@WhyTan00
+- Tags: grass, meadow, nature, wind, foliage, instanced, diorama, flowers
+- Install: `npx -y @whytan/openassets-3d add wind-swept-meadow-patch`
+- Source: `registry/assets/props/nature/wind-swept-meadow-patch/index.ts` | Provenance: `registry/assets/props/nature/wind-swept-meadow-patch/provenance.json` | Preview: `public/previews/wind-swept-meadow-patch/hero.png`
 
 ### cinematic-dolly-rig — Cinematic Track Dolly & Camera Rig [Tier A:verified | L3 | rigs-and-lighting/cameras]
 - Summary: Precision stainless steel dolly rails, rolling 4-wheel CNC carriage, fluid head, and cinema prime camera with matte box plus a deterministic camera pose evaluator.

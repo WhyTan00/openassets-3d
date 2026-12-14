@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "frosted-dichroic-glass",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "MeshPhysicalMaterial Transmission & Iridescence"],
+  "promptSummary": "Optical glass PBR calibration bench pairing an iridescent dichroic glass orb, internal faceted crystal octahedron, frosted glass torus ring, front filter slabs, and chromatic reference backlight bars.",
+  "promptFile": "prompt.md",
+  "designNotes": "Demonstrates Three.js physical transmission, roughness diffusion, attenuation distance, and iridescenceThicknessRange thin-film interference calibrated for both WebGL and GPU path tracing.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Created optical glass calibration bench with chromatic target bars behind paired frosted and dichroic glass slabs plus rotating faceted crystal core."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+}

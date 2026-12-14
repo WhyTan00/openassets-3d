@@ -1,0 +1,28 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "procedural-ocean-buoy",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00 (adapted from beautiful-water contributors)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Multi-Harmonic Directional Wave Solver"],
+  "promptSummary": "Cross-sectional ocean water tank with optical glass walls, rippled seabed caustics, deterministic directional Gerstner-inspired waves with foam crests, and a maritime navigation buoy pitching realistically on the swell.",
+  "promptFile": "prompt.md",
+  "designNotes": "Multi-directional shallow-ocean wave superposition, depth-to-foam color ramp, and underwater seabed contrast adapted from the MIT-licensed VictorZakharov/beautiful-water repository and packaged as a deterministic 1m studio cutaway diorama with wave-coupled buoy physics.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Adapted directional wave height/slope evaluation and foam crest shading from VictorZakharov/beautiful-water (MIT); built optical glass tank, seabed ripples, and buoy with solar panel and blinking beacon."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/VictorZakharov/beautiful-water",
+      "caption": "VictorZakharov/beautiful-water — procedural Three.js shallow ocean with reflections and foam (Copyright (c) 2026 beautiful-water contributors)",
+      "license": "MIT"
+    }
+  ],
+  "licenseDeclaration": "Adapted from VictorZakharov/beautiful-water (MIT License, Copyright (c) 2026 beautiful-water contributors) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+}

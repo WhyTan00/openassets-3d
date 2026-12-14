@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "natural-walnut-timber",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural Hardwood Ring Grain DataTextures"],
+  "promptSummary": "Hardwood PBR swatch pairing satin-lacquered American black walnut and raw white oak on a turned shader orb, bentwood calibration arc, and front planks joined with a brass bowtie spline.",
+  "promptFile": "prompt.md",
+  "designNotes": "Uses deterministic fBM-warped wood-ring albedo, roughness, and bump DataTextures to demonstrate warm timber clearcoat specular response under editorial gallery lighting.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Created walnut/oak dual hardwood study with turned shader orb, bentwood arc, and extruded Nakashima-inspired brass bowtie joinery."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+}

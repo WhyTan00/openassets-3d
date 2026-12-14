@@ -1,0 +1,28 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "diorama-terrain-island",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00 (adapted from ZyFou / ProceduralTerrains)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Ridged fBM Heightfield & Cutaway Skirt"],
+  "promptSummary": "Architectural geological cutaway alpine island diorama featuring ridged fBM peaks, multi-band elevation biome coloring, sealed striated bedrock walls, translucent lagoon water, conifer clusters, and orbiting clouds.",
+  "promptFile": "prompt.md",
+  "designNotes": "Multi-octave ridged terrain elevation synthesis, radial island falloff, elevation-driven biome shading, water plane, and orbiting clouds adapted from ZyFou's MIT-licensed ZyFou/ProceduralTerrains repository into a deterministic architectural exhibition cutaway model.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Adapted ridged heightfield generation and biome color elevation bands from ZyFou/ProceduralTerrains (MIT); added sealed striated bedrock skirt, exhibition pedestal, instanced alpine conifers, and deterministic rippling lagoon."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/ZyFou/ProceduralTerrains",
+      "caption": "ZyFou — ProceduralTerrains Three.js procedural terrain generator with clouds and water (Copyright (c) 2026 ZyFou)",
+      "license": "MIT"
+    }
+  ],
+  "licenseDeclaration": "Adapted from ZyFou/ProceduralTerrains (MIT License, Copyright (c) 2026 ZyFou) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+}

@@ -85,7 +85,19 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=diorama-terrain-island</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://whytan00.github.io/openassets-3d/?asset=minimalist-gallery-plinth</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=procedural-classic-arch</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
@@ -145,13 +157,61 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=architectural-travertine-concrete</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=brushed-aerospace-titanium</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=frosted-dichroic-glass</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=natural-walnut-timber</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://whytan00.github.io/openassets-3d/?asset=pbr-shader-ball-suite</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=woven-carbon-fiber</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://whytan00.github.io/openassets-3d/?asset=floating-credit-card</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=procedural-botanical-tree</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=procedural-ocean-buoy</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=vortex-glass-orb</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
@@ -181,6 +241,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=anodized-copper-patina</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://whytan00.github.io/openassets-3d/?asset=glass-prism-monolith</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -188,6 +254,12 @@
   </url>
   <url>
     <loc>https://whytan00.github.io/openassets-3d/?asset=procedural-exoplanet</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://whytan00.github.io/openassets-3d/?asset=wind-swept-meadow-patch</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

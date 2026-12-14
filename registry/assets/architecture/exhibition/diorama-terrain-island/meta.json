@@ -1,0 +1,84 @@
+{
+  "id": "diorama-terrain-island",
+  "slug": "diorama-terrain-island",
+  "name": "Alpine Cutaway Terrain Island Diorama",
+  "summary": "Architectural geological cutaway island with ridged fBM mountain peaks, elevation biomes, striated bedrock skirt, pine forest clusters, translucent lagoon water, and orbiting cloud puffs.",
+  "category": "architecture",
+  "subcategory": "exhibition",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L3",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "stage-scale",
+  "estimatedTriangles": 13072,
+  "license": "MIT",
+  "tags": [
+    "terrain",
+    "island",
+    "mountain",
+    "landscape",
+    "diorama",
+    "fbm",
+    "water",
+    "clouds"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from ZyFou / ProceduralTerrains)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      2.55,
+      1.78,
+      2.85
+    ],
+    "target": [
+      0,
+      0.38,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "seed": {
+      "type": "number",
+      "label": "Terrain Seed",
+      "default": 771,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "peakHeight": {
+      "type": "number",
+      "label": "Peak Elevation",
+      "default": 0.58,
+      "min": 0.3,
+      "max": 0.85,
+      "step": 0.04
+    },
+    "waterColor": {
+      "type": "color",
+      "label": "Lagoon Color",
+      "default": "#178ca8"
+    },
+    "snowColor": {
+      "type": "color",
+      "label": "Snowcap Tone",
+      "default": "#f1f5f9"
+    },
+    "cloudSpeed": {
+      "type": "number",
+      "label": "Cloud Drift",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.1
+    }
+  }
+}

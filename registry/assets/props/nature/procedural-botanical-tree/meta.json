@@ -1,0 +1,81 @@
+{
+  "id": "procedural-botanical-tree",
+  "slug": "procedural-botanical-tree",
+  "name": "Procedural Botanical Tree Planter",
+  "summary": "Recursive multi-level tapered branching tree with procedural bark furrows, root buttresses, instanced foliage canopy, stone planter plinth, and deterministic wind sway.",
+  "category": "props",
+  "subcategory": "nature",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 34924,
+  "license": "MIT",
+  "tags": [
+    "tree",
+    "nature",
+    "botanical",
+    "foliage",
+    "procedural-tree",
+    "ez-tree",
+    "wind",
+    "planter"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from Daniel Greenheck / ez-tree)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.32,
+      0.84,
+      1.66
+    ],
+    "target": [
+      0,
+      0.47,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "seed": {
+      "type": "number",
+      "label": "Botanical Seed",
+      "default": 2026,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "leafColor": {
+      "type": "color",
+      "label": "Canopy Base",
+      "default": "#2d6a4f"
+    },
+    "leafHighlightColor": {
+      "type": "color",
+      "label": "Sunlit Foliage",
+      "default": "#74c69d"
+    },
+    "barkColor": {
+      "type": "color",
+      "label": "Bark Finish",
+      "default": "#5c4033"
+    },
+    "windStrength": {
+      "type": "number",
+      "label": "Wind Sway",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.1
+    }
+  }
+}

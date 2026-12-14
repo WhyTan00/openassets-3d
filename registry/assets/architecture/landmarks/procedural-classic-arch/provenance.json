@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "procedural-classic-arch",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Parametric ExtrudeGeometry Arch & Fluted Colonnade"],
+  "promptSummary": "Neoclassical honed-travertine triumphal arch monument on a 3-step podium with true semicircular coffered barrel vault, four engaged fluted classical columns, dark marble triglyph frieze, bronze reliefs, urn finials, and warm architectural uplights.",
+  "promptFile": "prompt.md",
+  "designNotes": "Original MIT procedural architectural monument built cleanly with Three.js ExtrudeGeometry arch profiles and multi-part fluted columns to expand OpenAssets-3D landmarks with strict commercial license safety.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Constructed true semicircular barrel-vault triumphal arch with engaged fluted colonnade, projecting keystone, bronze coffer ribs, dentil cornice, and warm uplighting."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js architectural asset authored for OpenAssets-3D under the MIT License."
+}

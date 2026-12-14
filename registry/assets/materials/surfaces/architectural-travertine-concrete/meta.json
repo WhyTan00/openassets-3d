@@ -1,0 +1,71 @@
+{
+  "id": "architectural-travertine-concrete",
+  "slug": "architectural-travertine-concrete",
+  "name": "Travertine & Micro-Cement Swatch",
+  "summary": "Architectural mineral PBR material study pairing Roman veined honed travertine with micro-pitted architectural concrete, inlaid brushed-brass reveal seams, and paired monolith blocks.",
+  "category": "materials",
+  "subcategory": "surfaces",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "minimalist",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 15704,
+  "license": "MIT",
+  "tags": [
+    "material",
+    "pbr",
+    "travertine",
+    "concrete",
+    "stone",
+    "micro-cement",
+    "architecture",
+    "shader-ball"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.02,
+      0.66,
+      1.32
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "stoneSeed": {
+      "type": "number",
+      "label": "Mineral Seed",
+      "default": 904,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "brassInlayColor": {
+      "type": "color",
+      "label": "Brass Reveal",
+      "default": "#c9a15a"
+    },
+    "spinSpeed": {
+      "type": "number",
+      "label": "Turntable Speed",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.1
+    }
+  }
+}

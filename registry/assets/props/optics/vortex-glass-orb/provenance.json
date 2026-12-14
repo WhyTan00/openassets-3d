@@ -1,0 +1,28 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "vortex-glass-orb",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00 (adapted from Codrops / MisterPrada vortex-glass-sphere)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Physical Refractive Glass & Helical Particle Field"],
+  "promptSummary": "Optical glass sphere cradled in machined obsidian and brass prongs containing a luminous triple-helix energy vortex and 180 swirling glowing particles animated deterministically.",
+  "promptFile": "prompt.md",
+  "designNotes": "Internal swirling vortex funnel inside a refractive optical glass sphere inspired by the MIT-licensed Codrops / MisterPrada/vortex-glass-sphere demo, rebuilt using cross-backend Three.js MeshPhysicalMaterial transmission/iridescence and deterministic instanced particle orbits for WebGL, WebGPU, and path-traced video output.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Adapted glass-enclosed helical vortex composition from MisterPrada/vortex-glass-sphere (MIT); added obsidian-brass 3-prong optical cradle, gyro calibration ring, and deterministic 180-particle vortex field."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/MisterPrada/vortex-glass-sphere",
+      "caption": "Codrops / MisterPrada — Creating a Vortex in a Glass Sphere with Three.js (Copyright (c) 2009 - 2025 Codrops)",
+      "license": "MIT"
+    }
+  ],
+  "licenseDeclaration": "Adapted from MisterPrada/vortex-glass-sphere (MIT License, Copyright (c) 2009 - 2025 Codrops) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+}

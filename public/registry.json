@@ -1,32 +1,159 @@
 {
   "schema": "openassets-3d-registry-v1",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "generatedAt": "2026-12-14T00:00:00Z",
   "repository": "https://github.com/WhyTan00/openassets-3d",
   "homepage": "https://whytan00.github.io/openassets-3d/",
   "counts": {
-    "total": 20,
+    "total": 32,
     "byTier": {
-      "S": 14,
-      "A": 6,
+      "S": 24,
+      "A": 8,
       "B": 0
     },
     "byComplexity": {
-      "L1": 3,
-      "L2": 13,
-      "L3": 4
+      "L1": 10,
+      "L2": 16,
+      "L3": 6
     },
     "byCategory": {
       "devices": 6,
       "data-viz": 4,
-      "architecture": 2,
-      "props": 3,
+      "architecture": 4,
+      "props": 7,
       "rigs-and-lighting": 2,
       "vehicles": 2,
-      "materials": 1
+      "materials": 7
     }
   },
   "assets": [
+    {
+      "id": "diorama-terrain-island",
+      "slug": "diorama-terrain-island",
+      "name": "Alpine Cutaway Terrain Island Diorama",
+      "summary": "Architectural geological cutaway island with ridged fBM mountain peaks, elevation biomes, striated bedrock skirt, pine forest clusters, translucent lagoon water, and orbiting cloud puffs.",
+      "category": "architecture",
+      "subcategory": "exhibition",
+      "path": "registry/assets/architecture/exhibition/diorama-terrain-island",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L3",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "stage-scale",
+      "estimatedTriangles": 13072,
+      "license": "MIT",
+      "tags": [
+        "terrain",
+        "island",
+        "mountain",
+        "landscape",
+        "diorama",
+        "fbm",
+        "water",
+        "clouds"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from ZyFou / ProceduralTerrains)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          2.55,
+          1.78,
+          2.85
+        ],
+        "target": [
+          0,
+          0.38,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "seed": {
+          "type": "number",
+          "label": "Terrain Seed",
+          "default": 771,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "peakHeight": {
+          "type": "number",
+          "label": "Peak Elevation",
+          "default": 0.58,
+          "min": 0.3,
+          "max": 0.85,
+          "step": 0.04
+        },
+        "waterColor": {
+          "type": "color",
+          "label": "Lagoon Color",
+          "default": "#178ca8"
+        },
+        "snowColor": {
+          "type": "color",
+          "label": "Snowcap Tone",
+          "default": "#f1f5f9"
+        },
+        "cloudSpeed": {
+          "type": "number",
+          "label": "Cloud Drift",
+          "default": 1,
+          "min": 0,
+          "max": 2.5,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/architecture/exhibition/diorama-terrain-island/index.ts",
+        "metaFile": "registry/assets/architecture/exhibition/diorama-terrain-island/meta.json",
+        "lineCount": 344,
+        "sha256": "5493ba7c2b52256e",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createRoundedSlabGeometry",
+          "createSeededRandom",
+          "disposeObject3D",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "smoothstep",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/architecture/exhibition/diorama-terrain-island/provenance.json",
+        "promptFile": "registry/assets/architecture/exhibition/diorama-terrain-island/prompt.md",
+        "refs": [],
+        "promptSummary": "Architectural geological cutaway alpine island diorama featuring ridged fBM peaks, multi-band elevation biome coloring, sealed striated bedrock walls, translucent lagoon water, conifer clusters, and orbiting clouds.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Ridged fBM Heightfield & Cutaway Skirt"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from ZyFou / ProceduralTerrains)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from ZyFou/ProceduralTerrains (MIT License, Copyright (c) 2026 ZyFou) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/diorama-terrain-island/hero.png",
+        "quad": "previews/diorama-terrain-island/quad.png",
+        "card": "previews/diorama-terrain-island/card.png",
+        "galleryQuery": "?asset=diorama-terrain-island"
+      }
+    },
     {
       "id": "minimalist-gallery-plinth",
       "slug": "minimalist-gallery-plinth",
@@ -143,6 +270,124 @@
         "quad": "previews/minimalist-gallery-plinth/quad.png",
         "card": "previews/minimalist-gallery-plinth/card.png",
         "galleryQuery": "?asset=minimalist-gallery-plinth"
+      }
+    },
+    {
+      "id": "procedural-classic-arch",
+      "slug": "procedural-classic-arch",
+      "name": "Neoclassical Triumphal Arch Monument",
+      "summary": "Monumental honed-travertine triumphal arch with true semicircular coffered barrel vault, four fluted classical columns, bronze triglyph frieze, urn finials, and architectural uplighting.",
+      "category": "architecture",
+      "subcategory": "landmarks",
+      "path": "registry/assets/architecture/landmarks/procedural-classic-arch",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L3",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "stage-scale",
+      "estimatedTriangles": 76780,
+      "license": "MIT",
+      "tags": [
+        "architecture",
+        "landmark",
+        "monument",
+        "arch",
+        "neoclassical",
+        "columns",
+        "travertine",
+        "colonnade"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          2.42,
+          1.38,
+          2.92
+        ],
+        "target": [
+          0,
+          0.76,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "stoneSeed": {
+          "type": "number",
+          "label": "Travertine Seed",
+          "default": 512,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "bronzeAccent": {
+          "type": "color",
+          "label": "Bronze Reliefs",
+          "default": "#b8894c"
+        },
+        "uplightColor": {
+          "type": "color",
+          "label": "Uplight Warmth",
+          "default": "#ffcf87"
+        },
+        "uplightIntensity": {
+          "type": "number",
+          "label": "Uplight Glow",
+          "default": 2,
+          "min": 0.2,
+          "max": 4,
+          "step": 0.2
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/architecture/landmarks/procedural-classic-arch/index.ts",
+        "metaFile": "registry/assets/architecture/landmarks/procedural-classic-arch/meta.json",
+        "lineCount": 342,
+        "sha256": "f2087615aac43439",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/architecture/landmarks/procedural-classic-arch/provenance.json",
+        "promptFile": "registry/assets/architecture/landmarks/procedural-classic-arch/prompt.md",
+        "refs": [],
+        "promptSummary": "Neoclassical honed-travertine triumphal arch monument on a 3-step podium with true semicircular coffered barrel vault, four engaged fluted classical columns, dark marble triglyph frieze, bronze reliefs, urn finials, and warm architectural uplights.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Parametric ExtrudeGeometry Arch & Fluted Colonnade"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js architectural asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/procedural-classic-arch/hero.png",
+        "quad": "previews/procedural-classic-arch/quad.png",
+        "card": "previews/procedural-classic-arch/card.png",
+        "galleryQuery": "?asset=procedural-classic-arch"
       }
     },
     {
@@ -1218,6 +1463,491 @@
       }
     },
     {
+      "id": "architectural-travertine-concrete",
+      "slug": "architectural-travertine-concrete",
+      "name": "Travertine & Micro-Cement Swatch",
+      "summary": "Architectural mineral PBR material study pairing Roman veined honed travertine with micro-pitted architectural concrete, inlaid brushed-brass reveal seams, and paired monolith blocks.",
+      "category": "materials",
+      "subcategory": "surfaces",
+      "path": "registry/assets/materials/surfaces/architectural-travertine-concrete",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "minimalist",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 15704,
+      "license": "MIT",
+      "tags": [
+        "material",
+        "pbr",
+        "travertine",
+        "concrete",
+        "stone",
+        "micro-cement",
+        "architecture",
+        "shader-ball"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.02,
+          0.66,
+          1.32
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "stoneSeed": {
+          "type": "number",
+          "label": "Mineral Seed",
+          "default": 904,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "brassInlayColor": {
+          "type": "color",
+          "label": "Brass Reveal",
+          "default": "#c9a15a"
+        },
+        "spinSpeed": {
+          "type": "number",
+          "label": "Turntable Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/surfaces/architectural-travertine-concrete/index.ts",
+        "metaFile": "registry/assets/materials/surfaces/architectural-travertine-concrete/meta.json",
+        "lineCount": 229,
+        "sha256": "ff93031380b87e84",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "createStoneTextures",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "valueNoise2D",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/surfaces/architectural-travertine-concrete/provenance.json",
+        "promptFile": "registry/assets/materials/surfaces/architectural-travertine-concrete/prompt.md",
+        "refs": [],
+        "promptSummary": "Architectural mineral PBR study pairing Roman veined honed travertine with micro-pitted board-formed concrete on a split calibration orb, flanking monoliths, and brass-inlaid flat sample slabs.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Procedural Mineral Vein & Pore DataTextures"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/architectural-travertine-concrete/hero.png",
+        "quad": "previews/architectural-travertine-concrete/quad.png",
+        "card": "previews/architectural-travertine-concrete/card.png",
+        "galleryQuery": "?asset=architectural-travertine-concrete"
+      }
+    },
+    {
+      "id": "brushed-aerospace-titanium",
+      "slug": "brushed-aerospace-titanium",
+      "name": "Brushed Aerospace Titanium Swatch",
+      "summary": "Grade-5 brushed titanium and dark anodized aluminum PBR calibration shader ball with mirror-chamfered equatorial collars, CNC billet coupons, and deterministic studio turntable.",
+      "category": "materials",
+      "subcategory": "metals",
+      "path": "registry/assets/materials/metals/brushed-aerospace-titanium",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 29732,
+      "license": "MIT",
+      "tags": [
+        "material",
+        "pbr",
+        "titanium",
+        "anodized",
+        "metal",
+        "brushed-metal",
+        "shader-ball",
+        "aerospace"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.98,
+          0.66,
+          1.28
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "titaniumTint": {
+          "type": "color",
+          "label": "Titanium Alloy",
+          "default": "#b4bac4"
+        },
+        "anodizedTint": {
+          "type": "color",
+          "label": "Anodized Core",
+          "default": "#2b3240"
+        },
+        "brushIntensity": {
+          "type": "number",
+          "label": "Brush Grain",
+          "default": 1,
+          "min": 0.2,
+          "max": 2,
+          "step": 0.1
+        },
+        "spinSpeed": {
+          "type": "number",
+          "label": "Turntable Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/metals/brushed-aerospace-titanium/index.ts",
+        "metaFile": "registry/assets/materials/metals/brushed-aerospace-titanium/meta.json",
+        "lineCount": 201,
+        "sha256": "a229b2f4a7291cd0",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createBrushedMetalMaps",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/metals/brushed-aerospace-titanium/provenance.json",
+        "promptFile": "registry/assets/materials/metals/brushed-aerospace-titanium/prompt.md",
+        "refs": [],
+        "promptSummary": "Grade-5 brushed aerospace titanium and dark anodized aluminum PBR material study featuring a milled cutaway shader ball, mirror-chamfered bezel collars, and front billet swatch coupons.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Procedural Brushed Metal DataTextures"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/brushed-aerospace-titanium/hero.png",
+        "quad": "previews/brushed-aerospace-titanium/quad.png",
+        "card": "previews/brushed-aerospace-titanium/card.png",
+        "galleryQuery": "?asset=brushed-aerospace-titanium"
+      }
+    },
+    {
+      "id": "frosted-dichroic-glass",
+      "slug": "frosted-dichroic-glass",
+      "name": "Frosted & Dichroic Optical Glass Swatch",
+      "summary": "Optical glass PBR calibration bench comparing acid-etched frosted glass, thin-film iridescent dichroic glass, and high-IOR crystal facets against chromatic backlight target bars.",
+      "category": "materials",
+      "subcategory": "surfaces",
+      "path": "registry/assets/materials/surfaces/frosted-dichroic-glass",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "cinematic",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 20764,
+      "license": "MIT",
+      "tags": [
+        "material",
+        "pbr",
+        "glass",
+        "frosted-glass",
+        "dichroic",
+        "iridescence",
+        "transmission",
+        "optics"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.98,
+          0.64,
+          1.32
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "frostedRoughness": {
+          "type": "number",
+          "label": "Frost Roughness",
+          "default": 0.34,
+          "min": 0.1,
+          "max": 0.7,
+          "step": 0.04
+        },
+        "iridescenceStrength": {
+          "type": "number",
+          "label": "Dichroic Shift",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 0.1
+        },
+        "accentBacklight": {
+          "type": "color",
+          "label": "Backlight Hue",
+          "default": "#38bdf8"
+        },
+        "orbitSpeed": {
+          "type": "number",
+          "label": "Rotation Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/surfaces/frosted-dichroic-glass/index.ts",
+        "metaFile": "registry/assets/materials/surfaces/frosted-dichroic-glass/meta.json",
+        "lineCount": 209,
+        "sha256": "525d7b6f6b0807e4",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/surfaces/frosted-dichroic-glass/provenance.json",
+        "promptFile": "registry/assets/materials/surfaces/frosted-dichroic-glass/prompt.md",
+        "refs": [],
+        "promptSummary": "Optical glass PBR calibration bench pairing an iridescent dichroic glass orb, internal faceted crystal octahedron, frosted glass torus ring, front filter slabs, and chromatic reference backlight bars.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "MeshPhysicalMaterial Transmission & Iridescence"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/frosted-dichroic-glass/hero.png",
+        "quad": "previews/frosted-dichroic-glass/quad.png",
+        "card": "previews/frosted-dichroic-glass/card.png",
+        "galleryQuery": "?asset=frosted-dichroic-glass"
+      }
+    },
+    {
+      "id": "natural-walnut-timber",
+      "slug": "natural-walnut-timber",
+      "name": "American Walnut & White Oak Swatch",
+      "summary": "Procedural wood-grain PBR material study contrasting satin hand-rubbed American black walnut against raw oiled white oak with curved bentwood arc and brass bowtie joinery.",
+      "category": "materials",
+      "subcategory": "surfaces",
+      "path": "registry/assets/materials/surfaces/natural-walnut-timber",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "editorial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 16616,
+      "license": "MIT",
+      "tags": [
+        "material",
+        "pbr",
+        "wood",
+        "walnut",
+        "oak",
+        "timber",
+        "joinery",
+        "shader-ball"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.98,
+          0.66,
+          1.28
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "grainSeed": {
+          "type": "number",
+          "label": "Grain Seed",
+          "default": 307,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "lacquerSheen": {
+          "type": "number",
+          "label": "Satin Clearcoat",
+          "default": 0.45,
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        "brassJoineryColor": {
+          "type": "color",
+          "label": "Brass Bowtie",
+          "default": "#c89e55"
+        },
+        "spinSpeed": {
+          "type": "number",
+          "label": "Turntable Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/surfaces/natural-walnut-timber/index.ts",
+        "metaFile": "registry/assets/materials/surfaces/natural-walnut-timber/meta.json",
+        "lineCount": 232,
+        "sha256": "a4e7a3cb54b904fa",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "valueNoise2D",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/surfaces/natural-walnut-timber/provenance.json",
+        "promptFile": "registry/assets/materials/surfaces/natural-walnut-timber/prompt.md",
+        "refs": [],
+        "promptSummary": "Hardwood PBR swatch pairing satin-lacquered American black walnut and raw white oak on a turned shader orb, bentwood calibration arc, and front planks joined with a brass bowtie spline.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Procedural Hardwood Ring Grain DataTextures"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/natural-walnut-timber/hero.png",
+        "quad": "previews/natural-walnut-timber/quad.png",
+        "card": "previews/natural-walnut-timber/card.png",
+        "galleryQuery": "?asset=natural-walnut-timber"
+      }
+    },
+    {
       "id": "pbr-shader-ball-suite",
       "slug": "pbr-shader-ball-suite",
       "name": "PBR Shader Ball & Material Swatch Suite",
@@ -1327,6 +2057,128 @@
         "quad": "previews/pbr-shader-ball-suite/quad.png",
         "card": "previews/pbr-shader-ball-suite/card.png",
         "galleryQuery": "?asset=pbr-shader-ball-suite"
+      }
+    },
+    {
+      "id": "woven-carbon-fiber",
+      "slug": "woven-carbon-fiber",
+      "name": "2×2 Twill Woven Carbon Fiber Swatch",
+      "summary": "Procedural 2×2 twill carbon-fiber PBR material study comparing high-gloss automotive clearcoat weave against dry matte prepreg carbon with aluminum mount and accent pinstripe.",
+      "category": "materials",
+      "subcategory": "composites",
+      "path": "registry/assets/materials/composites/woven-carbon-fiber",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 17008,
+      "license": "MIT",
+      "tags": [
+        "material",
+        "pbr",
+        "carbon-fiber",
+        "composite",
+        "twill",
+        "clearcoat",
+        "motorsport",
+        "shader-ball"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.98,
+          0.66,
+          1.28
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "weaveScale": {
+          "type": "number",
+          "label": "Weave Density",
+          "default": 6,
+          "min": 2,
+          "max": 12,
+          "step": 1
+        },
+        "clearcoatGloss": {
+          "type": "number",
+          "label": "Clearcoat Layer",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 0.1
+        },
+        "accentTrim": {
+          "type": "color",
+          "label": "Accent Pinstripe",
+          "default": "#ef4444"
+        },
+        "spinSpeed": {
+          "type": "number",
+          "label": "Turntable Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/composites/woven-carbon-fiber/index.ts",
+        "metaFile": "registry/assets/materials/composites/woven-carbon-fiber/meta.json",
+        "lineCount": 229,
+        "sha256": "73137b0eb092ed6d",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/composites/woven-carbon-fiber/provenance.json",
+        "promptFile": "registry/assets/materials/composites/woven-carbon-fiber/prompt.md",
+        "refs": [],
+        "promptSummary": "Procedural 2x2 twill carbon fiber PBR material showcase contrasting high-gloss clearcoat weave on a calibration sphere against satin dry-carbon torus ring and angled sample coupons.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Procedural 2x2 Twill Weave DataTexture"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/woven-carbon-fiber/hero.png",
+        "quad": "previews/woven-carbon-fiber/quad.png",
+        "card": "previews/woven-carbon-fiber/card.png",
+        "galleryQuery": "?asset=woven-carbon-fiber"
       }
     },
     {
@@ -1442,6 +2294,366 @@
         "quad": "previews/floating-credit-card/quad.png",
         "card": "previews/floating-credit-card/card.png",
         "galleryQuery": "?asset=floating-credit-card"
+      }
+    },
+    {
+      "id": "procedural-botanical-tree",
+      "slug": "procedural-botanical-tree",
+      "name": "Procedural Botanical Tree Planter",
+      "summary": "Recursive multi-level tapered branching tree with procedural bark furrows, root buttresses, instanced foliage canopy, stone planter plinth, and deterministic wind sway.",
+      "category": "props",
+      "subcategory": "nature",
+      "path": "registry/assets/props/nature/procedural-botanical-tree",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 34924,
+      "license": "MIT",
+      "tags": [
+        "tree",
+        "nature",
+        "botanical",
+        "foliage",
+        "procedural-tree",
+        "ez-tree",
+        "wind",
+        "planter"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from Daniel Greenheck / ez-tree)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.32,
+          0.84,
+          1.66
+        ],
+        "target": [
+          0,
+          0.47,
+          0
+        ],
+        "fov": 35
+      },
+      "paramsSchema": {
+        "seed": {
+          "type": "number",
+          "label": "Botanical Seed",
+          "default": 2026,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "leafColor": {
+          "type": "color",
+          "label": "Canopy Base",
+          "default": "#2d6a4f"
+        },
+        "leafHighlightColor": {
+          "type": "color",
+          "label": "Sunlit Foliage",
+          "default": "#74c69d"
+        },
+        "barkColor": {
+          "type": "color",
+          "label": "Bark Finish",
+          "default": "#5c4033"
+        },
+        "windStrength": {
+          "type": "number",
+          "label": "Wind Sway",
+          "default": 1,
+          "min": 0,
+          "max": 2.5,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/nature/procedural-botanical-tree/index.ts",
+        "metaFile": "registry/assets/props/nature/procedural-botanical-tree/meta.json",
+        "lineCount": 400,
+        "sha256": "b108a28f468e0c73",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "createSeededRandom",
+          "disposeObject3D",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "valueNoise2D",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/nature/procedural-botanical-tree/provenance.json",
+        "promptFile": "registry/assets/props/nature/procedural-botanical-tree/prompt.md",
+        "refs": [],
+        "promptSummary": "Recursive procedural botanical tree with gnarled tapered branches, flared roots, procedural bark DataTexture, instanced multi-tone foliage canopy, honed stone planter plinth, and deterministic wind sway.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Recursive Tapered Tube Branching"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from Daniel Greenheck / ez-tree)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from dgreenheck/ez-tree (MIT License, Copyright (c) 2024 Daniel Greenheck) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/procedural-botanical-tree/hero.png",
+        "quad": "previews/procedural-botanical-tree/quad.png",
+        "card": "previews/procedural-botanical-tree/card.png",
+        "galleryQuery": "?asset=procedural-botanical-tree"
+      }
+    },
+    {
+      "id": "procedural-ocean-buoy",
+      "slug": "procedural-ocean-buoy",
+      "name": "Procedural Ocean Swell & Buoy Tank",
+      "summary": "Cross-sectional marine diorama with multi-harmonic directional waves, foam crests, optical glass walls, rippled caustic seabed, and a wave-coupled navigation buoy with pulsing LED beacon.",
+      "category": "props",
+      "subcategory": "nature",
+      "path": "registry/assets/props/nature/procedural-ocean-buoy",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L2",
+      "style": "cinematic",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 15176,
+      "license": "MIT",
+      "tags": [
+        "water",
+        "ocean",
+        "waves",
+        "buoy",
+        "maritime",
+        "fluid",
+        "diorama",
+        "nature"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from beautiful-water contributors)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.38,
+          0.92,
+          1.62
+        ],
+        "target": [
+          0,
+          0.32,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "waterDeepColor": {
+          "type": "color",
+          "label": "Deep Trough",
+          "default": "#073b5c"
+        },
+        "waterShallowColor": {
+          "type": "color",
+          "label": "Crest Teal",
+          "default": "#1ca3c4"
+        },
+        "buoyColor": {
+          "type": "color",
+          "label": "Buoy Hull",
+          "default": "#ef5b25"
+        },
+        "beaconColor": {
+          "type": "color",
+          "label": "Beacon LED",
+          "default": "#fbbf24"
+        },
+        "waveAmplitude": {
+          "type": "number",
+          "label": "Wave Swell",
+          "default": 1,
+          "min": 0.2,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/nature/procedural-ocean-buoy/index.ts",
+        "metaFile": "registry/assets/props/nature/procedural-ocean-buoy/meta.json",
+        "lineCount": 371,
+        "sha256": "838c504a942cab59",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/nature/procedural-ocean-buoy/provenance.json",
+        "promptFile": "registry/assets/props/nature/procedural-ocean-buoy/prompt.md",
+        "refs": [],
+        "promptSummary": "Cross-sectional ocean water tank with optical glass walls, rippled seabed caustics, deterministic directional Gerstner-inspired waves with foam crests, and a maritime navigation buoy pitching realistically on the swell.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Multi-Harmonic Directional Wave Solver"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from beautiful-water contributors)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from VictorZakharov/beautiful-water (MIT License, Copyright (c) 2026 beautiful-water contributors) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/procedural-ocean-buoy/hero.png",
+        "quad": "previews/procedural-ocean-buoy/quad.png",
+        "card": "previews/procedural-ocean-buoy/card.png",
+        "galleryQuery": "?asset=procedural-ocean-buoy"
+      }
+    },
+    {
+      "id": "vortex-glass-orb",
+      "slug": "vortex-glass-orb",
+      "name": "Refractive Vortex Glass Orb",
+      "summary": "Optical glass sphere with thin-film iridescence and machined obsidian-brass cradle enclosing a deterministic multi-helix luminous energy vortex and 180 swirling internal particles.",
+      "category": "props",
+      "subcategory": "optics",
+      "path": "registry/assets/props/optics/vortex-glass-orb",
+      "tier": "S",
+      "tierLabel": "showcase",
+      "tierRank": 3,
+      "complexity": "L1",
+      "style": "cinematic",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "cyber-studio",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 32480,
+      "license": "MIT",
+      "tags": [
+        "vortex",
+        "glass",
+        "orb",
+        "sphere",
+        "optics",
+        "particles",
+        "refraction",
+        "iridescence"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from Codrops / MisterPrada vortex-glass-sphere)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.26,
+          0.78,
+          1.62
+        ],
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "vortexPrimaryColor": {
+          "type": "color",
+          "label": "Primary Vortex",
+          "default": "#38bdf8"
+        },
+        "vortexSecondaryColor": {
+          "type": "color",
+          "label": "Secondary Helix",
+          "default": "#a855f7"
+        },
+        "glassTint": {
+          "type": "color",
+          "label": "Crystal Glass",
+          "default": "#e6f6ff"
+        },
+        "swirlSpeed": {
+          "type": "number",
+          "label": "Vortex Speed",
+          "default": 1,
+          "min": 0.2,
+          "max": 2.5,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/optics/vortex-glass-orb/index.ts",
+        "metaFile": "registry/assets/props/optics/vortex-glass-orb/meta.json",
+        "lineCount": 236,
+        "sha256": "f0bf78a0485674ba",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createChamferedCylinderGeometry",
+          "createMachinedRingGeometry",
+          "createSeededRandom",
+          "disposeObject3D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/optics/vortex-glass-orb/provenance.json",
+        "promptFile": "registry/assets/props/optics/vortex-glass-orb/prompt.md",
+        "refs": [],
+        "promptSummary": "Optical glass sphere cradled in machined obsidian and brass prongs containing a luminous triple-helix energy vortex and 180 swirling glowing particles animated deterministically.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Physical Refractive Glass & Helical Particle Field"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from Codrops / MisterPrada vortex-glass-sphere)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from MisterPrada/vortex-glass-sphere (MIT License, Copyright (c) 2009 - 2025 Codrops) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/vortex-glass-orb/hero.png",
+        "quad": "previews/vortex-glass-orb/quad.png",
+        "card": "previews/vortex-glass-orb/card.png",
+        "galleryQuery": "?asset=vortex-glass-orb"
       }
     },
     {
@@ -1909,6 +3121,126 @@
       }
     },
     {
+      "id": "anodized-copper-patina",
+      "slug": "anodized-copper-patina",
+      "name": "Architectural Copper & Verdigris Patina",
+      "summary": "Procedural metalness/roughness mask PBR study transitioning seamlessly from reflective bare copper across dark bronze tarnish into matte turquoise verdigris patina.",
+      "category": "materials",
+      "subcategory": "metals",
+      "path": "registry/assets/materials/metals/anodized-copper-patina",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L1",
+      "style": "industrial",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 13348,
+      "license": "MIT",
+      "tags": [
+        "material",
+        "pbr",
+        "copper",
+        "patina",
+        "verdigris",
+        "metalness-map",
+        "weathered",
+        "shader-ball"
+      ],
+      "author": {
+        "name": "WhyTan00",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          0.98,
+          0.66,
+          1.28
+        ],
+        "target": [
+          0,
+          0.34,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "oxidationSeed": {
+          "type": "number",
+          "label": "Oxidation Seed",
+          "default": 618,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "patinaCoverage": {
+          "type": "number",
+          "label": "Patina Spread",
+          "default": 0.48,
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.05
+        },
+        "spinSpeed": {
+          "type": "number",
+          "label": "Turntable Speed",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/materials/metals/anodized-copper-patina/index.ts",
+        "metaFile": "registry/assets/materials/metals/anodized-copper-patina/meta.json",
+        "lineCount": 214,
+        "sha256": "e10804f2ba25abb7",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createChamferedCylinderGeometry",
+          "createRoundedSlabGeometry",
+          "disposeObject3D",
+          "easeInOutCubic",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "smoothstep",
+          "valueNoise2D",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/materials/metals/anodized-copper-patina/provenance.json",
+        "promptFile": "registry/assets/materials/metals/anodized-copper-patina/prompt.md",
+        "refs": [],
+        "promptSummary": "Procedural weathered copper PBR swatch study blending reflective bare copper through a dark bronze tarnish boundary into chalky turquoise verdigris patina via synchronized fBM metalness, roughness, albedo, and bump DataTextures.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Procedural Metalness/Roughness Oxidation Masking"
+        ],
+        "author": {
+          "name": "WhyTan00",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+      },
+      "previews": {
+        "hero": "previews/anodized-copper-patina/hero.png",
+        "quad": "previews/anodized-copper-patina/quad.png",
+        "card": "previews/anodized-copper-patina/card.png",
+        "galleryQuery": "?asset=anodized-copper-patina"
+      }
+    },
+    {
       "id": "glass-prism-monolith",
       "slug": "glass-prism-monolith",
       "name": "Dichroic Glass Prism Monolith",
@@ -2141,6 +3473,130 @@
         "quad": "previews/procedural-exoplanet/quad.png",
         "card": "previews/procedural-exoplanet/card.png",
         "galleryQuery": "?asset=procedural-exoplanet"
+      }
+    },
+    {
+      "id": "wind-swept-meadow-patch",
+      "slug": "wind-swept-meadow-patch",
+      "name": "Wind-Swept Meadow Turf Diorama",
+      "summary": "Cross-sectional meadow patch with 1,400 instanced Bezier-curved grass blades, root-to-tip chlorophyll gradient, stepping stones, wildflowers, and deterministic traveling wind gusts.",
+      "category": "props",
+      "subcategory": "nature",
+      "path": "registry/assets/props/nature/wind-swept-meadow-patch",
+      "tier": "A",
+      "tierLabel": "verified",
+      "tierRank": 2,
+      "complexity": "L2",
+      "style": "photoreal",
+      "renderModes": [
+        "realtime",
+        "pathtraced"
+      ],
+      "defaultStudio": "apple-keynote",
+      "normalization": "unit-1m",
+      "estimatedTriangles": 17236,
+      "license": "MIT",
+      "tags": [
+        "grass",
+        "meadow",
+        "nature",
+        "wind",
+        "foliage",
+        "instanced",
+        "diorama",
+        "flowers"
+      ],
+      "author": {
+        "name": "WhyTan00 (adapted from Kingsley / procedural-grass-threejs)",
+        "handle": "@WhyTan00",
+        "url": "https://github.com/WhyTan00"
+      },
+      "cameraPreset": {
+        "position": [
+          1.26,
+          0.76,
+          1.42
+        ],
+        "target": [
+          0,
+          0.16,
+          0
+        ],
+        "fov": 34
+      },
+      "paramsSchema": {
+        "seed": {
+          "type": "number",
+          "label": "Meadow Seed",
+          "default": 420,
+          "min": 1,
+          "max": 9999,
+          "step": 1
+        },
+        "grassRootColor": {
+          "type": "color",
+          "label": "Grass Root",
+          "default": "#1f4d2b"
+        },
+        "grassTipColor": {
+          "type": "color",
+          "label": "Sunlit Tips",
+          "default": "#8fd14f"
+        },
+        "flowerColor": {
+          "type": "color",
+          "label": "Wildflower",
+          "default": "#fef08a"
+        },
+        "windIntensity": {
+          "type": "number",
+          "label": "Wind Gust",
+          "default": 1,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.1
+        }
+      },
+      "source": {
+        "entryFile": "registry/assets/props/nature/wind-swept-meadow-patch/index.ts",
+        "metaFile": "registry/assets/props/nature/wind-swept-meadow-patch/meta.json",
+        "lineCount": 320,
+        "sha256": "f7016848d7cac31c",
+        "coreDependencies": [
+          "PBRMaterials",
+          "clamp",
+          "createBeveledBoxGeometry",
+          "createRoundedSlabGeometry",
+          "createSeededRandom",
+          "disposeObject3D",
+          "fbm2D",
+          "normalizeAssetGroup",
+          "SceneAssetFactory",
+          "SceneAssetInstance"
+        ]
+      },
+      "provenance": {
+        "file": "registry/assets/props/nature/wind-swept-meadow-patch/provenance.json",
+        "promptFile": "registry/assets/props/nature/wind-swept-meadow-patch/prompt.md",
+        "refs": [],
+        "promptSummary": "Geological cross-section meadow diorama with 1,400 deterministic instanced curved grass blades, root-to-tip sunlit gradient, basalt stepping stones, wildflower blossoms, wooden trail marker, and traveling wind waves.",
+        "tools": [
+          "openassets-3d/core",
+          "Three.js r187",
+          "Instanced Bezier Grass & Traveling Wind Field"
+        ],
+        "author": {
+          "name": "WhyTan00 (adapted from Kingsley / procedural-grass-threejs)",
+          "handle": "@WhyTan00",
+          "url": "https://github.com/WhyTan00"
+        },
+        "licenseDeclaration": "Adapted from CK42BB/procedural-grass-threejs (MIT License, Copyright (c) 2026 Kingsley) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+      },
+      "previews": {
+        "hero": "previews/wind-swept-meadow-patch/hero.png",
+        "quad": "previews/wind-swept-meadow-patch/quad.png",
+        "card": "previews/wind-swept-meadow-patch/card.png",
+        "galleryQuery": "?asset=wind-swept-meadow-patch"
       }
     },
     {

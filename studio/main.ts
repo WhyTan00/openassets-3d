@@ -80,6 +80,13 @@ const el = {
   btnCopyShareLink: document.getElementById('btn-copy-share-link') as HTMLButtonElement,
   btnDownloadCard: document.getElementById('btn-download-card') as HTMLAnchorElement,
   btnPostX: document.getElementById('btn-post-x') as HTMLAnchorElement,
+  btnOpenDemo: document.getElementById('btn-open-demo') as HTMLButtonElement,
+  btnGalleryDemo: document.getElementById('btn-gallery-demo') as HTMLButtonElement,
+  demoHeroTrigger: document.getElementById('demo-hero-trigger') as HTMLElement,
+  demoMiniCard: document.getElementById('demo-mini-card') as HTMLElement,
+  demoModal: document.getElementById('demo-modal') as HTMLElement,
+  btnCloseDemo: document.getElementById('btn-close-demo') as HTMLButtonElement,
+  demoModalVideo: document.getElementById('demo-modal-video') as HTMLVideoElement,
 };
 
 function applyWireframe(root: THREE.Object3D, enabled: boolean): void {
@@ -454,9 +461,10 @@ async function generateShareCardDataUrl(entry: RegistryEntry): Promise<string> {
   // Specs
   ctx.fillStyle = '#cbd5e1';
   ctx.font = '500 15px ui-monospace, SFMono-Regular, Menlo, monospace';
-  ctx.fillText(`Category : ${entry.category}/${entry.subcategory}`, rx, 398);
-  ctx.fillText(`License  : ${entry.license} · Pure TypeScript`, rx, 426);
-  ctx.fillText(`Author   : ${entry.author.name} (${entry.author.handle})`, rx, 454);
+  ctx.fillText(`Category : ${entry.category}/${entry.subcategory}`, rx, 398, 396);
+  ctx.fillText(`License  : ${entry.license} · Pure TypeScript`, rx, 426, 396);
+  const authorLine = `Author   : ${entry.author.name}`;
+  ctx.fillText(authorLine.length > 44 ? `${authorLine.slice(0, 43)}…` : authorLine, rx, 454, 396);
 
   // Install box
   ctx.fillStyle = '#070b12';
@@ -471,11 +479,11 @@ async function generateShareCardDataUrl(entry: RegistryEntry): Promise<string> {
   const cmdText = `$ npx -y @whytan/openassets-3d add ${entry.slug}`;
   let cmdFont = 13.5;
   ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
-  while (ctx.measureText(cmdText).width > 364 && cmdFont > 9.5) {
+  while (ctx.measureText(cmdText).width > 362 && cmdFont > 8.0) {
     cmdFont -= 0.5;
     ctx.font = `600 ${cmdFont}px ui-monospace, SFMono-Regular, Menlo, monospace`;
   }
-  ctx.fillText(cmdText, rx + 16, 527);
+  ctx.fillText(cmdText, rx + 16, 527, 364);
 
   ctx.fillStyle = '#64748b';
   ctx.font = '500 14px ui-monospace, SFMono-Regular, Menlo, monospace';
@@ -642,6 +650,24 @@ async function boot(): Promise<void> {
     setTimeout(() => (el.btnCopyShareLink.textContent = 'Copy Link'), 1200);
   });
 
+  const openDemoModal = () => {
+    el.demoModal.classList.add('open');
+    el.demoModalVideo.currentTime = 0;
+    void el.demoModalVideo.play().catch(() => {});
+  };
+  const closeDemoModal = () => {
+    el.demoModal.classList.remove('open');
+    el.demoModalVideo.pause();
+  };
+  el.btnOpenDemo.addEventListener('click', openDemoModal);
+  el.btnGalleryDemo.addEventListener('click', openDemoModal);
+  el.demoHeroTrigger.addEventListener('click', openDemoModal);
+  el.demoMiniCard.addEventListener('click', openDemoModal);
+  el.btnCloseDemo.addEventListener('click', closeDemoModal);
+  el.demoModal.addEventListener('click', (evt) => {
+    if (evt.target === el.demoModal) closeDemoModal();
+  });
+
   window.addEventListener('resize', resizeRenderer);
 
   // Hydrate initial filters & view state from URL query params for direct shareable links
@@ -666,6 +692,9 @@ async function boot(): Promise<void> {
   }
   if (sp.get('view') === 'gallery') {
     setViewMode('gallery');
+  }
+  if (sp.get('demo') === '1') {
+    openDemoModal();
   }
   resizeRenderer();
 

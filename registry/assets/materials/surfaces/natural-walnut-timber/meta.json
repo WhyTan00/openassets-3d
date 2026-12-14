@@ -1,0 +1,79 @@
+{
+  "id": "natural-walnut-timber",
+  "slug": "natural-walnut-timber",
+  "name": "American Walnut & White Oak Swatch",
+  "summary": "Procedural wood-grain PBR material study contrasting satin hand-rubbed American black walnut against raw oiled white oak with curved bentwood arc and brass bowtie joinery.",
+  "category": "materials",
+  "subcategory": "surfaces",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 16616,
+  "license": "MIT",
+  "tags": [
+    "material",
+    "pbr",
+    "wood",
+    "walnut",
+    "oak",
+    "timber",
+    "joinery",
+    "shader-ball"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.98,
+      0.66,
+      1.28
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "grainSeed": {
+      "type": "number",
+      "label": "Grain Seed",
+      "default": 307,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "lacquerSheen": {
+      "type": "number",
+      "label": "Satin Clearcoat",
+      "default": 0.45,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    "brassJoineryColor": {
+      "type": "color",
+      "label": "Brass Bowtie",
+      "default": "#c89e55"
+    },
+    "spinSpeed": {
+      "type": "number",
+      "label": "Turntable Speed",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.1
+    }
+  }
+}

@@ -7,15 +7,15 @@
 [![npm: @whytan/openassets-3d](https://img.shields.io/npm/v/@whytan/openassets-3d?color=cb3837&label=npm)](https://www.npmjs.com/package/@whytan/openassets-3d)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](LICENSE)
 [![Three.js r187+](https://img.shields.io/badge/Three.js-r187%2B-0f172a.svg)](https://threejs.org/)
-[![Assets: 20 across 7 Categories](https://img.shields.io/badge/Assets-20%20%2F%207%20Categories-818cf8.svg)](https://whytan00.github.io/openassets-3d/?view=gallery)
+[![Assets: 32 across 7 Categories](https://img.shields.io/badge/Assets-32%20%2F%207%20Categories-818cf8.svg)](https://whytan00.github.io/openassets-3d/?view=gallery)
 [![Render Safety: Deterministic](https://img.shields.io/badge/Render--Safety-Deterministic-34d399.svg)](docs/ASSET-CONTRACT.md)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server%20Included-f5b942.svg)](SKILL.md)
 
 ### Side-by-Side Demo: Raw AI Three.js vs. `OpenAssets-3D`
 
-[![OpenAssets-3D Split-Screen Launch Demo](examples/launch-demo/demo-frame.png)](examples/launch-demo/openassets-3d-launch-demo.mp4)
+[![OpenAssets-3D Split-Screen Launch Demo](examples/launch-demo/demo-frame.png)](https://whytan00.github.io/openassets-3d/?demo=1)
 
-> **[Watch Full 10s Split-Screen MP4 Demo](examples/launch-demo/openassets-3d-launch-demo.mp4)** · **[Open Live Interactive 3D Studio](https://whytan00.github.io/openassets-3d/)** · Rendered deterministically at 1280×720 (`examples/launch-demo/render-demo.mjs`) with zero `.glb` files.
+> **[▶ Play Live Demo in Browser](https://whytan00.github.io/openassets-3d/?demo=1)** · **[Direct 720p MP4 (Pages)](https://whytan00.github.io/openassets-3d/demo/openassets-3d-launch-demo.mp4)** · **[Local MP4 in Repo](examples/launch-demo/openassets-3d-launch-demo.mp4)** · **[Interactive 3D Studio](https://whytan00.github.io/openassets-3d/)** — rendered deterministically at 1280×720 (`examples/launch-demo/render-demo.mjs`) with zero `.glb` files.
 
 ---
 
@@ -34,9 +34,41 @@ The **Code-to-Video** wave (HyperFrames, Remotion, Three.js / WebGPU, and AI Cod
 
 ---
 
-## Showcase Catalog (20 Assets · All 7 Categories Populated · Zero Binary Blobs)
+## Showcase Catalog (32 Assets · All 7 Categories Populated · Zero Binary Blobs)
 
 All previews below were rendered deterministically by `OpenAssets-3D`'s headless Chromium CI studio (`det=EXACT`, zero external `.glb` or texture files). Browse interactively in the [Live 3D Gallery](https://whytan00.github.io/openassets-3d/?view=gallery):
+
+### Nature, Water, Terrains, Optics & Classical Architecture (Wave 3 Highlights)
+| Procedural Botanical Tree (`S · L2` · MIT adapted) | Procedural Ocean Swell & Buoy (`S · L2` · MIT adapted) |
+| :---: | :---: |
+| ![Procedural Botanical Tree](public/previews/procedural-botanical-tree/hero.png) | ![Procedural Ocean Swell & Buoy](public/previews/procedural-ocean-buoy/hero.png) |
+| `procedural-botanical-tree` · 34,924 tris · MIT | `procedural-ocean-buoy` · 15,176 tris · MIT |
+
+| Alpine Cutaway Terrain Island (`S · L3` · MIT adapted) | Wind-Swept Meadow Turf (`A · L2` · MIT adapted) |
+| :---: | :---: |
+| ![Alpine Cutaway Terrain Island](public/previews/diorama-terrain-island/hero.png) | ![Wind-Swept Meadow Turf](public/previews/wind-swept-meadow-patch/hero.png) |
+| `diorama-terrain-island` · 13,072 tris · MIT | `wind-swept-meadow-patch` · 17,236 tris · MIT |
+
+| Refractive Vortex Glass Orb (`S · L1` · MIT adapted) | Neoclassical Triumphal Arch (`S · L3` · `architecture/landmarks`) |
+| :---: | :---: |
+| ![Refractive Vortex Glass Orb](public/previews/vortex-glass-orb/hero.png) | ![Neoclassical Triumphal Arch](public/previews/procedural-classic-arch/hero.png) |
+| `vortex-glass-orb` · 32,480 tris · MIT | `procedural-classic-arch` · 76,780 tris · MIT |
+
+### Procedural PBR Materials (`materials/` · 7 Calibration Swatch Assets)
+| Brushed Aerospace Titanium (`S · L1` · `materials/metals`) | 2×2 Twill Woven Carbon Fiber (`S · L1` · `materials/composites`) |
+| :---: | :---: |
+| ![Brushed Aerospace Titanium](public/previews/brushed-aerospace-titanium/hero.png) | ![2x2 Twill Woven Carbon Fiber](public/previews/woven-carbon-fiber/hero.png) |
+| `brushed-aerospace-titanium` · 29,732 tris · MIT | `woven-carbon-fiber` · 17,008 tris · MIT |
+
+| Travertine & Micro-Cement (`S · L1` · `materials/surfaces`) | Frosted & Dichroic Optical Glass (`S · L1` · `materials/surfaces`) |
+| :---: | :---: |
+| ![Travertine & Micro-Cement](public/previews/architectural-travertine-concrete/hero.png) | ![Frosted & Dichroic Optical Glass](public/previews/frosted-dichroic-glass/hero.png) |
+| `architectural-travertine-concrete` · 15,704 tris · MIT | `frosted-dichroic-glass` · 20,764 tris · MIT |
+
+| American Walnut & White Oak (`S · L1` · `materials/surfaces`) | Architectural Copper & Verdigris Patina (`A · L1` · `materials/metals`) |
+| :---: | :---: |
+| ![American Walnut & White Oak](public/previews/natural-walnut-timber/hero.png) | ![Architectural Copper & Verdigris Patina](public/previews/anodized-copper-patina/hero.png) |
+| `natural-walnut-timber` · 16,616 tris · MIT | `anodized-copper-patina` · 13,348 tris · MIT |
 
 ### Devices & Hardware (`devices/` · 6 Assets)
 | Flagship Titanium Smartphone (`S · L2`) | Unibody Pro Ultrabook (`S · L2`) |
@@ -100,7 +132,7 @@ All previews below were rendered deterministically by `OpenAssets-3D`'s headless
 Like `shadcn/ui`, `add` copies clean, self-contained TypeScript + lightweight `_core/` helpers directly into your project. Your only runtime dependency is `three`.
 
 ```bash
-# Browse all 20 assets ranked by quality tier (S -> A -> B) without cloning
+# Browse all 32 assets ranked by quality tier (S -> A -> B) without cloning
 npx -y @whytan/openassets-3d list
 
 # Copy standalone TypeScript source into your project
@@ -139,7 +171,7 @@ See [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) for complete copy-paste templat
 
 Every asset lives in a semantic 2-level directory (`registry/assets/<category>/<subcategory>/<slug>/`) and exposes explicit **Quality Tier** + **Complexity Level** metadata across `registry.json`, `llms.txt`, the URL-synced Web Gallery, and MCP search:
 
-- **7 Active Categories**: `devices` (6), `data-viz` (4), `props` (3), `architecture` (2), `rigs-and-lighting` (2), `vehicles` (2), `materials` (1).
+- **7 Active Categories (32 Assets)**: `materials` (7), `props` (7), `devices` (6), `architecture` (4), `data-viz` (4), `rigs-and-lighting` (2), `vehicles` (2).
 - **Quality Tiers** *(default recall ranks `S > A > B`)*:
   - **`S` (`showcase`)**: Studio-grade hero craftsmanship, full chamfered PBR, path-tracer verified, multi-angle renders, and documented creative reproducibility.
   - **`A` (`verified`)**: Production-ready asset passing full contract, normalization, and visual checks.

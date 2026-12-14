@@ -191,7 +191,7 @@ export function buildRegistry(rootDir: string): BuildRegistryResult {
 
   const manifest: RegistryManifest = {
     schema: 'openassets-3d-registry-v1',
-    version: '0.3.0',
+    version: '0.4.0',
     generatedAt: '2026-12-14T00:00:00Z',
     repository: REPO_URL,
     homepage: HOMEPAGE_URL,

@@ -71,7 +71,8 @@
       "description": "Minimalist galleries, plinths, architectural pavilions, and interior display sets.",
       "subcategories": [
         { "id": "exhibition", "title": "Exhibition & Plinths" },
-        { "id": "interiors", "title": "Interiors & Studios" }
+        { "id": "interiors", "title": "Interiors & Studios" },
+        { "id": "landmarks", "title": "Landmarks & Monuments" }
       ]
     },
     {
@@ -80,7 +81,8 @@
       "description": "Optical prisms, kinetic sculptures, desk objects, and hero storytelling accents.",
       "subcategories": [
         { "id": "optics", "title": "Optics & Sculptures" },
-        { "id": "desk", "title": "Workspace Objects" }
+        { "id": "desk", "title": "Workspace Objects" },
+        { "id": "nature", "title": "Botanical, Water & Terrains" }
       ]
     },
     {
@@ -95,7 +97,7 @@
     {
       "id": "vehicles",
       "title": "Vehicles & Mobility",
-      "description": "Autonomous vehicles, drones, aerospace hardware, and mobility concepts (open for community claims).",
+      "description": "Autonomous vehicles, drones, aerospace hardware, and mobility concepts.",
       "subcategories": [
         { "id": "aerial", "title": "Drones & Aerospace" },
         { "id": "ground", "title": "EVs & Robotics" }
@@ -104,10 +106,11 @@
     {
       "id": "materials",
       "title": "Procedural PBR Materials",
-      "description": "Standalone procedural shaders, shader balls, and physical material presets (open for community claims).",
+      "description": "Standalone procedural shaders, calibrated shader balls, and physical material swatch studies.",
       "subcategories": [
         { "id": "metals", "title": "Machined Metals" },
-        { "id": "surfaces", "title": "Glass, Stone & Wood" }
+        { "id": "surfaces", "title": "Glass, Stone & Wood" },
+        { "id": "composites", "title": "Composites & Polymers" }
       ]
     }
   ]

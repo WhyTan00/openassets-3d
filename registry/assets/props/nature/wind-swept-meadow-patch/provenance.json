@@ -1,0 +1,28 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "wind-swept-meadow-patch",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00 (adapted from Kingsley / procedural-grass-threejs)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Instanced Bezier Grass & Traveling Wind Field"],
+  "promptSummary": "Geological cross-section meadow diorama with 1,400 deterministic instanced curved grass blades, root-to-tip sunlit gradient, basalt stepping stones, wildflower blossoms, wooden trail marker, and traveling wind waves.",
+  "promptFile": "prompt.md",
+  "designNotes": "Tapered multi-segment curved grass blade geometry, instanced meadow density distribution, and traveling coherent wind-wave displacement adapted from Kingsley's MIT-licensed CK42BB/procedural-grass-threejs repository for deterministic WebGL/WebGPU video rendering.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Adapted curved instanced grass blades and wind wave motion from CK42BB/procedural-grass-threejs (MIT); framed inside a dark obsidian soil cross-section diorama with stepping stones and wildflowers."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/CK42BB/procedural-grass-threejs",
+      "caption": "Kingsley — procedural-grass-threejs instanced procedural grass field (Copyright (c) 2026 Kingsley)",
+      "license": "MIT"
+    }
+  ],
+  "licenseDeclaration": "Adapted from CK42BB/procedural-grass-threejs (MIT License, Copyright (c) 2026 Kingsley) and distributed under the MIT License; full notice preserved in THIRD_PARTY_NOTICES.md."
+}

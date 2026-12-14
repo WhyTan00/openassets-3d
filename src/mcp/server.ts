@@ -38,7 +38,7 @@ export function createOpenAssets3DMcpServer(rootDir?: string): Server {
   const server = new Server(
     {
       name: 'openassets-3d-mcp',
-      version: '0.3.0',
+      version: '0.4.0',
     },
     {
       capabilities: {

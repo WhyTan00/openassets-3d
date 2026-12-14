@@ -1,0 +1,81 @@
+{
+  "id": "wind-swept-meadow-patch",
+  "slug": "wind-swept-meadow-patch",
+  "name": "Wind-Swept Meadow Turf Diorama",
+  "summary": "Cross-sectional meadow patch with 1,400 instanced Bezier-curved grass blades, root-to-tip chlorophyll gradient, stepping stones, wildflowers, and deterministic traveling wind gusts.",
+  "category": "props",
+  "subcategory": "nature",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L2",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 17236,
+  "license": "MIT",
+  "tags": [
+    "grass",
+    "meadow",
+    "nature",
+    "wind",
+    "foliage",
+    "instanced",
+    "diorama",
+    "flowers"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from Kingsley / procedural-grass-threejs)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.26,
+      0.76,
+      1.42
+    ],
+    "target": [
+      0,
+      0.16,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "seed": {
+      "type": "number",
+      "label": "Meadow Seed",
+      "default": 420,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "grassRootColor": {
+      "type": "color",
+      "label": "Grass Root",
+      "default": "#1f4d2b"
+    },
+    "grassTipColor": {
+      "type": "color",
+      "label": "Sunlit Tips",
+      "default": "#8fd14f"
+    },
+    "flowerColor": {
+      "type": "color",
+      "label": "Wildflower",
+      "default": "#fef08a"
+    },
+    "windIntensity": {
+      "type": "number",
+      "label": "Wind Gust",
+      "default": 1,
+      "min": 0,
+      "max": 2.2,
+      "step": 0.1
+    }
+  }
+}

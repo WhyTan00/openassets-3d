@@ -1,0 +1,78 @@
+{
+  "id": "procedural-ocean-buoy",
+  "slug": "procedural-ocean-buoy",
+  "name": "Procedural Ocean Swell & Buoy Tank",
+  "summary": "Cross-sectional marine diorama with multi-harmonic directional waves, foam crests, optical glass walls, rippled caustic seabed, and a wave-coupled navigation buoy with pulsing LED beacon.",
+  "category": "props",
+  "subcategory": "nature",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L2",
+  "style": "cinematic",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 15176,
+  "license": "MIT",
+  "tags": [
+    "water",
+    "ocean",
+    "waves",
+    "buoy",
+    "maritime",
+    "fluid",
+    "diorama",
+    "nature"
+  ],
+  "author": {
+    "name": "WhyTan00 (adapted from beautiful-water contributors)",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      1.38,
+      0.92,
+      1.62
+    ],
+    "target": [
+      0,
+      0.32,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "waterDeepColor": {
+      "type": "color",
+      "label": "Deep Trough",
+      "default": "#073b5c"
+    },
+    "waterShallowColor": {
+      "type": "color",
+      "label": "Crest Teal",
+      "default": "#1ca3c4"
+    },
+    "buoyColor": {
+      "type": "color",
+      "label": "Buoy Hull",
+      "default": "#ef5b25"
+    },
+    "beaconColor": {
+      "type": "color",
+      "label": "Beacon LED",
+      "default": "#fbbf24"
+    },
+    "waveAmplitude": {
+      "type": "number",
+      "label": "Wave Swell",
+      "default": 1,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.1
+    }
+  }
+}

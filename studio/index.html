@@ -21,7 +21,7 @@
     <meta property="og:title" content="OpenAssets-3D — shadcn/ui for Code-to-Video 3D Assets (Three.js / WebGPU)" />
     <meta
       property="og:description"
-      content="20 photoreal, pure-TypeScript Three.js & WebGPU 3D assets across 7 categories. Zero .glb bloat, bit-deterministic video frames, dual-mode Realtime + GPU Path Tracing, CLI & MCP Server."
+      content="32 photoreal, pure-TypeScript Three.js & WebGPU 3D assets across 7 categories. Zero .glb bloat, bit-deterministic video frames, dual-mode Realtime + GPU Path Tracing, CLI & MCP Server."
     />
     <meta property="og:image" content="https://whytan00.github.io/openassets-3d/previews/flagship-phone/card.png" />
     <meta property="og:image:width" content="1200" />
@@ -30,7 +30,7 @@
     <meta name="twitter:title" content="OpenAssets-3D — Git-Native Three.js / WebGPU 3D Asset Registry" />
     <meta
       name="twitter:description"
-      content="20 photoreal procedural 3D assets in 2–7 KB TypeScript for HyperFrames, Remotion, R3F & AI Coding Agents. Try live in WebGL/WebGPU."
+      content="32 photoreal procedural 3D assets in 1–7 KB TypeScript for HyperFrames, Remotion, R3F & AI Coding Agents. Try live in WebGL/WebGPU."
     />
     <meta name="twitter:image" content="https://whytan00.github.io/openassets-3d/previews/flagship-phone/card.png" />
     <script type="application/ld+json">
@@ -40,7 +40,7 @@
         "name": "OpenAssets-3D",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Cross-platform (Web, macOS, Linux, Windows)",
-        "softwareVersion": "0.3.0",
+        "softwareVersion": "0.4.0",
         "license": "https://opensource.org/licenses/MIT",
         "url": "https://whytan00.github.io/openassets-3d/",
         "codeRepository": "https://github.com/WhyTan00/openassets-3d",
@@ -71,6 +71,7 @@
         <div class="topbar-actions">
           <button id="btn-view-studio" class="pill-btn active" type="button">3D Workbench</button>
           <button id="btn-view-gallery" class="pill-btn" type="button">Gallery Grid</button>
+          <button id="btn-open-demo" class="pill-btn demo-trigger" type="button">▶ Launch Demo</button>
           <button id="btn-share-card" class="pill-btn primary" type="button">Share Showcase Card</button>
           <a class="ghost-btn" href="https://github.com/WhyTan00/openassets-3d" target="_blank" rel="noreferrer">GitHub</a>
         </div>
@@ -147,20 +148,54 @@
         </section>
 
         <section id="gallery-view" class="gallery-view hidden">
-          <div style="display: flex; justify-content: space-between; align-items: baseline">
-            <div>
-              <h2 style="font-size: 18px; font-weight: 700">OpenAssets-3D 3D Asset Gallery</h2>
-              <p style="color: var(--text-muted); margin-top: 2px">
-                Click any component to inspect live in WebGL / WebGPU Path-Traced Workbench, scrub deterministic frames, or grab the source via CLI / MCP.
-              </p>
+          <div class="demo-hero-banner">
+            <div class="demo-hero-media" id="demo-hero-trigger" role="button" tabindex="0" title="Click to expand 1280×720 Split-Screen Launch Demo">
+              <video
+                src="./demo/openassets-3d-launch-demo.mp4"
+                poster="./demo/demo-frame.png"
+                autoplay
+                muted
+                loop
+                playsinline
+              ></video>
+              <span class="demo-play-badge">▶ Expand 720p Demo</span>
             </div>
-            <span id="gallery-summary" class="hud-mono"></span>
+            <div class="demo-hero-copy">
+              <div class="demo-eyebrow">OPENASSETS FAMILY · SPLIT-SCREEN BENCHMARK</div>
+              <h2 style="font-size: 18px; font-weight: 700">Raw AI Three.js vs. OpenAssets-3D</h2>
+              <p style="color: var(--text-muted); margin-top: 4px">
+                Same camera orbit, same deterministic frame clock — replace boxy uncalibrated primitives with studio-grade PBR procedural TypeScript assets (1.1–3.5 KB gzipped, 0 MB <code>.glb</code>).
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px">
+                <button id="btn-gallery-demo" class="pill-btn primary" type="button">▶ Watch Fullscreen Demo</button>
+                <a class="ghost-btn" href="./demo/openassets-3d-launch-demo.mp4" target="_blank" rel="noreferrer">Direct MP4</a>
+                <span id="gallery-summary" class="hud-mono" style="align-self: center"></span>
+              </div>
+            </div>
           </div>
           <div id="gallery-grid" class="gallery-grid"></div>
         </section>
 
         <!-- Right Inspector Drawer -->
         <aside id="inspector" class="inspector">
+          <div class="panel-section">
+            <div class="section-title">
+              <span>Split-Screen Comparison Demo</span>
+              <span class="hud-mono" style="color: var(--accent)">10s · 720p</span>
+            </div>
+            <div id="demo-mini-card" class="demo-mini-card" role="button" tabindex="0" title="Expand full comparison video">
+              <video
+                src="./demo/openassets-3d-launch-demo.mp4"
+                poster="./demo/demo-frame.png"
+                autoplay
+                muted
+                loop
+                playsinline
+              ></video>
+              <div class="demo-mini-overlay">▶ Raw AI vs OpenAssets-3D · Expand</div>
+            </div>
+          </div>
+
           <div class="panel-section">
             <div class="section-title">Install (Zero Lock-In Source)</div>
             <div class="cmd-box">
@@ -200,6 +235,37 @@
           </div>
         </aside>
       </main>
+    </div>
+
+    <!-- Launch Demo Video Lightbox Modal -->
+    <div id="demo-modal" class="modal-backdrop">
+      <div class="modal-dialog demo-modal-dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+          <div>
+            <h3 style="font-size: 15px; font-weight: 700">OpenAssets-3D Split-Screen Launch Demo (1280×720)</h3>
+            <p style="font-size: 12px; color: var(--text-muted)">
+              Left: uncalibrated raw LLM Three.js primitives · Right: OpenAssets-3D deterministic PBR assets (<code>npx -y @whytan/openassets-3d add &lt;slug&gt;</code>)
+            </p>
+          </div>
+          <button id="btn-close-demo" class="ghost-btn" type="button">Close</button>
+        </div>
+        <video
+          id="demo-modal-video"
+          class="demo-modal-video"
+          src="./demo/openassets-3d-launch-demo.mp4"
+          poster="./demo/demo-frame.png"
+          controls
+          loop
+          playsinline
+        ></video>
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap">
+          <span class="hud-mono" style="font-size: 11px; color: var(--text-muted)">Zero .glb binaries · Deterministic 24fps WebGL/WebGPU render</span>
+          <div style="display: flex; gap: 8px">
+            <a class="pill-btn" href="./demo/openassets-3d-launch-demo.mp4" download="openassets-3d-launch-demo.mp4">Download MP4</a>
+            <a class="pill-btn primary" href="https://github.com/WhyTan00/openassets-3d" target="_blank" rel="noreferrer">Star on GitHub</a>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- Social Share Showcase Card Modal -->

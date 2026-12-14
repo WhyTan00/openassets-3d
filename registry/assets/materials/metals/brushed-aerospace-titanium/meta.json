@@ -1,0 +1,76 @@
+{
+  "id": "brushed-aerospace-titanium",
+  "slug": "brushed-aerospace-titanium",
+  "name": "Brushed Aerospace Titanium Swatch",
+  "summary": "Grade-5 brushed titanium and dark anodized aluminum PBR calibration shader ball with mirror-chamfered equatorial collars, CNC billet coupons, and deterministic studio turntable.",
+  "category": "materials",
+  "subcategory": "metals",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L1",
+  "style": "photoreal",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 29732,
+  "license": "MIT",
+  "tags": [
+    "material",
+    "pbr",
+    "titanium",
+    "anodized",
+    "metal",
+    "brushed-metal",
+    "shader-ball",
+    "aerospace"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.98,
+      0.66,
+      1.28
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "titaniumTint": {
+      "type": "color",
+      "label": "Titanium Alloy",
+      "default": "#b4bac4"
+    },
+    "anodizedTint": {
+      "type": "color",
+      "label": "Anodized Core",
+      "default": "#2b3240"
+    },
+    "brushIntensity": {
+      "type": "number",
+      "label": "Brush Grain",
+      "default": 1,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.1
+    },
+    "spinSpeed": {
+      "type": "number",
+      "label": "Turntable Speed",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.1
+    }
+  }
+}

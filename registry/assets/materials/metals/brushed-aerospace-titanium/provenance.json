@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "brushed-aerospace-titanium",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural Brushed Metal DataTextures"],
+  "promptSummary": "Grade-5 brushed aerospace titanium and dark anodized aluminum PBR material study featuring a milled cutaway shader ball, mirror-chamfered bezel collars, and front billet swatch coupons.",
+  "promptFile": "prompt.md",
+  "designNotes": "Authored to showcase anisotropic micro-brushed roughness/bump maps and metallic grazing reflections calibrated for Three.js MeshPhysicalMaterial and WebGPU path tracing.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Built dual-finish titanium/anodized shader ball with 4 milled meridian struts, mirror chamfer collars, and countersunk billet swatch bars."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+}

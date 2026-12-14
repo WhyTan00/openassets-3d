@@ -1,0 +1,74 @@
+{
+  "id": "anodized-copper-patina",
+  "slug": "anodized-copper-patina",
+  "name": "Architectural Copper & Verdigris Patina",
+  "summary": "Procedural metalness/roughness mask PBR study transitioning seamlessly from reflective bare copper across dark bronze tarnish into matte turquoise verdigris patina.",
+  "category": "materials",
+  "subcategory": "metals",
+  "tier": "A",
+  "tierLabel": "verified",
+  "complexity": "L1",
+  "style": "industrial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "unit-1m",
+  "estimatedTriangles": 13348,
+  "license": "MIT",
+  "tags": [
+    "material",
+    "pbr",
+    "copper",
+    "patina",
+    "verdigris",
+    "metalness-map",
+    "weathered",
+    "shader-ball"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      0.98,
+      0.66,
+      1.28
+    ],
+    "target": [
+      0,
+      0.34,
+      0
+    ],
+    "fov": 34
+  },
+  "paramsSchema": {
+    "oxidationSeed": {
+      "type": "number",
+      "label": "Oxidation Seed",
+      "default": 618,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "patinaCoverage": {
+      "type": "number",
+      "label": "Patina Spread",
+      "default": 0.48,
+      "min": 0.1,
+      "max": 0.9,
+      "step": 0.05
+    },
+    "spinSpeed": {
+      "type": "number",
+      "label": "Turntable Speed",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.1
+    }
+  }
+}

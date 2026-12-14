@@ -1,0 +1,76 @@
+{
+  "id": "procedural-classic-arch",
+  "slug": "procedural-classic-arch",
+  "name": "Neoclassical Triumphal Arch Monument",
+  "summary": "Monumental honed-travertine triumphal arch with true semicircular coffered barrel vault, four fluted classical columns, bronze triglyph frieze, urn finials, and architectural uplighting.",
+  "category": "architecture",
+  "subcategory": "landmarks",
+  "tier": "S",
+  "tierLabel": "showcase",
+  "complexity": "L3",
+  "style": "editorial",
+  "renderModes": [
+    "realtime",
+    "pathtraced"
+  ],
+  "defaultStudio": "apple-keynote",
+  "normalization": "stage-scale",
+  "estimatedTriangles": 76780,
+  "license": "MIT",
+  "tags": [
+    "architecture",
+    "landmark",
+    "monument",
+    "arch",
+    "neoclassical",
+    "columns",
+    "travertine",
+    "colonnade"
+  ],
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "cameraPreset": {
+    "position": [
+      2.42,
+      1.38,
+      2.92
+    ],
+    "target": [
+      0,
+      0.76,
+      0
+    ],
+    "fov": 35
+  },
+  "paramsSchema": {
+    "stoneSeed": {
+      "type": "number",
+      "label": "Travertine Seed",
+      "default": 512,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    "bronzeAccent": {
+      "type": "color",
+      "label": "Bronze Reliefs",
+      "default": "#b8894c"
+    },
+    "uplightColor": {
+      "type": "color",
+      "label": "Uplight Warmth",
+      "default": "#ffcf87"
+    },
+    "uplightIntensity": {
+      "type": "number",
+      "label": "Uplight Glow",
+      "default": 2,
+      "min": 0.2,
+      "max": 4,
+      "step": 0.2
+    }
+  }
+}

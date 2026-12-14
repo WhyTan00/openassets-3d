@@ -1,0 +1,22 @@
+{
+  "schema": "openassets-3d-provenance-v1",
+  "assetId": "anodized-copper-patina",
+  "createdAt": "2026-12-15",
+  "author": {
+    "name": "WhyTan00",
+    "handle": "@WhyTan00",
+    "url": "https://github.com/WhyTan00"
+  },
+  "tools": ["openassets-3d/core", "Three.js r187", "Procedural Metalness/Roughness Oxidation Masking"],
+  "promptSummary": "Procedural weathered copper PBR swatch study blending reflective bare copper through a dark bronze tarnish boundary into chalky turquoise verdigris patina via synchronized fBM metalness, roughness, albedo, and bump DataTextures.",
+  "promptFile": "prompt.md",
+  "designNotes": "Demonstrates physically accurate conductor-to-dielectric masking (metalness 0.96 -> 0.06, roughness 0.20 -> 0.86) in pure TypeScript without external texture bitmaps.",
+  "iterations": [
+    {
+      "round": 1,
+      "note": "Synthesized synchronized 4-channel PBR oxidation maps (albedo, metalness, roughness, bump) across shader sphere and comparison copper ingots."
+    }
+  ],
+  "references": [],
+  "licenseDeclaration": "Original procedural Three.js PBR material asset authored for OpenAssets-3D under the MIT License."
+}
