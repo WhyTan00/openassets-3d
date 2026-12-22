@@ -2,6 +2,8 @@
 
 > **面向 Code-to-Video 时代的 shadcn 式 3D 代码组件库** — **`OpenAssets` 开源资产家族（`OpenAssets-*`）首发项目**：Git 原生、写实 PBR 的 Three.js / WebGPU 3D 资产注册表，内置双模式渲染底座（实时 PBR + GPU 路径追踪）、确定性帧动画契约、免安装 CLI 与 MCP Server。
 
+> *原名 **`scenecn`**（旧包 `@whytan/scenecn` 已标记废弃并指向本仓库）。旧 GitHub 链接（`WhyTan00/scenecn`）会自动 301 重定向至 `WhyTan00/openassets-3d`。*
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [npm 包 `@whytan/openassets-3d`](https://www.npmjs.com/package/@whytan/openassets-3d) · [在线 3D 预览画廊](https://whytan00.github.io/openassets-3d/) · [资产契约规范](docs/ASSET-CONTRACT.md) · [贡献指南](CONTRIBUTING.md) · [社区需求清单 (Wishlist)](WISHLIST.md) · [第三方开源致谢](THIRD_PARTY_NOTICES.md) · [冷启动推广手册](docs/LAUNCH-PLAYBOOK.md)
 
 ### 分屏实测对比：原生 AI 手写 Three.js vs. `OpenAssets-3D`

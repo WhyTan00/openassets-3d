@@ -4,7 +4,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "description": "OpenAssets-3D (part of the OpenAssets open-source family): Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
+  "description": "OpenAssets-3D (formerly scenecn; part of the OpenAssets open-source family): Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows (HyperFrames, Remotion, R3F, Three.js).",
   "type": "module",
   "license": "MIT",
   "author": "WhyTan00",

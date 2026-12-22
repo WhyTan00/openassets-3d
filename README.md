@@ -2,6 +2,8 @@
 
 > **shadcn/ui for Code-to-Video 3D Assets** — the flagship first release of the **`OpenAssets`** open-source asset family (`OpenAssets-*`): Git-native, photoreal Three.js / WebGPU procedural 3D components with dual-mode rendering (Realtime PBR + GPU Path Tracing), deterministic timeline control, zero-install CLI, and MCP Server.
 
+> *Formerly **`scenecn`** (`@whytan/scenecn` is now deprecated and redirects here). Legacy GitHub links (`WhyTan00/scenecn`) automatically redirect to `WhyTan00/openassets-3d`.*
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/openassets-3d/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
 
 [![npm: @whytan/openassets-3d](https://img.shields.io/npm/v/@whytan/openassets-3d?color=cb3837&label=npm)](https://www.npmjs.com/package/@whytan/openassets-3d)
