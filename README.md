@@ -6,6 +6,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Interactive 3D Gallery](https://whytan00.github.io/openassets-3d/) · [Asset Contract](docs/ASSET-CONTRACT.md) · [Contributing](CONTRIBUTING.md) · [Wishlist](WISHLIST.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [Launch Playbook](docs/LAUNCH-PLAYBOOK.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-whytan00-openassets-3d-01a5d6e3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-whytan00-openassets-3d-01a5d6e3)
+
 [![npm: @whytan/openassets-3d](https://img.shields.io/npm/v/@whytan/openassets-3d?color=cb3837&label=npm)](https://www.npmjs.com/package/@whytan/openassets-3d)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](LICENSE)
 [![Three.js r187+](https://img.shields.io/badge/Three.js-r187%2B-0f172a.svg)](https://threejs.org/)

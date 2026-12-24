@@ -1,5 +1,7 @@
 # OpenAssets-3D
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-whytan00-openassets-3d-01a5d6e3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-whytan00-openassets-3d-01a5d6e3)
+
 > **面向 Code-to-Video 时代的 shadcn 式 3D 代码组件库** — **`OpenAssets` 开源资产家族（`OpenAssets-*`）首发项目**：Git 原生、写实 PBR 的 Three.js / WebGPU 3D 资产注册表，内置双模式渲染底座（实时 PBR + GPU 路径追踪）、确定性帧动画契约、免安装 CLI 与 MCP Server。
 
 > *原名 **`scenecn`**（旧包 `@whytan/scenecn` 已标记废弃并指向本仓库）。旧 GitHub 链接（`WhyTan00/scenecn`）会自动 301 重定向至 `WhyTan00/openassets-3d`。*
